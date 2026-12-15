@@ -13,7 +13,7 @@ library(scales)
 library(grid)
 
 input_file <- "8_final.csv"
-top_n <- 11
+top_n <- 10
 
 output_table <- "funder_statistics.csv"
 output_figure <- "funder_donut_chart.pdf"
@@ -79,6 +79,7 @@ funder_statistics_output <- funder_statistics %>%
 write_csv(funder_statistics_output, output_table)
 
 top_funder_data <- funder_statistics %>%
+  filter(funder != "University of Maryland") %>% # Exclude it because its recorded funding reflects Mass Spectrometry Center support.
   slice_head(n = top_n) %>%
   mutate(
     funder = factor(
@@ -88,7 +89,7 @@ top_funder_data <- funder_statistics %>%
   )
 
 remaining_statistics <- funder_statistics %>%
-  slice(-(1:top_n)) %>%
+  filter(!funder %in% as.character(top_funder_data$funder)) %>%
   summarise(
     remaining_sources = n(),
     remaining_records = sum(article_count),
