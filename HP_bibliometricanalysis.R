@@ -1277,7 +1277,7 @@ library(plotly)
 library(htmlwidgets)
 
 df <- read.csv(
-  "C:/Users/FR/Desktop/6_fundercleaned.csv", #Change the name of Keywords to Author Keywords.
+  "C:/Users/FR/Desktop/8_final.csv", #Change the name of Keywords to Author Keywords.
   fileEncoding = "UTF-8",
   check.names = FALSE,
   stringsAsFactors = FALSE
@@ -1333,7 +1333,7 @@ M$Country <- country_data$Country[
 p <- threeFieldsPlot(
   M,
   fields = c("Country", "AU", "DE"), # DE = Author Keywords
-  n = c(5, 6, 10)
+  n = c(5, 5, 10)
 )
 
 p <- p %>%
