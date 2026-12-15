@@ -1,4 +1,5 @@
 import csv
+from collections import defaultdict
 from pathlib import Path
 
 DESKTOP = Path(r"C:/Users/FR/Desktop")
@@ -6,18 +7,17 @@ FILE_EID = DESKTOP / "5_chemicalscleaned.csv"
 FILE_MAP = DESKTOP / "fundingrule.csv"
 OUTPUT = DESKTOP / "matched_funder.csv"
 OUTPUT_CLEANED = DESKTOP / "6_fundercleaned.csv"
+OUTPUT_FUNDER_LIST = DESKTOP / "funder_list.csv"
 
 NOT_FOUND = "NOT_FOUND"
 EMPTY_FUNDING_DETAILS = "EMPTY_FUNDING_DETAILS"
 
-FUNDER_INFO_COLS = ["funder_abbr", "funder_area", "funder_num"]
-
 
 def detect_encoding(path):
-    for enc in ("utf-8-sig", "utf-8", "gb18030", "gbk", "cp1252", "latin1"):
+    raw = path.read_bytes()
+    for enc in ("utf-8-sig", "gb18030", "gbk", "cp1252", "latin1"):
         try:
-            with open(path, "r", encoding=enc, newline="") as f:
-                f.read(4096)
+            raw.decode(enc)
             return enc
         except UnicodeDecodeError:
             continue
@@ -25,193 +25,160 @@ def detect_encoding(path):
 
 
 def read_csv_dicts(path):
-    enc = detect_encoding(path)
-    with open(path, "r", encoding=enc, newline="") as f:
-        reader = csv.reader(f)
-        fieldnames = next(reader, [])
+    with path.open(encoding=detect_encoding(path), newline="") as f:
+        reader = csv.DictReader(f)
+        fields = reader.fieldnames or []
         rows = []
-        for values in reader:
-            if len(values) > len(fieldnames):
+        for row in reader:
+            if None in row:
                 raise ValueError(f"Too many fields in {path}, line {reader.line_num}")
-            values += [""] * (len(fieldnames) - len(values))
-            rows.append(dict(zip(fieldnames, values)))
-    return rows, fieldnames, enc
+            rows.append({key: value if value is not None else "" for key, value in row.items()})
+    return rows, fields
 
 
-def normalize_text(x):
-    if x is None:
-        return ""
-    return " ".join(str(x).strip().split())
+def normalize_text(value):
+    return " ".join(str(value or "").strip().split())
 
 
 def split_funding_details(value):
-    value = normalize_text(value)
+    return [item for x in normalize_text(value).split(";")
+            if (item := normalize_text(x))]
 
-    if value == "":
-        return []
 
-    return [
-        normalize_text(item)
-        for item in value.split(";")
-        if normalize_text(item)
-    ]
+def build_mapping(rows):
+    # Only use explicit Funding_Details -> Funder_full_name rules.
+    exact = defaultdict(list)
+    for row in rows:
+        key = "; ".join(split_funding_details(row.get("Funding_Details")))
+        names = split_funding_details(row.get("Funder_full_name"))
+        if not key or not names:
+            continue
+        for name in names:
+            if name not in exact[key]:
+                exact[key].append(name)
+    return dict(exact)
+
+
+def iter_funding_items(value, exact):
+    # Prefer longest explicit rules, including the rare rule containing ';'.
+    parts = split_funding_details(value)
+    max_parts = max((len(key.split(";")) for key in exact), default=1)
+    i = 0
+    while i < len(parts):
+        for length in range(min(max_parts, len(parts) - i), 1, -1):
+            key = "; ".join(parts[i:i + length])
+            if key in exact:
+                yield key
+                i += length
+                break
+        else:
+            yield parts[i]
+            i += 1
+
+
+def write_csv(path, fields, rows):
+    with path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(rows)
 
 
 def main():
-    rows_eid, fields_eid, enc_eid = read_csv_dicts(FILE_EID)
-    rows_map, fields_map, enc_map = read_csv_dicts(FILE_MAP)
+    rows_eid, fields_eid = read_csv_dicts(FILE_EID)
+    rows_map, fields_map = read_csv_dicts(FILE_MAP)
+    for path, fields, required in (
+        (FILE_EID, fields_eid, {"EID", "Funding Details"}),
+        (FILE_MAP, fields_map, {"Funding_Details", "Funder_full_name"}),
+    ):
+        missing = required - set(fields)
+        if missing:
+            raise ValueError(f"{path.name} missing columns: {sorted(missing)}")
 
-    required_eid_cols = {"EID", "Funding Details"}
-    required_map_cols = {"Funding_Details", "Funder_full_name"}
-
-    missing_eid = required_eid_cols - set(fields_eid)
-    missing_map = required_map_cols - set(fields_map)
-
-    if missing_eid:
-        raise ValueError(f"5_chemicalscleaned.csv missing columns: {missing_eid}")
-
-    if missing_map:
-        raise ValueError(f"fundingclean.csv missing columns: {missing_map}")
-
-    # Map each funding detail to one or more standardized funders.
-    funding_to_records = {}
-    seen_records = set()
-
-    for r in rows_map:
-        key = normalize_text(r.get("Funding_Details"))
-        funder = normalize_text(r.get("Funder_full_name"))
-
-        if not key or not funder:
-            continue
-
-        rec = {
-            "Matched_Funding_Details": normalize_text(r.get("Funding_Details")),
-            "Funder_full_name": funder,
-        }
-
-        for col in FUNDER_INFO_COLS:
-            rec[col] = normalize_text(r.get(col)) if col in fields_map else ""
-
-        sig = (
-            key,
-            rec["Matched_Funding_Details"],
-            rec["Funder_full_name"],
-            rec["funder_abbr"],
-            rec["funder_area"],
-            rec["funder_num"],
-        )
-
-        if sig not in seen_records:
-            funding_to_records.setdefault(key, []).append(rec)
-            seen_records.add(sig)
-
+    exact = build_mapping(rows_map)
     output_rows = []
     cleaned_rows = []
+    unmatched = set()
+    all_funders = set()
+    funder_list_records = set()
     modified_rows = 0
 
     for row in rows_eid:
         eid = normalize_text(row.get("EID"))
-        original_funding_details = normalize_text(row.get("Funding Details"))
+        original = normalize_text(row.get("Funding Details"))
         cleaned_row = row.copy()
         cleaned_terms = []
-        seen_cleaned_terms = set()
+        seen_terms = set()
+        seen_audit = set()
 
-        def add_cleaned_term(term):
-            if term and term not in seen_cleaned_terms:
+        def add_term(term):
+            if term and term not in seen_terms:
                 cleaned_terms.append(term)
-                seen_cleaned_terms.add(term)
+                seen_terms.add(term)
 
-        # Preserve records without funding information.
-        if original_funding_details == "":
-            output_rows.append({
-                "EID": eid,
-                "Funding Details": "",
-                "Matched_Funding_Details": EMPTY_FUNDING_DETAILS,
-                "Funder_full_name": EMPTY_FUNDING_DETAILS,
-                "funder_abbr": "",
-                "funder_area": "",
-                "funder_num": "",
-            })
-            cleaned_row["Funding Details"] = ""
-            cleaned_rows.append(cleaned_row)
-            continue
+        def add_audit(item, name):
+            # Keep traceability for unmatched records; count matched funders
+            # only once per publication row, even if several grants match.
+            signature = (name, item if name == NOT_FOUND else "")
+            if signature not in seen_audit:
+                output_rows.append({
+                    "EID": eid,
+                    "Funding Details": original,
+                    "Matched_Funding_Details": item,
+                    "Funder_full_name": name,
+                })
+                seen_audit.add(signature)
 
-        funding_items = split_funding_details(original_funding_details)
+        items = list(iter_funding_items(original, exact))
+        if not items:
+            add_audit(EMPTY_FUNDING_DETAILS, EMPTY_FUNDING_DETAILS)
 
-        # Deduplicate funders within each publication record.
-        seen_funders_for_this_eid = set()
-        seen_unmatched_for_this_eid = set()
-
-        for funding_item in funding_items:
-            key = normalize_text(funding_item)
-            matched_records = funding_to_records.get(key, [])
-
-            if matched_records:
-                for rec in matched_records:
-                    funder = rec["Funder_full_name"]
-                    add_cleaned_term(funder)
-
-                    if funder not in seen_funders_for_this_eid:
-                        output_rows.append({
-                            "EID": eid,
-
-                            # Original funding details for this publication.
-                            "Funding Details": original_funding_details,
-
-                            # Matched entry in the mapping table.
-                            "Matched_Funding_Details": rec["Matched_Funding_Details"],
-
-                            # Standardized funder information.
-                            "Funder_full_name": rec["Funder_full_name"],
-                            "funder_abbr": rec["funder_abbr"],
-                            "funder_area": rec["funder_area"],
-                            "funder_num": rec["funder_num"],
-                        })
-
-                        seen_funders_for_this_eid.add(funder)
-
+        for item in items:
+            names = exact.get(item)
+            if names:
+                for name in names:
+                    add_term(name)
+                    funder_list_records.add((item, name, "MATCHED"))
+                    add_audit(item, name)
             else:
-                # Keep unmatched funding details in the cleaned dataset.
-                add_cleaned_term(funding_item)
-                if key not in seen_unmatched_for_this_eid:
-                    output_rows.append({
-                        "EID": eid,
-                        "Funding Details": original_funding_details,
-                        "Matched_Funding_Details": funding_item,
-                        "Funder_full_name": NOT_FOUND,
-                        "funder_abbr": "",
-                        "funder_area": "",
-                        "funder_num": "",
-                    })
+                # Preserve unmatched source text for manual review.
+                add_term(item)
+                add_audit(item, NOT_FOUND)
+                unmatched.add(item)
+                funder_list_records.add((item, item, NOT_FOUND))
 
-                    seen_unmatched_for_this_eid.add(key)
-
-        # Replace only the Funding Details column, preserving row order.
+        # Replace only the original Funding Details field with full names.
+        # Preserve all other original fields, publication order and row count.
         cleaned_row["Funding Details"] = "; ".join(cleaned_terms)
         cleaned_rows.append(cleaned_row)
+        # Collect unique funder names from the cleaned publication records.
+        all_funders.update(cleaned_terms)
         modified_rows += int(cleaned_row["Funding Details"] != row.get("Funding Details", ""))
 
-    output_cols = [
-        "EID",
-        "Funding Details",
-        "Matched_Funding_Details",
-        "Funder_full_name",
-        "funder_abbr",
-        "funder_area",
-        "funder_num",
-    ]
-
-    with open(OUTPUT, "w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=output_cols)
-        writer.writeheader()
-        writer.writerows(output_rows)
-
     assert len(cleaned_rows) == len(rows_eid)
+    write_csv(OUTPUT, ["EID", "Funding Details", "Matched_Funding_Details", "Funder_full_name"], output_rows)
+    write_csv(OUTPUT_CLEANED, fields_eid, cleaned_rows)
+    # Keep every distinct original funding entry and its matching outcome.
+    # Several original entries may map to the same standardized funder.
+    write_csv(
+        OUTPUT_FUNDER_LIST,
+        ["Funding_Details", "Funder_full_name", "Match_status"],
+        (
+            {"Funding_Details": item, "Funder_full_name": name, "Match_status": status}
+            for item, name, status in sorted(
+                funder_list_records,
+                key=lambda x: (x[1].casefold(), x[1], x[0].casefold(), x[0], x[2]),
+            )
+        ),
+    )
+    print(f"Unique original-to-funder records: {len(funder_list_records)}")
+    print(f"Unique funders in cleaned dataset: {len(all_funders)}")
+    print(f"Funder list: {OUTPUT_FUNDER_LIST}")
+    print(f"Publications: {len(rows_eid)}")
+    print(f"Modified rows: {modified_rows}")
+    print(f"Unique unmatched funding details: {len(unmatched)}")
+    print(f"Matching report: {OUTPUT}")
+    print(f"Cleaned dataset: {OUTPUT_CLEANED}")
 
-    with open(OUTPUT_CLEANED, "w", encoding="utf-8", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=fields_eid)
-        writer.writeheader()
-        writer.writerows(cleaned_rows)
 
 if __name__ == "__main__":
     main()

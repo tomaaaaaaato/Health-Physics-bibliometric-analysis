@@ -1,14 +1,14 @@
-Funding_Details,Funder_full_name,funder_abbr,funder_area,funder_num
+ÔªøFunding_Details,Funder_full_name,funder_abbr,funder_area,funder_num
 &Wireless Forum; Mobile & Wireless Forum,Mobile & Wireless Forum,,International,
 "A.T. Still University, ATSU",A.T. Still University,ATSU,USA,
 "Academic Promotion Program of Shandong First Medical University, (2019QL007)",Academic Promotion Program of Shandong First Medical University,,China,2019QL007
 Advanced Medical Isotope Corporation,Advanced Medical Isotope Corporation,,USA,
 Aeolus Inc.,Aeolus Inc.,,USA,
-"AFRRI, (AFR-B4-4313, RBB44313)",Armed Forces Radiobiology Research Institute,AFRRI,USA,"AFR-B4-4313, RBB44313"
-"Air Force Office of Scientific Research, AFOSR",Air Force Office of Scientific Research,AFOSR,USA,
-"Air Force Office of Scientific Research, AFOSR, (FA9550-13-1-0047)",Air Force Office of Scientific Research,AFOSR,USA,FA9550-13-1-0047
-"Air Force Office of Scientific Research, AFOSR, (FA9550-19-1-0413)",Air Force Office of Scientific Research,AFOSR,USA,FA9550-19-1-0413
-"Air Force Research Laboratory, AFRL",Air Force Research Laboratory,AFRL,USA,
+"AFRRI, (AFR-B4-4313, RBB44313)",United States Air Force,USAF,USA,"AFR-B4-4313, RBB44313"
+"Air Force Office of Scientific Research, AFOSR",United States Air Force,USAF,USA,
+"Air Force Office of Scientific Research, AFOSR, (FA9550-13-1-0047)",United States Air Force,USAF,USA,FA9550-13-1-0047
+"Air Force Office of Scientific Research, AFOSR, (FA9550-19-1-0413)",United States Air Force,USAF,USA,FA9550-19-1-0413
+"Air Force Research Laboratory, AFRL",United States Air Force,USAF,USA,
 Allgemeine Unfallversicherungsanstalt,General Accident Insurance Institution,,Austria,
 "American Association for Cancer Research, AACR",American Association for Cancer Research,AACR,USA,
 "American Association of Physicists in Medicine, AAPM",American Association of Physicists in Medicine,AAPM,USA,
@@ -24,12 +24,12 @@ Asklepios Biosciences,Asklepios Biosciences,,USA,
 Atomic Energy Council in Taiwan,Atomic Energy Council,AEC,Taiwan,
 "Atomic Energy Council, AEC",Atomic Energy Council,AEC,Taiwan,
 "Atomic Energy of Canada Limited, AECL",Atomic Energy of Canada Limited,AECL,Canada,
-Atomic Energy of Canada Limited°Øs Federal Nuclear Science and Technology Workplan,Atomic Energy of Canada Limited,AECL,Canada,
+Atomic Energy of Canada Limited‚Äôs Federal Nuclear Science and Technology Workplan,Atomic Energy of Canada Limited,AECL,Canada,
 "Australia Council for the Arts, Australian Government",Australia Council for the Arts,,Australia,
 Australian Radiation Protection and Nuclear Safety Agency,Australian Radiation Protection and Nuclear Safety Agency,,Australia,
 Australian Radiation Protection and Nuclear Safety Agency and the Cancer Council Victoria,Australian Radiation Protection and Nuclear Safety Agency,,Australia,
 AustralianRadiation Protection and Nuclear SafetyAgency,Australian Radiation Protection and Nuclear Safety Agency,,Australia,
-Austrian Workers°Ø Compensation Board,Austrian Workers°Ø Compensation Board,,Australia,
+Austrian Workers‚Äô Compensation Board,Austrian Workers‚Äô Compensation Board,,Australia,
 AVIESAN,French National Alliance for Life Sciences and Health,AVIESAN,France,
 Babcock & Wilcox Company,Babcock & Wilcox Company,,USA,
 Baltimore VA Medical Center,Baltimore VA Medical Center,,USA,
@@ -37,7 +37,7 @@ Bartol Research Institute,Bartol Research Institute,,USA,
 "Basic Energy Sciences, BES",Basic Energy Sciences,BES,USA,
 "Basic Energy Sciences, BES, (DE-AC02-76SF00515)",Basic Energy Sciences,BES,USA,DE-AC02-76SF00515
 "Biological and Environmental Research, BER",Biological and Environmental Research,BER,USA,
-"Biological and Environmental Research, BER, (DE-SC©\00012530)",Biological and Environmental Research,BER,USA,DE-SC©\00012530
+"Biological and Environmental Research, BER, (DE-SC‚Äê00012530)",Biological and Environmental Research,BER,USA,DE-SC‚Äê00012530
 "Biomedical Advanced Research and Development Authority, BARDA",Biomedical Advanced Research and Development Authority,BARDA,USA,
 "Biomedical Advanced Research and Development Authority, BARDA, (HHSO100201100007C)",Biomedical Advanced Research and Development Authority,BARDA,USA,HHSO100201100007C
 "Biomedical Advanced Research and Development Authority, BARDA, (HHSO100201300023C)",Biomedical Advanced Research and Development Authority,BARDA,USA,HHSO100201300023C
@@ -48,15 +48,15 @@ BMBF,Federal Ministry of Education and Research,BMBF,Germany,
 Building and Nuclear Safety (BMUB),Building and Nuclear Safety ,BMUB,Germany,
 "Bulgarian National Science Fund, BNSF",Bulgarian National Science Fund,BNSF,Bulgaria,
 "Bulgarian National Science Fund, BNSF, (KP-06-N58/9, 22.11.2021)",Bulgarian National Science Fund,BNSF,Bulgaria,"KP-06-N58/9, 22.11.2021"
-"Bundesamt f®πr Strahlenschutz, BfS",Federal Office for Radiation Protection,BfS,Germany,
-"Bundesamt f®πr Strahlenschutz, BfS, (3609S70005, 3611S60012)",Federal Office for Radiation Protection,BfS,Germany,"3609S70005, 3611S60012"
-Bundesministerium f®πr Bildung und Forschung,Federal Ministry of Education and Research,BMBF,Germany,
-"Bundesministerium f®πr Bildung und Forschung, BMBF",Federal Ministry of Education and Research,BMBF,Germany,
-"Bundesministerium f®πr Bildung und Forschung, BMBF, (02NUK057A)",Federal Ministry of Education and Research,BMBF,Germany,02NUK057A
-"Bundesministerium f®πr Klimaschutz, Umwelt, Energie, Mobilit?t, Innovation und Technologie, BMK",Austrian Federal Ministry for Climate Action,BMK,Austria,
-"Bundesministerium f®πr Umwelt, Naturschutz und Reaktorsicherheit, BMU","Federal Ministry for the Environment, Nature Conservation and Nuclear Safety",BMU,Germany,
-"Bundesministerium f®πr Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz, BMUV","Federal Ministry for the Environment, Nature Conservation, Nuclear Safety and Consumer Protection",BMUV,Germany,
-"Bundesministerium f®πr Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz, BMUV, (3619I02420)","Federal Ministry for the Environment, Nature Conservation, Nuclear Safety and Consumer Protection",BMUV,Germany,3619I02420
+"Bundesamt f√ºr Strahlenschutz, BfS",Federal Office for Radiation Protection,BfS,Germany,
+"Bundesamt f√ºr Strahlenschutz, BfS, (3609S70005, 3611S60012)",Federal Office for Radiation Protection,BfS,Germany,"3609S70005, 3611S60012"
+Bundesministerium f√ºr Bildung und Forschung,Federal Ministry of Education and Research,BMBF,Germany,
+"Bundesministerium f√ºr Bildung und Forschung, BMBF",Federal Ministry of Education and Research,BMBF,Germany,
+"Bundesministerium f√ºr Bildung und Forschung, BMBF, (02NUK057A)",Federal Ministry of Education and Research,BMBF,Germany,02NUK057A
+"Bundesministerium f√ºr Klimaschutz, Umwelt, Energie, Mobilit?t, Innovation und Technologie, BMK",Austrian Federal Ministry for Climate Action,BMK,Austria,
+"Bundesministerium f√ºr Umwelt, Naturschutz und Reaktorsicherheit, BMU","Federal Ministry for the Environment, Nature Conservation and Nuclear Safety",BMU,Germany,
+"Bundesministerium f√ºr Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz, BMUV","Federal Ministry for the Environment, Nature Conservation, Nuclear Safety and Consumer Protection",BMUV,Germany,
+"Bundesministerium f√ºr Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz, BMUV, (3619I02420)","Federal Ministry for the Environment, Nature Conservation, Nuclear Safety and Consumer Protection",BMUV,Germany,3619I02420
 "Canada Foundation for Innovation, CFI",Canada Foundation for Innovation,CFI,Canada,
 Canadian Department of National Defence,Canadian Department of National Defence,,Canada,
 Canadian government granting council,Canadian government granting council,,Canada,
@@ -89,28 +89,28 @@ China Postdoctoral Science Foundation,China Postdoctoral Science Foundation,,Chi
 Chiyoda Technol Cooperation,Chiyoda Technol Cooperation,,Japan,
 "Chonnam National University, (2012-0747)",Chonnam National University,,South Korea,2012-0747
 Chugai Pharmaceutical,Chugai Pharmaceutical,,Japan,
-"Consejo Nacional de Investigaciones Cient®™ficas y T®¶cnicas, CONICET, (PIP 112 201501 00334)",National Scientific and Technical Research Council,CONICET,Argentina,PIP 112 201501 00334
-"Conselho Nacional de Desenvolvimento Cient®™fico e Tecnol®Ægico, CNPq",National Council for Scientific and Technological Development,CNPq,Brazil,
-"Conselho Nacional de Desenvolvimento Cient®™fico e Tecnol®Ægico, CNPq, (305463/2020-9, 308090/2016-0)",National Council for Scientific and Technological Development,CNPq,Brazil,"305463/2020-9, 308090/2016-0"
-"Conselho Nacional de Desenvolvimento Cient®™fico e Tecnol®Ægico, CNPq, (308090/2016-0, 420699/2016-3, 421603/2016-0, 427010/2016-0)",National Council for Scientific and Technological Development,CNPq,Brazil,"308090/2016-0, 420699/2016-3, 421603/2016-0, 427010/2016-0"
-"Conselho Nacional de Desenvolvimento Cient®™fico e Tecnol®Ægico, CNPq, (471159/2004-2)",National Council for Scientific and Technological Development,CNPq,Brazil,471159/2004-2
+"Consejo Nacional de Investigaciones Cient√≠ficas y T√©cnicas, CONICET, (PIP 112 201501 00334)",National Scientific and Technical Research Council,CONICET,Argentina,PIP 112 201501 00334
+"Conselho Nacional de Desenvolvimento Cient√≠fico e Tecnol√≥gico, CNPq",National Council for Scientific and Technological Development,CNPq,Brazil,
+"Conselho Nacional de Desenvolvimento Cient√≠fico e Tecnol√≥gico, CNPq, (305463/2020-9, 308090/2016-0)",National Council for Scientific and Technological Development,CNPq,Brazil,"305463/2020-9, 308090/2016-0"
+"Conselho Nacional de Desenvolvimento Cient√≠fico e Tecnol√≥gico, CNPq, (308090/2016-0, 420699/2016-3, 421603/2016-0, 427010/2016-0)",National Council for Scientific and Technological Development,CNPq,Brazil,"308090/2016-0, 420699/2016-3, 421603/2016-0, 427010/2016-0"
+"Conselho Nacional de Desenvolvimento Cient√≠fico e Tecnol√≥gico, CNPq, (471159/2004-2)",National Council for Scientific and Technological Development,CNPq,Brazil,471159/2004-2
 Consortium for Verification Technology,Consortium for Verification Technology,,USA,
 Construct Programof the Key Discipline inHunan Province.MuhammadRafique,Construct Program of the Key Discipline in Hunan Province,,China,
-"Coordena??o de Aperfei?oamento de Pessoal de N®™vel Superior, CAPES",Coordination for the Improvement of Higher Education Personnel,CAPES,Brazil,
-"Coordena??o de Aperfei?oamento de Pessoal de N®™vel Superior, CAPES, (8881.157892/2017-01)",Coordination for the Improvement of Higher Education Personnel,CAPES,Brazil,8881.157892/2017-01
+"Coordena??o de Aperfei?oamento de Pessoal de N√≠vel Superior, CAPES",Coordination for the Improvement of Higher Education Personnel,CAPES,Brazil,
+"Coordena??o de Aperfei?oamento de Pessoal de N√≠vel Superior, CAPES, (8881.157892/2017-01)",Coordination for the Improvement of Higher Education Personnel,CAPES,Brazil,8881.157892/2017-01
 Coordination for Higher Education Staff Development,Coordination for Higher Education Staff Development,,Brazil,
 CRUK Manchester Institute,Cancer Research UK Manchester Institute,,UK,
 Deanship of Scientific Research at Princess Nourah Bint Abdulrahman University,Deanship of Scientific Research at Princess Nourah Bint Abdulrahman University,,Saudi Arabia,
 "Defense Industrial Technology Development Program, (JCKY2016403C001)",Defense Industrial Technology Development Program,,China,JCKY2016403C001
 Defense Threat Reduction Agency,Defense Threat Reduction Agency,DTRA,USA,
 "Defense Threat Reduction Agency, DTRA",Defense Threat Reduction Agency,DTRA,USA,
-"Defense Threat Reduction Agency, DTRA, (HDTRA1©\15©\C©\0002)",Defense Threat Reduction Agency,DTRA,USA,HDTRA1©\15©\C©\0002
+"Defense Threat Reduction Agency, DTRA, (HDTRA1‚Äê15‚ÄêC‚Äê0002)",Defense Threat Reduction Agency,DTRA,USA,HDTRA1‚Äê15‚ÄêC‚Äê0002
 "Defense Threat Reduction Agency, DTRA, (HDTRA1-17-0002)",Defense Threat Reduction Agency,DTRA,USA,HDTRA1-17-0002
 "Defense Threat Reduction Agency, DTRA, (HDTRA1-17-1-0002)",Defense Threat Reduction Agency,DTRA,USA,HDTRA1-17-1-0002
 Department of Energy Minority Serving Institutions Partnership Program,Department of Energy,DOE,USA,
 "Department of Energy National Nuclear Security Administration Consortium for Verification Technology, (DE-NA0002534)",Department of Energy,DOE,USA,DE-NA0002534
 Department of Energy Small Business Innovation Research,Department of Energy,DOE,USA,
-"Department of Energy°Øs National Nuclear Security Administration Nevada Field Office, (89233122CNA000255)",Department of Energy,DOE,USA,89233122CNA000255
+"Department of Energy‚Äôs National Nuclear Security Administration Nevada Field Office, (89233122CNA000255)",Department of Energy,DOE,USA,89233122CNA000255
 "Department of Human Services, DHS",Department of Homeland Security,DHS,USA,
 "Directorate-General for International Partnerships, INTPA",Directorate-General for International Partnerships,INTPA,European Union,
 "Division of Cancer Epidemiology and Genetics, DCEG",National Institutes of Health,NIH,USA,
@@ -125,7 +125,7 @@ EaSI,EU Programme for Employment and Social Innovation,,European Union,
 Egg Medical,Egg Medical,,USA,
 "Electric Power Research Institute, EPRI",Electric Power Research Institute,EPRI,USA,
 "Electric Power Research Institute, EPRI, (0010007196)",Electric Power Research Institute,EPRI,USA,10007196
-"?lectricit®¶ de France, EDF SA",?lectricit®¶ de France,EDF,France,
+"?lectricit√© de France, EDF SA",?lectricit√© de France,EDF,France,
 "Elizabeth Dole Foundation, EDF",Elizabeth Dole Foundation,EDF,USA,
 Energy Research and Development Administration,Department of Energy,DOE,USA,
 "Engineering Research Centers, ERC",Engineering Research Centers,ERC,USA,
@@ -141,7 +141,7 @@ European Commission,European Commission,EC,European Union,
 "European Commission, EC",European Commission,EC,European Union,
 "European Regional Development Fund, FEDER",European Regional Development Fund,FEDER,European Union,
 European Union and Greek national funds,European Union and Greek national funds,,European Union,
-"European Union°Øs FP7, (213007)",Seventh Framework Programme,,European Union,213007
+"European Union‚Äôs FP7, (213007)",Seventh Framework Programme,,European Union,213007
 Excellent Talents Program of Hengyang Normal University of China,Excellent Talents Program of Hengyang Normal University of China,,China,
 Exubrion Therapeutics,Exubrion Therapeutics,,USA,
 ExxonMobil Foundation,ExxonMobil Foundation,,USA,
@@ -161,10 +161,10 @@ Foundation for Research Support of the State of Rio de Janeiro,Foundation for Re
 "FP7 Nuclear Fission, Safety and Radiation Protection",Seventh Framework Programme,,European Union,
 "Fukushima Medical University, (1892)",Fukushima Medical University,,Japan,
 Fulbright Portugal,Fulbright Portugal,,Portugal,
-"Funda??o Carlos Chagas Filho de Amparo ®§ Pesquisa do Estado do Rio de Janeiro, FAPERJ",Carlos Chagas Filho Foundation for Research Support of the State of Rio de Janeiro,FAPERJ,Brazil,
-"Funda??o de Amparo ®§ Pesquisa do Estado de Minas Gerais, FAPEMIG, (APQ-02934-15, APQ-03049-15)",Research Support Foundation of the State of Minas Gerais,FAPEMIG,Brazil,"APQ-02934-15, APQ-03049-15"
-"Funda??o de Amparo ®§ Pesquisa do Estado de Minas Gerais, FAPEMIG, (CRA 25/03, CRA APQ 0848-5.02/07)",Research Support Foundation of the State of Minas Gerais,FAPEMIG,Brazil,"CRA 25/03, CRA APQ 0848-5.02/07"
-"Funda??o de Apoio ®§ Pesquisa e ®§ Inova??o Tecnol®Ægica do Estado de Sergipe, FAPITEC-SE",Foundation for Support to Research and Technological Innovation of the State of Sergipe,FAPITEC-SE,Brazil,
+"Funda??o Carlos Chagas Filho de Amparo √† Pesquisa do Estado do Rio de Janeiro, FAPERJ",Carlos Chagas Filho Foundation for Research Support of the State of Rio de Janeiro,FAPERJ,Brazil,
+"Funda??o de Amparo √† Pesquisa do Estado de Minas Gerais, FAPEMIG, (APQ-02934-15, APQ-03049-15)",Research Support Foundation of the State of Minas Gerais,FAPEMIG,Brazil,"APQ-02934-15, APQ-03049-15"
+"Funda??o de Amparo √† Pesquisa do Estado de Minas Gerais, FAPEMIG, (CRA 25/03, CRA APQ 0848-5.02/07)",Research Support Foundation of the State of Minas Gerais,FAPEMIG,Brazil,"CRA 25/03, CRA APQ 0848-5.02/07"
+"Funda??o de Apoio √† Pesquisa e √† Inova??o Tecnol√≥gica do Estado de Sergipe, FAPITEC-SE",Foundation for Support to Research and Technological Innovation of the State of Sergipe,FAPITEC-SE,Brazil,
 Gansu Provincial Center for Disease Control and Prevention,Gansu Provincial Center for Disease Control and Prevention,,China,
 "General Secretariat for Research and Technology, GSRT",General Secretariat for Research and Technology,GSRT,Greece,
 Georgetown University,Georgetown University,,USA,
@@ -174,14 +174,14 @@ German Federal Ministry for the Environment,German Federal Ministry for the Envi
 "German Federal Ministry of Defense, (E/U2AD/CF520/DF554)",German Federal Ministry of Defense,,Germany,E/U2AD/CF520/DF554
 German Federal Office of Radiation Protection,German Federal Office of Radiation Protection,BfS,Germany,
 German Ministry of Defense,German Ministry of Defense,,Germany,
-"Gesellschaft f®πr Anlagen, (3621S62520)",Gesellschaft f®πr Anlagen- und Reaktorsicherheit,,Germany,3621S62520
+"Gesellschaft f√ºr Anlagen, (3621S62520)",Gesellschaft f√ºr Anlagen- und Reaktorsicherheit,,Germany,3621S62520
 Global Platform for Syrian Students,Global Platform for Syrian Students,,Portugal,
 "Graduate School of Public Health, University of Pittsburgh",University of Pittsburgh,,USA,
-"Guangdong Province Hospital for Occupational Disease Prevention and Treatment®C Guangdong Provincial Key Laboratory of Occupational Disease Prevention and Treatment, (2017B030314152)",Guangdong Province Hospital for Occupational Disease Prevention and Treatment,,China,2017B030314152
+"Guangdong Province Hospital for Occupational Disease Prevention and Treatment‚Äì Guangdong Provincial Key Laboratory of Occupational Disease Prevention and Treatment, (2017B030314152)",Guangdong Province Hospital for Occupational Disease Prevention and Treatment,,China,2017B030314152
 Health Canada,Health Canada,,Canada,
 Health Commission of Gansu Province,Health Commission of Gansu Province,,China,
 "Health Commission of Gansu Province, (GSWSKY2018-48)",Health Commission of Gansu Province,,China,GSWSKY2018-48
-"Health Commission of Gansu Province, (GSWSKY2018®C48)",Health Commission of Gansu Province,,China,GSWSKY2018®C48
+"Health Commission of Gansu Province, (GSWSKY2018‚Äì48)",Health Commission of Gansu Province,,China,GSWSKY2018‚Äì48
 "Health Commission of Suzhou, (SZYJTD201904)",Health Commission of Suzhou,,China,SZYJTD201904
 Health Physics Society,Health Physics Society,,USA,
 "Health Services Research and Development, HSR&D",Health Services Research and Development,HSR&D,USA,
@@ -194,7 +194,7 @@ Homestake Mining Company of California,Homestake Mining Company of California,,U
 HPS,Health Physics Society,,USA,
 "Hrvatska Zaklada za Znanost, HRZZ",Croatian Science Foundation,HRZZ,Croatia,
 "Hrvatska Zaklada za Znanost, HRZZ, (3522)",Croatian Science Foundation,HRZZ,Croatia,3522
-"Hrvatska Zaklada za Znanost, HRZZ, (3522, NRC-HQ©\84©\14©\G©\0059)",Croatian Science Foundation,HRZZ,Croatia,"3522, NRC-HQ©\84©\14©\G©\0059"
+"Hrvatska Zaklada za Znanost, HRZZ, (3522, NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0059)",Croatian Science Foundation,HRZZ,Croatia,"3522, NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0059"
 HSARPA,Homeland Security Advanced Research Projects Agency,,USA,
 HSC Nuclear Medicine Physician Trust Fund,HSC Nuclear Medicine Physician Trust Fund,,USA,
 HS-STEM,"Homeland Security Science, Technology, Engineering, and Mathematics Career Development Grants Program",,USA,
@@ -213,14 +213,14 @@ INAIL,National Institute for Insurance against Accidents at Work,,Italy,
 INIRC,International Nuclear Information Research Center,INIRC,Japan,
 "INL Advanced Test Reactor RadiologicalMeasurements Laboratory, (DE-AC07-05ID14517)",Idaho National Laboratory Advanced Test Reactor Radiological Measurements Laboratory,,USA,DE-AC07-05ID14517
 INMAS,Institute of Nuclear Medicine and Allied Sciences,INMAS,India,
-"Innosuisse - Schweizerische Agentur f®πr Innovationsf?rderung, Innosuisse, (58133.1)",Swiss Innovation Agency,Innosuisse,Switzerland,58133.1
+"Innosuisse - Schweizerische Agentur f√ºr Innovationsf?rderung, Innosuisse, (58133.1)",Swiss Innovation Agency,Innosuisse,Switzerland,58133.1
 "Institut Galien, (IRSN/ PSE-SANTE/SESANE/GSEA)",Institut Galien,,France,IRSN/ PSE-SANTE/SESANE/GSEA
-"Institut National de la Sant®¶ et de la Recherche M®¶dicale, Inserm",French National Institute of Health and Medical Research,Inserm,France,
+"Institut National de la Sant√© et de la Recherche M√©dicale, Inserm",French National Institute of Health and Medical Research,Inserm,France,
 "Institut National Du Cancer, INCa",French National Cancer Institute,INCa,France,
 Institute of Geological and Mining Research,Institute of Geological and Mining Research,,France,
 "Institute of Nuclear Energy Research, INER",Institute of Nuclear Energy Research,INER,Cameroon,
-"Instituto Ant®¢rtico Argentino, IAA",Argentine Antarctic Institute,IAA,Taiwan,
-"Instituto Ant®¢rtico Argentino, IAA, (16FED1605629)",Argentine Antarctic Institute,IAA,Argentina,16FED1605629
+"Instituto Ant√°rtico Argentino, IAA",Argentine Antarctic Institute,IAA,Taiwan,
+"Instituto Ant√°rtico Argentino, IAA, (16FED1605629)",Argentine Antarctic Institute,IAA,Argentina,16FED1605629
 "International Atomic Energy Agency, IAEA",International Atomic Energy Agency,IAEA,Argentina,
 "International Atomic Energy Agency, IAEA, (CMR9009)",International Atomic Energy Agency,IAEA,International,CMR9009
 "International Atomic Energy Agency, IAEA, (E3.50.10 MEDBIODOSE)",International Atomic Energy Agency,IAEA,International,E3.50.10 MEDBIODOSE
@@ -229,9 +229,9 @@ International Radiation Protection Association (IRPA),International Radiation Pr
 "Iran National Science Foundation, INSF, (96006106)",Iran National Science Foundation,INSF,Iran,96006106
 "Istituto Nazionale per l'Assicurazione Contro Gli Infortuni sul Lavoro, INAIL",National Institute for Insurance against Accidents at Work,INAIL,Italy,
 Italian Workers Compensation Authority,National Institute for Insurance against Accidents at Work,,Italy,
-"Italian Workers°Ø Compensation Authority, (36/2022)",National Institute for Insurance against Accidents at Work,,Italy,36/2022
+"Italian Workers‚Äô Compensation Authority, (36/2022)",National Institute for Insurance against Accidents at Work,,Italy,36/2022
 "Japan Atomic Energy Agency, JAEA",Japan Atomic Energy Agency,JAEA,Japan,
-"Japan Industrial Disease Clinical Research, (150803©\02)",Japan Industrial Disease Clinical Research,,Japan,150803©\02
+"Japan Industrial Disease Clinical Research, (150803‚Äê02)",Japan Industrial Disease Clinical Research,,Japan,150803‚Äê02
 "Japan Society for the Promotion of Science, JSPS",Japan Society for the Promotion of Science,JSPS,Japan,
 "Japan Society for the Promotion of Science, JSPS, (16H03062)",Japan Society for the Promotion of Science,JSPS,Japan,16H03062
 "Japan Society for the Promotion of Science, JSPS, (16K09027, 17K09071)",Japan Society for the Promotion of Science,JSPS,Japan,"16K09027, 17K09071"
@@ -263,7 +263,7 @@ Italian Workers Compensation Authority,National Institute for Insurance against 
 "Japan Society for the Promotion of Science, KAKEN, (JP18K10003)",Japan Society for the Promotion of Science,JSPS,Japan,JP18K10003
 "Japan Society for the Promotion of Science, KAKEN, (JP19K02331)",Japan Society for the Promotion of Science,JSPS,Japan,JP19K02331
 "Japan Society for the Promotion of Science, KAKEN, (S18100)",Japan Society for the Promotion of Science,JSPS,Japan,S18100
-Japan°Øs MHLW,"Ministry of Health, Labour and Welfare of Japan",,Japan,
+Japan‚Äôs MHLW,"Ministry of Health, Labour and Welfare of Japan",,Japan,
 "John D. and Catherine T. MacArthur Foundation, JDCTMF",John D. and Catherine T. MacArthur Foundation,JDCTMF,USA,
 Joint Non-Lethal Weapons Directorate,Joint Non-Lethal Weapons Directorate,,USA,
 "Jordan University of Science and Technology, JUST",Jordan University of Science and Technology,JUST,Jordan,
@@ -311,7 +311,7 @@ Midwest Athletes Against Childhood Cancer,Midwest Athletes Against Childhood Can
 "Ministarstvo Prosvete, Nauke i Tehnolo?kog Razvoja, MPNTR, (171007, 43009)","Ministry of Education, Science and Technological Development of Serbia",MPNTR,Serbia,"171007, 43009"
 "Ministarstvo Prosvete, Nauke i Tehnolo?kog Razvoja, MPNTR, (200017, 451-03-68/2022-14/200017)","Ministry of Education, Science and Technological Development of Serbia",MPNTR,Serbia,"200017, 451-03-68/2022-14/200017"
 "Ministerie van Volksgezondheid, Welzijn en Sport, VWS","Ministry of Health, Welfare and Sport",,Netherlands,
-"Ministerio de Ciencia y Tecnolog®™a, MICYT",Ministry of Science and Technology,MICYT,Spain,
+"Ministerio de Ciencia y Tecnolog√≠a, MICYT",Ministry of Science and Technology,MICYT,Spain,
 "Ministerio de Sanidad, Consumo y Bienestar Social, MISAN","Ministry of Health, Consumer Affairs and Social Welfare",,Spain,
 "Ministry of Defence, MOD",Ministry of Defence,MOD,UK,
 "Ministry of Defence, MOD, (DRDO/INM-313)",Ministry of Defence,MOD,UK,DRDO/INM-313
@@ -341,10 +341,10 @@ Ministry of Science and Technology in Taiwan,"Ministry of Science and Technology
 "Ministry of Science and Technology, Taiwan, MOST, (110-2221-E-110-006-MY2)","Ministry of Science and Technology, Taiwan",MOST,Taiwan,110-2221-E-110-006-MY2
 "Ministry of Science ICT and Future Planning, MSIP, (1711031808/505812016)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,1711031808/505812016
 "Ministry of Science, ICT and Future Planning, MSIP","Ministry of Science, ICT and Future Planning",MSIP,South Korea,
-"Ministry of Science, ICT and Future Planning, MSIP, (12030250314SB110, NRF©\22A20153413555)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,"12030250314SB110, NRF©\22A20153413555"
+"Ministry of Science, ICT and Future Planning, MSIP, (12030250314SB110, NRF‚Äê22A20153413555)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,"12030250314SB110, NRF‚Äê22A20153413555"
 "Ministry of Science, ICT and Future Planning, MSIP, (1705006, NRF-2016R1D1A1A09916337, NRF-2017H1A2A1046391)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,"1705006, NRF-2016R1D1A1A09916337, NRF-2017H1A2A1046391"
-"Ministry of Science, ICT and Future Planning, MSIP, (1711045551/50535©\2017, 1711045573)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,"1711045551/50535©\2017, 1711045573"
-"Ministry of Science, ICT and Future Planning, MSIP, (1711045572/50445©\2017)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,1711045572/50445©\2017
+"Ministry of Science, ICT and Future Planning, MSIP, (1711045551/50535‚Äê2017, 1711045573)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,"1711045551/50535‚Äê2017, 1711045573"
+"Ministry of Science, ICT and Future Planning, MSIP, (1711045572/50445‚Äê2017)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,1711045572/50445‚Äê2017
 "Ministry of Science, ICT and Future Planning, MSIP, (CAP22042-000)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,CAP22042-000
 "Ministry of Science, ICT and Future Planning, MSIP, (RS-2022-00143994)","Ministry of Science, ICT and Future Planning",MSIP,South Korea,RS-2022-00143994
 Ministry of Scientific Research and Innovation of Cameroon,Ministry of Scientific Research and Innovation of Cameroon,,Cameroon,
@@ -450,8 +450,8 @@ National CFIDS Foundation,National CFIDS Foundation,,USA,
 "National Council for Scientific Research in Lebanon and Saint Joseph University, (FS127)",National Council for Scientific Research in Lebanon and Saint Joseph University,,Lebanon,FS127
 National Council on Radiation Protection,National Council on Radiation Protection and Measurement,NCRP,USA,
 National Council on Radiation Protection and Measurement,National Council on Radiation Protection and Measurement,NCRP,USA,
-"National Defense Medical Center, Taiwan, (TSGH-C105©\080)",National Defense Medical Center,,Taiwan,TSGH-C105©\080
-"National Eye Institute of the NIH, (R15 EY023745©\01)",National Institutes of Health,NIH,USA,R15 EY023745©\01
+"National Defense Medical Center, Taiwan, (TSGH-C105‚Äê080)",National Defense Medical Center,,Taiwan,TSGH-C105‚Äê080
+"National Eye Institute of the NIH, (R15 EY023745‚Äê01)",National Institutes of Health,NIH,USA,R15 EY023745‚Äê01
 "National Eye Institute, NEI",National Institutes of Health,NIH,USA,
 "National Eye Institute, NEI, (R01EY001019)",National Institutes of Health,NIH,USA,R01EY001019
 "National Eye Institute, NEI, (R01EY004547)",National Institutes of Health,NIH,USA,R01EY004547
@@ -592,7 +592,7 @@ National Key Scientific Instrument and Equipment Development Projects of China,N
 "National Natural Science Foundation of China, NSFC",National Natural Science Foundation of China,NSFC,China,
 "National Natural Science Foundation of China, NSFC, (10675059, 11275093, 41503016)",National Natural Science Foundation of China,NSFC,China,"10675059, 11275093, 41503016"
 "National Natural Science Foundation of China, NSFC, (11075049, 11375058)",National Natural Science Foundation of China,NSFC,China,"11075049, 11375058"
-"National Natural Science Foundation of China, NSFC, (11275110, 11375103, 2013ZX06002001©\007, CAP1400)",National Natural Science Foundation of China,NSFC,China,"11275110, 11375103, 2013ZX06002001©\007, CAP1400"
+"National Natural Science Foundation of China, NSFC, (11275110, 11375103, 2013ZX06002001‚Äê007, CAP1400)",National Natural Science Foundation of China,NSFC,China,"11275110, 11375103, 2013ZX06002001‚Äê007, CAP1400"
 "National Natural Science Foundation of China, NSFC, (11375124, 81773364)",National Natural Science Foundation of China,NSFC,China,"11375124, 81773364"
 "National Natural Science Foundation of China, NSFC, (11475087)",National Natural Science Foundation of China,NSFC,China,11475087
 "National Natural Science Foundation of China, NSFC, (12075112)",National Natural Science Foundation of China,NSFC,China,12075112
@@ -621,12 +621,12 @@ National Nuclear Security Administration Nuclear Safety Research and Development
 "National Nuclear Security Administration, NNSA, (DE-NA0002576)",Department of Energy,DOE,USA,DE-NA0002576
 "National Nuclear Security Administration, NNSA, (DE-NA0003525)",Department of Energy,DOE,USA,DE-NA0003525
 "National Nuclear Security Administration, NNSA, (DE-NA0004141)",Department of Energy,DOE,USA,DE-NA0004141
-National Nuclear Security Administration°Øs Office of Radiological Security called the Cesium Irradiator Replacement Program,Department of Energy,DOE,USA,
+National Nuclear Security Administration‚Äôs Office of Radiological Security called the Cesium Irradiator Replacement Program,Department of Energy,DOE,USA,
 "National Recovery and Resilience Plan of the Republic of Bulgaria, (BG-RRP-2.004-0008-C01)",National Recovery and Resilience Plan of the Republic of Bulgaria,,Bulgaria,BG-RRP-2.004-0008-C01
 "National Research Council of Science and Technology, NST",National Research Council of Science and Technology,NST,South Korea,
 "National Research Council Sri Lanka, National Research Council Sri Lanka",National Research Council Sri Lanka,,Sri Lanka,
 "National Research Foundation of Korea, NRF",National Research Foundation of Korea,NRF,South Korea,
-"National Research Foundation of Korea, NRF, (2016M2B2A4911892, 2017R1C1B1011798, NRF©\2015R1D1A1A09056828)",National Research Foundation of Korea,NRF,South Korea,"2016M2B2A4911892, 2017R1C1B1011798, NRF©\2015R1D1A1A09056828"
+"National Research Foundation of Korea, NRF, (2016M2B2A4911892, 2017R1C1B1011798, NRF‚Äê2015R1D1A1A09056828)",National Research Foundation of Korea,NRF,South Korea,"2016M2B2A4911892, 2017R1C1B1011798, NRF‚Äê2015R1D1A1A09056828"
 "National Research Foundation of Korea, NRF, (2017M2A8A4015256)",National Research Foundation of Korea,NRF,South Korea,2017M2A8A4015256
 "National Research Foundation of Korea, NRF, (2017M2A8A5015143, 2020M2A8A4025462)",National Research Foundation of Korea,NRF,South Korea,"2017M2A8A5015143, 2020M2A8A4025462"
 "National Research Foundation of Korea, NRF, (2022R1C1C100809311)",National Research Foundation of Korea,NRF,South Korea,2022R1C1C100809311
@@ -670,7 +670,7 @@ Norihito Sato of Chiyoda Technol Corporation,Norihito Sato of Chiyoda Technol Co
 "North Carolina General Assembly, NCGA",North Carolina General Assembly,NCGA,USA,
 North Carolina Policy Collaboratory at the University of North Carolina at Chapel Hill,University of North Carolina at Chapel Hill,,USA,
 "North Carolina State University, NCSU",North Carolina State University,NCSU,USA,
-"North Carolina State University, NCSU, (NRC-HQ©\84©\14©\G©\0059)",North Carolina State University,NCSU,USA,NRC-HQ©\84©\14©\G©\0059
+"North Carolina State University, NCSU, (NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0059)",North Carolina State University,NCSU,USA,NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0059
 NST,National Research Council of Science and Technology,NST,South Korea,
 Nuclear Innovation Institute,Nuclear Innovation Institute,NII,Canada,
 "Nuclear Regulation Authority, NRA",Nuclear Regulation Authority,NRA,Japan,
@@ -701,11 +701,11 @@ Office of Defense,Department of Energy,DOE,USA,
 "Office of Defense Nuclear Nonproliferation R&D of the National Nuclear Security Administration, (DE-NA0002576)",Department of Energy,DOE,USA,DE-NA0002576
 "Office of Defense Nuclear Nonproliferation, DNN",Department of Energy,DOE,USA,
 Office of Health Studies,Department of Energy,DOE,USA,
-"Office of Radiation and Indoor Air, (DE-AC05©\00OR22725, DOE No. 1824 S581©\ A1)",Environmental Protection Agency,EPA,USA,"DE-AC05©\00OR22725, DOE No. 1824 S581©\ A1"
+"Office of Radiation and Indoor Air, (DE-AC05‚Äê00OR22725, DOE No. 1824 S581‚Äê A1)",Environmental Protection Agency,EPA,USA,"DE-AC05‚Äê00OR22725, DOE No. 1824 S581‚Äê A1"
 "Office of Research and Development, ORD",Environmental Protection Agency,EPA,USA,
 "Office of Research and Development, ORD, (92380201)",Environmental Protection Agency,EPA,USA,92380201
 Office of Response and Recovery,Federal Emergency Management Agency,FEMA,USA,
-"Office of Science and Technology, (HSHQPM©\15©\X©\00168)",Department of Homeland Security,DHS,USA,HSHQPM©\15©\X©\00168
+"Office of Science and Technology, (HSHQPM‚Äê15‚ÄêX‚Äê00168)",Department of Homeland Security,DHS,USA,HSHQPM‚Äê15‚ÄêX‚Äê00168
 "Office of Science, SC",Department of Energy,DOE,USA,
 "Office of Science, SC, (DE-AC02-06CH11347)",Department of Energy,DOE,USA,DE-AC02-06CH11347
 "Office of Science, SC, (DE-AC02-06CH11357)",Department of Energy,DOE,USA,DE-AC02-06CH11357
@@ -722,14 +722,14 @@ Pacific Science Center,Pacific Science Center,,USA,
 "Pan American Health Organization, PAHO",Pan American Health Organization,PAHO,International,
 Pennsylvania State University,Pennsylvania State University,,USA,
 "Plains Education and Research Center, (5T42OH009229)",Centers for Disease Control and Prevention,CDC,USA,5T42OH009229
-"Pontif®™cia Universidade Cat®Ælica de Minas Gerais, PUC-MG",Pontifical Catholic University of Minas Gerais,PUC-MG,Brazil,
+"Pontif√≠cia Universidade Cat√≥lica de Minas Gerais, PUC-MG",Pontifical Catholic University of Minas Gerais,PUC-MG,Brazil,
 "Priority Academic Program Development of Jiangsu Higher Education Institutions, PAPD",Jiangsu Provincial Department of Education,PAPD,China,
 "Program for Changjiang Scholars and Innovative Research Team in University, (IRT-13026)",Ministry of Education of China,,China,IRT-13026
 "Provincial Key Lab of Soochow University, (KJS0718)",Soochow University,,China,KJS0718
 Purdue University,Purdue University,PU,USA,
 "Purdue University, PU",Purdue University,PU,USA,
 "Purdue University, PU, (89303321CEM000080)",Purdue University,PU,USA,89303321CEM000080
-Purdue University°Øs Metastable Fluid Advanced Research Laboratory,Purdue University,,USA,
+Purdue University‚Äôs Metastable Fluid Advanced Research Laboratory,Purdue University,,USA,
 "Qazvin University of Medical Sciences, QUMS, (IR.QUMS.REC.1397.348)",Qazvin University of Medical Sciences,QUMS,Iran,IR.QUMS.REC.1397.348
 "Qingdao University, QDU",Qingdao University,QDU,China,
 Radiological Society of North America Medical Student Research,Radiological Society of North America Medical Student Research Grant,,USA,
@@ -798,7 +798,7 @@ the New Zealand Ministry of Health,New Zealand Ministry of Health,,New Zealand,
 "Tri-Service General Hospital, TSGH",Tri-Service General Hospital,TSGH,Taiwan,
 "Tsinghua University, THU",Tsinghua University,THU,China,
 Tularosa Basin Downwinders Consortium,Tularosa Basin Downwinders Consortium,,USA,
-"U.S. Air Force, USAF",Air Force,USAF,USA,
+"U.S. Air Force, USAF",United States Air Force,USAF,USA,
 "U.S. Department of Defense, DOD",Department of Defense,DOD,USA,
 "U.S. Department of Defense, DOD, (PR140433P1, PR140896, PR141527)",Department of Defense,DOD,USA,"PR140433P1, PR140896, PR141527"
 U.S. Department of Energy,Department of Energy,DOE,USA,
@@ -810,7 +810,7 @@ U.S. Department of Energy,Department of Energy,DOE,USA,
 "U.S. Department of Energy, DOE, (DE-SC0008944)",Department of Energy,DOE,USA,DE-SC0008944
 "U.S. Department of Energy, ERDA",Department of Energy,DOE,USA,
 "U.S. Department of Energy, USDOE",Department of Energy,DOE,USA,
-"U.S. Department of Energy, USDOE, (AU©\13)",Department of Energy,DOE,USA,AU©\13
+"U.S. Department of Energy, USDOE, (AU‚Äê13)",Department of Energy,DOE,USA,AU‚Äê13
 "U.S. Department of Energy, USDOE, (AU-13, DE-HS0000073)",Department of Energy,DOE,USA,"AU-13, DE-HS0000073"
 "U.S. Department of Energy, USDOE, (DE-AC02-76SF00515)",Department of Energy,DOE,USA,DE-AC02-76SF00515
 "U.S. Department of Energy, USDOE, (DE-AC05-76RL01830)",Department of Energy,DOE,USA,DE-AC05-76RL01830
@@ -827,7 +827,7 @@ U.S. Department of Energy,Department of Energy,DOE,USA,
 "U.S. Department of Homeland Security, (20120DN-130-NF001-02)",Department of Homeland Security,DHS,USA,20120DN-130-NF001-02
 "U.S. Department of Homeland Security, DHS",Department of Homeland Security,DHS,USA,
 "U.S. Department of Homeland Security, DHS, (2014-DN-077-ARI091-01)",Department of Homeland Security,DHS,USA,2014-DN-077-ARI091-01
-"U.S. Department of Homeland Security, DHS, (2014©\DN©\077©\ARI091©\01)",Department of Homeland Security,DHS,USA,2014©\DN©\077©\ARI091©\01
+"U.S. Department of Homeland Security, DHS, (2014‚ÄêDN‚Äê077‚ÄêARI091‚Äê01)",Department of Homeland Security,DHS,USA,2014‚ÄêDN‚Äê077‚ÄêARI091‚Äê01
 "U.S. Department of Veterans Affairs, VA",Department of Veterans Affairs,VA,USA,
 "U.S. Department of Veterans Affairs, VA, (I01BX001681)",Department of Veterans Affairs,VA,USA,I01BX001681
 U.S. Environmental Protection Agency,Environmental Protection Agency,EPA,USA,
@@ -840,19 +840,19 @@ U.S. Federal Aviation Administration Civil Aerospace Medical Institute,Federal A
 "U.S. National Library of Medicine, NLM, (R01LM009362)",National Institutes of Health,NIH,USA,R01LM009362
 "U.S. National Library of Medicine, NLM, (R03LM007964)",National Institutes of Health,NIH,USA,R03LM007964
 U.S. Nuclear Regulatory Commission,Nuclear Regulatory Commission,NRC,USA,
-"U.S. Nuclear Regulatory Commission, (NRC-HQ©\60©\14©\G©\0011)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ©\60©\14©\G©\0011
+"U.S. Nuclear Regulatory Commission, (NRC-HQ‚Äê60‚Äê14‚ÄêG‚Äê0011)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ‚Äê60‚Äê14‚ÄêG‚Äê0011
 "U.S. Nuclear Regulatory Commission, U.S.NRC",Nuclear Regulatory Commission,NRC,USA,
 "U.S. Nuclear Regulatory Commission, U.S.NRC, (31310019C0036)",Nuclear Regulatory Commission,NRC,USA,31310019C0036
 "U.S. Nuclear Regulatory Commission, USNRC",Nuclear Regulatory Commission,NRC,USA,
-"U.S. Nuclear Regulatory Commission, USNRC, (#NRC-HQ©\13©\G©\38©\0002)",Nuclear Regulatory Commission,NRC,USA,#NRC-HQ©\13©\G©\38©\0002
+"U.S. Nuclear Regulatory Commission, USNRC, (#NRC-HQ‚Äê13‚ÄêG‚Äê38‚Äê0002)",Nuclear Regulatory Commission,NRC,USA,#NRC-HQ‚Äê13‚ÄêG‚Äê38‚Äê0002
 "U.S. Nuclear Regulatory Commission, USNRC, (HQ-13-G-38-0002)",Nuclear Regulatory Commission,NRC,USA,HQ-13-G-38-0002
 "U.S. Nuclear Regulatory Commission, USNRC, (M0003, NRC-HQ-84-14-G-0034)",Nuclear Regulatory Commission,NRC,USA,"M0003, NRC-HQ-84-14-G-0034"
-"U.S. Nuclear Regulatory Commission, USNRC, (M0003, NRC-HQ©\84©\14©\G©\0034)",Nuclear Regulatory Commission,NRC,USA,"M0003, NRC-HQ©\84©\14©\G©\0034"
+"U.S. Nuclear Regulatory Commission, USNRC, (M0003, NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0034)",Nuclear Regulatory Commission,NRC,USA,"M0003, NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0034"
 "U.S. Nuclear Regulatory Commission, USNRC, (NRCHQ6017D0003)",Nuclear Regulatory Commission,NRC,USA,NRCHQ6017D0003
 "U.S. Nuclear Regulatory Commission, USNRC, (NRC-HQ-84-14-G-0018)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ-84-14-G-0018
-"U.S. Nuclear Regulatory Commission, USNRC, (NRC-HQ©\84©\14©\G©\0034)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ©\84©\14©\G©\0034
-"U.S. Nuclear Regulatory Commission, USNRC, (NRC-HQ©\84©\14©\G©\0044)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ©\84©\14©\G©\0044
-"U.S. Nuclear Regulatory Commission, USNRC, (NRC-HQ©\84©\14©\G©\0059)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ©\84©\14©\G©\0059
+"U.S. Nuclear Regulatory Commission, USNRC, (NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0034)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0034
+"U.S. Nuclear Regulatory Commission, USNRC, (NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0044)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0044
+"U.S. Nuclear Regulatory Commission, USNRC, (NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0059)",Nuclear Regulatory Commission,NRC,USA,NRC-HQ‚Äê84‚Äê14‚ÄêG‚Äê0059
 "U.S. Public Health Service, U.S. Public Health Service",Public Health Service,PHS,USA,
 "U.S. Public Health Service, USPHS",Public Health Service,PHS,USA,
 UAB CDS,University of Alabama at Birmingham,UAB,USA,
@@ -861,14 +861,14 @@ UAB department of Clinical and Diagnostic Sciences,University of Alabama at Birm
 "UK Research and Innovation, UKRI, (133853)",UK Research and Innovation,,UK,133853
 United States Department of Energy,Department of Energy,DOE,USA,
 "United States Department of Energy National Nuclear Security Administration, (DE-FOA-0001875)",Department of Energy,DOE,USA,DE-FOA-0001875
-"United States Department of Energy, (DE-AC05©\76RL01830)",Department of Energy,DOE,USA,DE-AC05©\76RL01830
+"United States Department of Energy, (DE-AC05‚Äê76RL01830)",Department of Energy,DOE,USA,DE-AC05‚Äê76RL01830
 United States Government,United States Government,,USA,
-"Universidad de Tarapac®¢, UTA",University of Tarapac®¢,UTA,Chile,
-"Universidad de Tarapac®¢, UTA, (7725-22)",University of Tarapac®¢,UTA,Chile,7725-22
+"Universidad de Tarapac√°, UTA",University of Tarapac√°,UTA,Chile,
+"Universidad de Tarapac√°, UTA, (7725-22)",University of Tarapac√°,UTA,Chile,7725-22
 "Universidad Nacional de San Luis, UNSL, (PROICO 22/F41)",National University of San Luis,UNSL,Argentina,PROICO 22/F41
 "Universidade Federal do Rio de Janeiro, UFRJ",Federal University of Rio de Janeiro,UFRJ,Brazil,
-"Universitat Aut®∞noma de Barcelona, UAB",Autonomous University of Barcelona,UAB,Spain,
-"Universitat Aut®∞noma de Barcelona, UAB, (P30CA013148)",Autonomous University of Barcelona,UAB,Spain,P30CA013148
+"Universitat Aut√≤noma de Barcelona, UAB",Autonomous University of Barcelona,UAB,Spain,
+"Universitat Aut√≤noma de Barcelona, UAB, (P30CA013148)",Autonomous University of Barcelona,UAB,Spain,P30CA013148
 "Universiti Kebangsaan Malaysia, UKM",National University of Malaysia,UKM,Malaysia,
 "Universiti Sains Malaysia, USM",Universiti Sains Malaysia,USM,Malaysia,
 "University Network of Excellence in Nuclear Engineering, UNENE",University Network of Excellence in Nuclear Engineering,UNENE,Canada,
@@ -892,9 +892,9 @@ University of Tokyo,University of Tokyo,,Japan,
 US Department of Energy,Department of Energy,DOE,USA,
 "US Department of Energy National Nuclear Security Administration NA-84 Technology Integration Program, (SNL17-CM-946)",Department of Energy,DOE,USA,SNL17-CM-946
 "US Department of Energy, (AU-13)",Department of Energy,DOE,USA,AU-13
-"US Department of Energy, (AU©\13)",Department of Energy,DOE,USA,AU©\13
+"US Department of Energy, (AU‚Äê13)",Department of Energy,DOE,USA,AU‚Äê13
 "US Department of Energy, (DE-AC05-06OR23100)",Department of Energy,DOE,USA,DE-AC05-06OR23100
-"US Department of Energy, (DE-AC05©\06OR23100, DE-HS0000073)",Department of Energy,DOE,USA,"DE-AC05©\06OR23100, DE-HS0000073"
+"US Department of Energy, (DE-AC05‚Äê06OR23100, DE-HS0000073)",Department of Energy,DOE,USA,"DE-AC05‚Äê06OR23100, DE-HS0000073"
 "US Department of Energy, (DE-SC0014664)",Department of Energy,DOE,USA,DE-SC0014664
 US FDA,Food and Drug Administration,FDA,USA,
 US Government,United States Government,,USA,
@@ -918,3 +918,176 @@ World Health Organization and the International Commission on Non-Ionizing Radia
 Xinghuo Talent Program of Nanjing First Hospital,Nanjing First Hospital,,China,
 "Yarmouk University, YU, (26/2011)",Yarmouk University,,Jordan,26/2011
 "Youth Science Fund Project of Kunshan Traditional Chinese Medicine Hospital, (2018QNJJ02)",Kunshan Traditional Chinese Medicine Hospital,,China,2018QNJJ02
+2022-1-CNPq),,,,
+"Agency for New Technologies, Energy and Sustainable Economic Development","Italian National Agency for New Technologies, Energy and Sustainable Economic Development",ENEA,Italy,
+"Agenzia Nazionale per le Nuove Tecnologie, l'Energia e lo Sviluppo Economico Sostenibile, ENEA","Italian National Agency for New Technologies, Energy and Sustainable Economic Development",ENEA,Italy,
+Ahvaz Jundishapur University of Medical Sciences,Ahvaz Jundishapur University of Medical Sciences,,Iran,
+Air Force,United States Air Force,USAF,USA,
+Air Force Research Laboratory,United States Air Force,USAF,USA,
+Air National Guard,United States Air Force,USAF,USA,
+Akimasa Hirata,,,,
+"Australian Centre for Electromagnetic Bioeffects Research, ACEBR",National Health and Medical Research Council,NHMRC,Australia,
+Australian Radiation Protection and Nuclear Safety Authority,Australian Radiation Protection and Nuclear Safety Agency,,Australia,
+Battelle,Battelle Memorial Institute,,USA,
+"Battelle, (DE AC05 76RL01830)",Department of Energy,DOE,USA,DE-AC05-76RL01830
+"Battelle, (DE-AC05‚Äê 76RL01830)",Department of Energy,DOE,USA,DE-AC05-76RL01830
+"Battelle, BMI, (DE-AC05-76RL01830)",Department of Energy,DOE,USA,DE-AC05-76RL01830
+"Bundesministerium f√ºr Klimaschutz, Umwelt, Energie, Mobilit√§t, Innovation und Technologie, BMK",Austrian Federal Ministry for Climate Action,BMK,Austria,
+Carmela Marino,,,,
+"Center for Archaeology, Materials and Applied Spectroscopy, ISU",Idaho State University,ISU,USA,
+"Centers for Disease Control and Prevention, (5UE1EH000989)",Centers for Disease Control and Prevention,CDC,USA,5UE1EH000989
+Central Institute for Labour Protection National Research Institute,Central Institute for Labour Protection National Research Institute,,Poland,
+"China Academy of Engineering Physics, CAEP",China Academy of Engineering Physics,CAEP,China,
+Collaborating Centres on,,,,
+"Conselho Nacional de Desenvolvimento Cient√≠fico e Tecnol√≥gico, CNPq, (405536/2023-2, 307008/2022-3, 444561/2024-2)",National Council for Scientific and Technological Development,CNPq,Brazil,"405536/2023-2, 307008/2022-3, 444561/2024-2"
+"Coordena√ß√£o de Aperfei√ßoamento de Pessoal de N√≠vel Superior, CAPES",Coordination for the Improvement of Higher Education Personnel,CAPES,Brazil,
+"Coordena√ß√£o de Aperfei√ßoamento de Pessoal de N√≠vel Superior, CAPES, (8881.157892/2017-01)",Coordination for the Improvement of Higher Education Personnel,CAPES,Brazil,8881.157892/2017-01
+Dart-Dose CMCR,National Institutes of Health,NIH,USA,
+"Deanship of Graduate Studies and Scientific Research, (GSSRD-24)",,,,GSSRD-24
+"Defence Research and Development Organisation, DRDO","Ministry of Defence, India",MOD,India,
+"Defence Research and Development Organization (DRDO), Ministry of Defence, Goverment of India","Ministry of Defence, India",MOD,India,
+"Department for Science, Innovation and Technology, BEIS","Department for Science, Innovation and Technology",DSIT,UK,
+Department of Defense Peer Reviewed Medical Research Program (DOD PRMRP),Department of Defense,DOD,USA,
+Department of Obstetrics and Gynecology at the University of Chicago,University of Chicago,,USA,
+Development of Virtual Teaching and Learning,,,,
+Eckert & Ziegler,Eckert & Ziegler,,Germany,
+"European Neuroendocrine Association, ENEA",European Neuroendocrine Association,ENEA,,
+Federal Agency of Atomic Energy of the Russian Federation,Federal Agency of Atomic Energy of the Russian Federation,,Russia,
+Frank N. von Hippel,,,,
+"Funda√ß√£o Carlos Chagas Filho de Amparo √† Pesquisa do Estado do Rio de Janeiro, FAPERJ",Carlos Chagas Filho Foundation for Research Support of the State of Rio de Janeiro,FAPERJ,Brazil,
+"Funda√ß√£o de Amparo √† Pesquisa do Estado de Minas Gerais, FAPEMIG, (APQ-02934-15, APQ-03049-15)",Research Support Foundation of the State of Minas Gerais,FAPEMIG,Brazil,"APQ-02934-15, APQ-03049-15"
+"Funda√ß√£o de Amparo √† Pesquisa do Estado de Minas Gerais, FAPEMIG, (CRA 25/03, CRA APQ 0848-5.02/07)",Research Support Foundation of the State of Minas Gerais,FAPEMIG,Brazil,"CRA 25/03, CRA APQ 0848-5.02/07"
+"Funda√ß√£o de Apoio √† Pesquisa e √† Inova√ß√£o Tecnol√≥gica do Estado de Sergipe, FAPITEC-SE",Foundation for Support to Research and Technological Innovation of the State of Sergipe,FAPITEC-SE,Brazil,
+Guide for the Care,,,,
+Gunnhild Oftedal,,,,
+"Health Commission of Gansu Province, (GSWSKY2024-40, GSWSKY2018-48)",Health Commission of Gansu Province,,China,"GSWSKY2024-40, GSWSKY2018-48"
+Health Council,,,,
+Health Physicist G√∂khan Sahutoƒülu and Esen Celik,,,,
+Health Physics Department,,,,
+Hopewell Designs,Hopewell Designs,,USA,
+IBA Industrial Solutions,Ion Beam Applications,IBA,Belgium,
+ICNIRP SEG,International Commission on Non-Ionizing Radiation Protection,ICNIRP,International,
+ICRP Committee 2,International Commission on Radiological Protection,ICRP,International,
+"Illawarra Health and Medical Research Institute, IHMRI",Illawarra Health and Medical Research Institute,IHMRI,Australia,
+Iman Alshammeri,,,,
+"Innosuisse - Schweizerische Agentur f√ºr Innovationsf√∂rderung, Innosuisse, (58133.1)",Swiss Innovation Agency,Innosuisse,Switzerland,58133.1
+"Innovation Fund, INNOVFUND, (2021-I2M-1-042, 2019-I2M-2-006)",Chinese Academy of Medical Sciences,CAMS,China,"2021-I2M-1-042, 2019-I2M-2-006"
+Institute for Risk Assessment Sciences,Utrecht University,UU,Netherlands,
+"Institute of Nuclear Medicine and Allied Sciences, Defence Research and Development Organisation","Ministry of Defence, India",MOD,India,
+"Institute of Nuclear Medicine and Allied Sciences, Defence Research and Development Organisation, (TD/22-23/INM328)","Ministry of Defence, India",MOD,India,TD/22-23/INM328
+Intramural Research Program of the National Institutes of Health (NIH),National Institutes of Health,NIH,USA,
+Jacob Hamblin,,,,
+Jacques Abramowicz,,,,
+Jan Radosz,,,,
+"Japan Society for the Promotion of Science, JSPS, (22300144)",Japan Society for the Promotion of Science,JSPS,Japan,22300144
+"Japan Society for the Promotion of Science, KAKEN, (19K08211, 17K09071, 16K09027)",Japan Society for the Promotion of Science,JSPS,Japan,"19K08211, 17K09071, 16K09027"
+John Hanifin,,,,
+Ken Karipidis,,,,
+Landstinget i Uppsala l√§n,Region Uppsala,,Sweden,
+"Landstinget i Uppsala l√§n, (1040418)",Region Uppsala,,Sweden,1040418
+"Lanzhou Science and Technology Bureau, (2018‚Äì1-127)",Lanzhou Science and Technology Bureau,,China,2018‚Äì1-127
+"Link√∂pings Universitet, LiU",Region Uppsala,LiU,Sweden,
+Maker Space programs,,,,
+Margot Hurlbert,,,,
+"MCART NIAID, (HHSN 266200500043C, HHSN272201000046C)",National Institutes of Health,NIH,USA,"HHSN 266200500043C, HHSN272201000046C"
+"Medical Science and Technology Project of Henan Province, (LHGJ20190815, LHGJ20230553)",Health Commission of Henan Province,,China,"LHGJ20190815, LHGJ20230553"
+"Ministarstvo Prosvete, Nauke i Tehnolo≈°kog Razvoja, MPNTR","Ministry of Education, Science and Technological Development of Serbia",MPNTR,Serbia,
+"Ministarstvo Prosvete, Nauke i Tehnolo≈°kog Razvoja, MPNTR, (171007, 43009)","Ministry of Education, Science and Technological Development of Serbia",MPNTR,Serbia,"171007, 43009"
+"Ministarstvo Prosvete, Nauke i Tehnolo≈°kog Razvoja, MPNTR, (200017, 451-03-68/2022-14/200017)","Ministry of Education, Science and Technological Development of Serbia",MPNTR,Serbia,"200017, 451-03-68/2022-14/200017"
+"Ministry of Defence, MOD, (TD/22-23/INM/327)","Ministry of Defence, India",MOD,India,TD/22-23/INM/327
+"Ministry of Health, MOH",,,,
+Ministry of Science,,,,
+Mobile & Wireless Forum,Mobile & Wireless Forum,,International,
+"Mustafa Kemal √úniversitesi, MKU",Mustafa Kemal University,MKU,Turkey,
+"Nagoya Institute of Technology, NIT",Nagoya Institute of Technology,NIT,Japan,
+"Nanjing University of Aeronautics and Astronautics, NUAA",Nanjing University of Aeronautics and Astronautics,NUAA,China,
+"Nanjing University of Aeronautics and Astronautics, NUAA, (xcxjh20230610, HYZHXM02004)",Nanjing University of Aeronautics and Astronautics,NUAA,China,"xcxjh20230610, HYZHXM02004"
+"National Aeronautics and Space Administration, (NNX15AU88G)",National Aeronautics and Space Administration,NASA,USA,NNX15AU88G
+"National Cancer Institute, NCI, (P30CA014520, R21CA198392)",National Institutes of Health,NIH,USA,"P30CA014520, R21CA198392"
+"National Cancer Institute, NCI, (R01CA027187)",National Institutes of Health,NIH,USA,R01CA027187
+"National Cancer Institute, NCI, (R01CA083838)",National Institutes of Health,NIH,USA,R01CA083838
+"National Center for Advancing Translational Sciences, NCATS, (KL2TR000056, KL2TR001438)",National Institutes of Health,NIH,USA,"KL2TR000056, KL2TR001438"
+"National Heart, Lung, and Blood Institute, NHLBI, (R01HL116530)",National Institutes of Health,NIH,USA,R01HL116530
+"National Institute for Health and Care Research, NIHR",National Institute for Health and Care Research,NIHR,UK,
+"National Institute of Allergy and Infectious Diseases, NIAID, (3-CO-5117, 2-Al-5077)",National Institutes of Health,NIH,USA,"3-CO-5117, 2-Al-5077"
+"National Institute of Allergy and Infectious Diseases, NIAID, (P01AI165380)",National Institutes of Health,NIH,USA,P01AI165380
+"National Institute of Allergy and Infectious Diseases, NIAID, (U01AI107340, R01AI101898, U01AI107305, RC1AI081294)",National Institutes of Health,NIH,USA,"U01AI107340, R01AI101898, U01AI107305, RC1AI081294"
+"National Institute of Allergy and Infectious Diseases, NIAID, (U01AI133594, U01AI107305, HHSN272201800012C)",National Institutes of Health,NIH,USA,"U01AI133594, U01AI107305, HHSN272201800012C"
+"National Institute of Allergy and Infectious Diseases, NIAID, (UH3AI128894, HHSN272201000046C, HHSN266200500043C)",National Institutes of Health,NIH,USA,"UH3AI128894, HHSN272201000046C, HHSN266200500043C"
+"National Institute of Environmental Health Sciences, NIEHS, (K08ES000298)",National Institutes of Health,NIH,USA,K08ES000298
+"National Institute of Environmental Health Sciences, NIEHS, (R01ES004039)",National Institutes of Health,NIH,USA,R01ES004039
+"National Institute of General Medical Sciences, NIGMS, (R01GM054189)",National Institutes of Health,NIH,USA,R01GM054189
+"National Institute of Information and Communications Technology, NICT",National Institute of Information and Communications Technology,NICT,Japan,
+"National Institute of Radiation Technology in Health Science (INTERAS, 406761",National Council for Scientific and Technological Development,CNPq,Brazil,406761
+"National Institute of Standards and Technology, NIST",National Institute of Standards and Technology,NIST,USA,
+"National Institutes of Health, NIH, (UE1EH000989)",,,USA,UE1EH000989
+"National Institutes of Health, NIH, (ZIACL060001)",National Institutes of Health,NIH,USA,ZIACL060001
+"National Natural Science Foundation of China, NNSF, (62363031)",National Natural Science Foundation of China,NSFC,China,62363031
+"National Natural Science Foundation of China, NNSFC, (12305357)",National Natural Science Foundation of China,NSFC,China,12305357
+"National Nuclear Security Administration, NNSA, (DE-NA0003525, SNL21-CM-420)",Department of Energy,DOE,USA,"DE-NA0003525, SNL21-CM-420"
+Natural Science Foundation of Xinjiang Uygur Autonomous Region,Science and Technology Department of Xinjiang Uyghur Autonomous Region,,China,
+"Natural Science Foundation of Xinjiang Uygur Autonomous Region, (2024D01A22)",Science and Technology Department of Xinjiang Uyghur Autonomous Region,,China,2024D01A22
+"Natural Sciences and Engineering Research Council of Canada, CRSNG, (ALLRP 592622-24)",Natural Sciences and Engineering Research Council of Canada,NSERC,Canada,ALLRP 592622-24
+"Natural Sciences and Engineering Research Council of Canada, NSERC, (ALLRP 592622-24)",Natural Sciences and Engineering Research Council of Canada,NSERC,Canada,ALLRP 592622-24
+NCRP,National Council on Radiation Protection and Measurement,NCRP,USA,
+"New York City Department of Health and Mental Hygiene, DOH",New York City Department of Health and Mental Hygiene,DOH,USA,
+"NIHR Biomedical Research Centre, Royal Marsden NHS Foundation Trust/Institute of Cancer Research, BRC",National Institute for Health and Care Research,NIHR,UK,
+NJ Geological and Water Survey,New Jersey Department of Environmental Protection,NJDEP,USA,
+"Norges Teknisk-Naturvitenskapelige Universitet, NTNU",Norwegian University of Science and Technology,NTNU,Norway,
+Nuclear Safety,,,,
+"Office of Nuclear Energy, NE, (DE-NE0009339)",Department of Energy,DOE,USA,DE-NE0009339
+"Office of Radiation and Indoor Air, (DOE No. 1824 S581‚Äê A1, DE-AC05‚Äê00OR22725)",Environmental Protection Agency,EPA,USA,"DOE No. 1824 S581‚Äê A1, DE-AC05‚Äê00OR22725"
+ofWesley Bolch,,,,
+"Operating Nuclear Power Plants, (20224b10300090)",,,,20224b10300090
+Pacific Northwest National Laboratory (PNNL),Department of Energy,DOE,USA,
+"Public Health England, PHE",Public Health England,PHE,UK,
+"Public Health Institute, PHI",Public Health Institute,PHI,,
+RayXpert,,,,
+Reveam,Reveam,,,
+Rodney Croft,,,,
+Sameen Siddiqui,,,,
+"School of Medicine, University of Maryland, SOM, UMD",University of Maryland,,USA,
+"School of Medicine, University of Maryland, SOM, UMD, (HHSN272201500013I)",National Institutes of Health,NIH,USA,HHSN272201500013I
+"Science and Technology Directorate, (70RSAT23KPM000059)",Department of Homeland Security,DHS,USA,70RSAT23KPM000059
+Sciences/Health Planning,,,,
+"Skaraborgs Sjukhus Sk√∂vde, KSS",Region V√§stra G√∂taland,KSS,Sweden,
+"Skaraborgs Sjukhus Sk√∂vde, KSS, (VGSKAS-985177)",Region V√§stra G√∂taland,KSS,Sweden,VGSKAS-985177
+SOCPL,,,,
+"SRI International, SRI, (HHSN272201500013I)",National Institutes of Health,NIH,USA,HHSN272201500013I
+STERIS Applied Sterilization Technologies,STERIS,STERIS,USA,
+"Str√•ls√§kerhetsmyndigheten, SSM",Swedish Radiation Safety Authority,SSM,Sweden,
+"Str√•ls√§kerhetsmyndigheten, SSM, (SSM2016-589-2)",Swedish Radiation Safety Authority,SSM,Sweden,SSM2016-589-2
+"Str√•ls√§kerhetsmyndigheten, SSM, (SSM2020-642)",Swedish Radiation Safety Authority,SSM,Sweden,SSM2020-642
+"Taif University, TU",Taif University,TU,Saudi Arabia,
+Techa River Population Dosimetry,,,,
+"Texas Commission on Environmental Quality, TCEQ",Texas Commission on Environmental Quality,TCEQ,USA,
+"Thomas Jefferson University, TJU",Thomas Jefferson University,TJU,USA,
+"U.S. Air Force, AF",United States Air Force,USAF,USA,
+"U.S. Department of Defense, DOD, (W81XWH-21-1-0984)",Department of Defense,DOD,USA,W81XWH-21-1-0984
+"U.S. Department of Defense, USDOD, (W81XWH-21-1-0984)",Department of Defense,DOD,USA,W81XWH-21-1-0984
+"U.S. Department of Energy, (DE-SC0008944)",Department of Energy,DOE,USA,DE-SC0008944
+"U.S. Department of Energy, ERDA, (DE-AC02-76SF00515)",Department of Energy,DOE,USA,DE-AC02-76SF00515
+"U.S. Department of Homeland Security, DHS, (IAA 70RSAT23KPM000059)",Department of Homeland Security,DHS,USA,IAA 70RSAT23KPM000059
+"U.S. Department of War, DOD, (W81XWH-21-1-0984)",Department of Defense,DOD,USA,W81XWH-21-1-0984
+"U.S. Navy, USN",United States Navy,USN,USA,
+"U.S. Nuclear Regulatory Commission, NRC",Nuclear Regulatory Commission,NRC,USA,
+"U.S. Nuclear Regulatory Commission, NRC, (31310023M0043)",Nuclear Regulatory Commission,NRC,USA,31310023M0043
+"U.S. Nuclear Regulatory Commission, USNRC, (31310023M0043)",Nuclear Regulatory Commission,NRC,USA,31310023M0043
+"Universiteit Utrecht, UU",Utrecht University,UU,Netherlands,
+University Grants Committee of Hong Kong,University Grants Committee of Hong Kong,UGC,Hong Kong,
+"University of Maryland School of Medicine, (HHSN272201500013I)",National Institutes of Health,NIH,USA,HHSN272201500013I
+University of Michigan,University of Michigan,,USA,
+University of Michigan‚Äôs Glenn F and Gladys H Knoll Department Chair of Nuclear Engineering and Radiological Sciences Fund,University of Michigan,,USA,
+University of Michigan‚Äôs Glenn F. and Gladys H. Knoll Department Chair of Nuclear Engineering and Radiological Sciences Fund,University of Michigan,,USA,
+University of Southampton,University of Southampton,,UK,
+University of Texas at Austin,University of Texas,,USA,
+"University of Texas at Austin, (UTA21-00017, UTA21-000117)",University of Texas,,USA,"UTA21-00017, UTA21-000117"
+"University of Wisconsin Carbone Cancer Center, UWCCC, (P30 CA014520)",National Institutes of Health,NIH,USA,P30 CA014520
+University ofWollongong,University of Wollongong,,Australia,
+University Research Board,,,,
+"Universit√§t Basel, UB",University of Basel,UB,Switzerland,
+UT-Battelle,Department of Energy,DOE,USA,
+Vetenskapsr√•det,Swedish Research Council,,Sweden,
+"VTL, (6430120)",University Grants Committee of Hong Kong,UGC,Hong Kong,6430120
+Winship Cancer Center,Emory University,,USA,
+"√âlectricit√© de France, EDF SA",√âlectricit√© de France,EDF,France,
