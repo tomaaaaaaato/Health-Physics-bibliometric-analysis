@@ -1,0 +1,4475 @@
+Institution,count
+Oak Ridge National Laboratory,344
+Pacific Northwest National Laboratory,306
+Los Alamos National Laboratory,234
+University of Utah,177
+University of California,154
+Health Canada,147
+U.S. Department of Energy,143
+Argonne National Laboratory,140
+Colorado State University,137
+U.S. Atomic Energy Commission,126
+Lawrence Livermore National Laboratory,118
+National Cancer Institute,111
+Brookhaven National Laboratory,103
+National Institute of Radiological Sciences,95
+University of Michigan,89
+University of Rochester,88
+University of Pittsburgh,84
+University of Maryland,79
+U.S. Environmental Protection Agency,74
+Bhabha Atomic Research Centre,72
+Texas A&M University,71
+"University of California, Berkeley",69
+Battelle Memorial Institute,66
+Inhalation Toxicology Research Institute,65
+General Electric Company,61
+Georgia Institute of Technology,60
+University of Florida,59
+New York University Medical Center,58
+National Institutes of Health,53
+Washington State University,51
+Hiroshima University,48
+Lovelace Biomedical and Environmental Research Institute,48
+Lawrence Radiation Laboratory,47
+Lovelace Respiratory Research Institute,47
+Idaho State University,45
+National Tsing Hua University,45
+Hanford Laboratories,44
+Institute of Environmental Medicine,44
+Lawrence Berkeley Laboratory,44
+U.S. Nuclear Regulatory Commission,44
+Environmental Measurements Laboratory,42
+Chalk River Laboratories,41
+Oregon State University,40
+Kyoto University,39
+"University of California, Davis",37
+Savannah River National Laboratory,36
+Japan Atomic Energy Research Institute,34
+University of Tokyo,33
+University of Toronto,32
+Purdue University,31
+Sandia National Laboratories,31
+Vanderbilt University,31
+University of Washington,30
+Centers for Disease Control and Prevention,29
+Columbia University,29
+Institute of Radiation Protection,29
+"University of California, Los Angeles",28
+University of North Carolina at Chapel Hill,28
+Biology Laboratory,27
+Bureau of Radiological Health,27
+Cornell University,27
+Nagoya University,27
+Chalk River Nuclear Laboratories,26
+Health and Safety Laboratory,26
+Institute of Biophysics,26
+Louisiana State University,26
+Savannah River Ecology Laboratory,26
+Clemson University,25
+International Atomic Energy Agency,25
+Center for Human Radiobiology,24
+Japan Atomic Energy Agency,24
+Lund University,24
+Savannah River Laboratory,24
+U.S. Naval Radiological Defense Laboratory,24
+Armed Forces Radiobiology Research Institute,23
+E. I. du Pont de Nemours and Company,23
+Massachusetts General Hospital,23
+Ontario Tech University,23
+Research Reactor Institute,23
+Savannah River Plant,23
+Environmental Protection Agency,22
+Food and Drug Administration,22
+University of Cincinnati,22
+University of Tennessee,22
+Memorial Sloan-Kettering Cancer Center,21
+Rensselaer Polytechnic Institute,21
+University of Massachusetts Lowell,21
+Radiological and Environmental Sciences Laboratory,20
+Soreq Nuclear Research Center,20
+University of Salzburg,20
+Australian Radiation Laboratory,19
+Harvard Medical School,19
+Indiana University,19
+Kanazawa University,19
+NASA Langley Research Center,19
+National Bureau of Standards,19
+Nuclear Physics Laboratory,19
+Pennsylvania State University,19
+University of Pennsylvania,19
+"University of Tennessee, Knoxville",19
+University of Texas Health Science Center at Houston,19
+University of Wisconsin-Madison,19
+Westinghouse Savannah River Company,19
+Arizona State University,18
+Chinese Center for Disease Control and Prevention,18
+Fukushima Medical University,18
+Institute of Radiation Medicine,18
+National Institute for Occupational Safety and Health,18
+Stanford Linear Accelerator Center,18
+State University of New York,18
+Aristotle University of Thessaloniki,17
+Duke University Medical Center,17
+Harvard School of Public Health,17
+National Institute for Radiological Protection,17
+North Carolina State University,17
+Nuclear Science Center,17
+Ohio State University,17
+Southern Urals Biophysics Institute,17
+Duke University,16
+Institute of Nuclear Science,16
+Johns Hopkins University,16
+Massachusetts Institute of Technology,16
+Stanford University,16
+University of Iowa,16
+Harvard University,15
+Laboratory of Nuclear Medicine and Radiation Biology,15
+National Institute of Standards and Technology,15
+Nuclear Research Center,15
+Radioisotope Research Center,15
+Robert A. Taft Sanitary Engineering Center,15
+University of Georgia,15
+University of South Carolina,15
+Center for Devices and Radiological Health,14
+Hanyang University,14
+New York University,14
+Research Institute for Nuclear Medicine and Biology,14
+University of Alabama at Birmingham,14
+University of Illinois at Urbana-Champaign,14
+"University of Nevada, Las Vegas",14
+University of Southern California,14
+Wadsworth Center,14
+Baylor College of Medicine,13
+Health Services Laboratory,13
+Low Level Radioactivity Laboratory,13
+Medical College of Wisconsin,13
+MJW Corporation,13
+National Institute of Environmental Health Sciences,13
+U.S. Naval Research Laboratory,13
+University of New Mexico,13
+University of Texas,13
+Bureau of Radiation and Medical Devices,12
+Canadian Nuclear Laboratories,12
+Charles River Laboratories,12
+Chernobyl Center for Nuclear Safety,12
+Research Institute for Radiation Biology and Medicine,12
+Risk Assessment Corporation,12
+Southeastern Radiological Health Laboratory,12
+Southwestern Radiological Health Laboratory,12
+The Dow Chemical Company,12
+Tohoku University,12
+U.S. Food and Drug Administration,12
+Union Carbide Corporation,12
+University of Arkansas,12
+University of Helsinki,12
+University of Kentucky,12
+University of Maryland School of Medicine,12
+University of Minnesota,12
+Dartmouth Medical School,11
+East Carolina University,11
+Emory University,11
+Fission Product Inhalation Laboratories,11
+Hirosaki University,11
+Institute of Nuclear Energy Research,11
+Institute of Radiation Hygiene,11
+International Radioecology Laboratory,11
+Iowa State University,11
+Kansas State University,11
+Medical Radiological Research Center,11
+Medical University of South Carolina,11
+Milton S. Hershey Medical Center,11
+Nagasaki University,11
+Nuclear Physics and Techniques Laboratory,11
+Oak Ridge Center for Risk Analysis,11
+University of Saskatchewan,11
+University of South China,11
+Veterans Administration Hospital,11
+Agricultural University of Norway,10
+Atomic Bomb Disease Institute,10
+Bureau of Mines,10
+City University of Hong Kong,10
+Defense Nuclear Agency,10
+Electric Power Research Institute,10
+Elliot Lake Laboratory,10
+Finnish Centre for Radiation and Nuclear Safety,10
+General Electric Research and Development Center,10
+Georgetown University,10
+Ghana Atomic Energy Commission,10
+Health Effects Research Laboratory,10
+Idaho National Laboratory,10
+Indiana University School of Medicine,10
+International Epidemiology Institute,10
+J. Stefan Institute,10
+Korea Atomic Energy Research Institute,10
+Korea Institute of Radiological and Medical Sciences,10
+Kyushu University,10
+Mangalore University,10
+McMaster University,10
+New York University School of Medicine,10
+Northeastern Radiological Health Laboratory,10
+Penn State Hershey Medical Center,10
+Radioisotope Center,10
+Research Triangle Institute,10
+Southwest Research Institute,10
+Tsinghua University,10
+Uniformed Services University of the Health Sciences,10
+"University of California, San Diego",10
+University of Ioannina,10
+University of Kragujevac,10
+University of Maine,10
+University of Missouri-Columbia,10
+University of Wollongong,10
+Cancer Institute,9
+Center for Radiation Protection Knowledge,9
+Center for Radiological Research,9
+Center for Risk Analysis,9
+China Institute of Atomic Energy,9
+GSF-National Research Center for Environment and Health,9
+Institute of Nuclear Engineering and Science,9
+Key Laboratory of Radiological Protection and Nuclear Emergency,9
+Nagoya Institute of Technology,9
+NASA Johnson Space Center,9
+Oak Ridge Institute for Science and Education,9
+Queensland University of Technology,9
+State Institute of Radiation Hygiene,9
+U.S. Army Environmental Hygiene Agency,9
+Union Carbide Nuclear Company,9
+Univ. of Texas Health Science Center,9
+University of Buenos Aires,9
+University of Cadi Ayyad,9
+University of Chicago,9
+Vanderbilt University Medical Center,9
+Yale University,9
+Atomic Energy Centre,8
+Bangladesh Atomic Energy Commission,8
+Berkeley Nuclear Laboratories,8
+Central Research Institute for Physics,8
+Central Research Institute of Electric Power Industry,8
+George W. Woodruff School of Mechanical Engineering,8
+Idaho National Engineering Laboratory,8
+Institute for Environmental Sciences,8
+Institute for Radiation Protection,8
+Institute of Cancer Research,8
+Institute of Physics,8
+Institute of Physics and Biophysics,8
+Institute of Radiation Emergency Medicine,8
+International Agency for Research on Cancer,8
+Karolinska Institutet,8
+Korea Institute of Nuclear Safety,8
+Laurentian University,8
+Lovelace Inhalation Toxicology Research Institute,8
+National Center for Environmental Health,8
+National Center for Radiological Health,8
+National Environmental Research Center,8
+National Laboratory for High Energy Physics,8
+Nuclear Medicine Laboratory,8
+Nuclear Science and Technology Development Center,8
+Paul Scherrer Institute,8
+Radiation Protection Institute,8
+St. John's University,8
+University of Birmingham,8
+University of Manchester,8
+University of North Carolina,8
+University of Tsukuba,8
+Washington University School of Medicine,8
+Aerosol Technology Laboratory,7
+Ain Shams University,7
+Australian Centre for Electromagnetic Bioeffects Research,7
+Cancer Research Institute,7
+Clarkson University,7
+Harwell Laboratory,7
+Health Protection Agency,7
+Health Science Center,7
+Institute of Nuclear Research,7
+Institute of Occupational Medicine,7
+Institute of Public Health,7
+Japan Chemical Analysis Center,7
+Jazan University,7
+Kuwait University,7
+Laboratory for Energy-Related Health Research,7
+Medical Research Center,7
+National Institute of Public Health,7
+National Institute of Radiation Protection,7
+National Yang Ming University,7
+New England Deaconess Hospital,7
+Radiation Emergency Assistance Center/Training Site,7
+Radiological Health Engineering Laboratory,7
+Research Center for Radiation Protection,7
+Risø National Laboratory,7
+San Diego State University,7
+Savannah River Technology Center,7
+Science Applications International Corporation,7
+Swiss Tropical and Public Health Institute,7
+University of Arizona,7
+University of Athens,7
+University of Buffalo,7
+"University of California, San Francisco",7
+University of Hong Kong,7
+University of San Francisco,7
+University of Texas Health Science Center,7
+Walter Reed Army Institute of Research,7
+Whiteshell Laboratories,7
+Y-12 Plant,7
+Advanced Laboratory for Radiation Dosimetry Studies (ALRADS),6
+Akita University,6
+Bureau of Radiation Protection,6
+Canadian Nuclear Safety Commission,6
+Carnegie Mellon University,6
+Chung Shan Medical University,6
+Denver Research Center,6
+Desert Research Institute,6
+Duke University Radiation Safety,6
+Environmental Radiation Laboratory,6
+Ghent University,6
+Ghent University/IBBT,6
+Hanford Laboratories Operation,6
+Health Sciences Center,6
+Hokkaido University,6
+Illawarra Health and Medical Research Institute,6
+Institute of Industrial Medicine,6
+Institute of Medical Physics,6
+Institute of Nuclear Sciences,6
+Isotope Laboratory,6
+Japan Atom. Ener. Research Institute,6
+Laboratory of Radiation Ecology,6
+Linköping University,6
+Medical College of Virginia,6
+National Aeronautics and Space Administration,6
+National Atomic Energy Commission,6
+National Institute of Health,6
+National Institutes for Quantum and Radiological Science and Technology,6
+National Public Health Institute,6
+Naval Dosimetry Center,6
+New Mexico Institute of Mining and Technology,6
+Nuclear Engineering Laboratory,6
+Nuclear Safety Research Center,6
+Oak Ridge Institute of Nuclear Studies,6
+Oita University of Nursing and Health Sciences,6
+Old Dominion University,6
+Ontario Cancer Institute,6
+Penn State University,6
+Princess Margaret Hospital,6
+Radiobiological Institute,6
+Radiological Research Laboratory,6
+Remote Sensing Laboratory,6
+Rutgers University,6
+Shinshu University,6
+Southern Ural Biophysics Institute,6
+Technical University of Denmark,6
+Tehran University of Medical Sciences,6
+U.S. Army Center for Health Promotion and Preventive Medicine,6
+U.S. Energy Research and Development Administration,6
+University of Belgrade,6
+University of Bremen,6
+University of British Columbia,6
+University of Colorado Medical Center,6
+University of Innsbruck,6
+University of Lowell,6
+University of Massachusetts Amherst,6
+University of Missouri-Rolla,6
+University of Munich,6
+"University of Nevada, Reno",6
+University of Ulm,6
+Urals Research Center for Radiation Medicine,6
+Walter Reed Army Medical Center,6
+Washington State University at Tri-Cities,6
+Wayne State University,6
+Western Environmental Research Laboratory,6
+Yale University School of Medicine,6
+Agency for New Technologies,5
+Al-Quds University,5
+Albert Einstein College of Medicine,5
+Amirkabir University of Technology,5
+Austrian Research Center Seibersdorf,5
+Bangalore University,5
+Battelle Pacific Northwest Laboratory,5
+Beijing Institute of Radiation Medicine,5
+Bundeswehr Institute of Radiobiology,5
+California Institute of Technology,5
+Carleton University,5
+Center for Extrapolation Modeling,5
+Centers for Disease Control,5
+Central Laboratory for Radiological Protection,5
+Centre for Radiation,5
+Cincinnati General Hospital,5
+Comparative Animal Research Laboratory,5
+Cyclotron and Radioisotope Center,5
+Danish Atomic Energy Commission,5
+E.I. du Pont de Nemours and Company,5
+Environmental Monitoring Systems Laboratory,5
+Fermi National Accelerator Laboratory,5
+Francis Marion University,5
+Graduate School,5
+Greek Atomic Energy Commission,5
+Health Physics and Dosimetry Research Laboratory,5
+Health Research and Education Center,5
+Institute for Medical Research and Occupational Health,5
+Institute of Epidemiology,5
+Institute of Hygiene and Epidemiology,5
+Institute of Nuclear Medicine and Allied Sciences,5
+Institute of Radiation Biology,5
+Institute of Radiation Epidemiology,5
+Institute of Terrestrial Ecology,5
+Islamic Azad University,5
+Kanazawa Medical University,5
+Karlsruhe Institute of Technology,5
+King Saud University,5
+Kinki University,5
+La Sapienza University,5
+Laboratory of Industrial Hygiene,5
+Lawrence Berkeley National Laboratory,5
+Manchester Institute,5
+Medical Research Institute,5
+Mem. Sloan-Kettering Cancer Center,5
+Monsanto Research Corporation,5
+Nagasaki University School of Medicine,5
+Nara University of Education,5
+National Institute for Occupational Safety and Health (NIOSH),5
+National Taiwan University,5
+Natural Resource Ecology Laboratory,5
+New Mexico State University,5
+Norwegian University of Science and Technology (NTNU),5
+Radiation Center,5
+Radiation Center of Osaka Prefecture,5
+Radiation Laboratory,5
+Radiobiological Laboratory,5
+Research Center for Radiation Emergency Medicine,5
+Research Institute of National Defence,5
+Riso National Laboratory,5
+Roswell Park Cancer Institute,5
+Seoul National University,5
+Seoul National University Hospital,5
+Stony Brook University,5
+Swed. Radiation Protection Institute,5
+Swedish Radiation Protection Institute,5
+Tampere University of Technology,5
+Techn. Univ. Denmark,5
+Temple University Medical School,5
+Texas Southern University,5
+Tokyo Metropolitan University,5
+Toxicology Centre,5
+U.S. DOE Pantex Plant,5
+Uniformed Services University,5
+University of Cantabria,5
+University of Colorado,5
+University of Colorado Boulder,5
+University of Durham,5
+University of Kuopio,5
+University of Louisville,5
+University of Malaya,5
+University of Manitoba,5
+University of Texas Medical Branch,5
+US. Environmental Protection Agency,5
+Vanderbilt-Ingram Cancer Center,5
+Veterans Administration Medical Center,5
+Veterans Affairs Medical Center,5
+Yonsei University,5
+Air Force Institute of Technology,4
+Air Force Research Laboratory,4
+Armed Forces Radiobiology Research Institute (AFRRI),4
+Australian Radiation Protection and Nuclear Safety Agency,4
+Austrian Research Centre Seibersdorf,4
+BARC Hospital,4
+Ben Gurion University of the Negev,4
+Biomedical Research Institute,4
+Biophysics Laboratory,4
+Boston University Medical Center,4
+Burnasyan Federal Medical Biophysical Center,4
+Cairo University,4
+California State University,4
+Cameco Corporation,4
+Carolina Power and Light Company,4
+Center for Countermeasures Against Radiation,4
+Center for Epidemiologic Research,4
+Center for Nuclear Environmental Engineering Sciences and Radioactive Waste Management (NEESRWM),4
+Center for Research in Environmental Radiation,4
+Central Research Laboratory,4
+Centre for Environmental Safety and Security,4
+College of Technological Studies,4
+Colorado School of Mines,4
+Commission of the European Communities,4
+Dating Laboratory,4
+Defense Threat Reduction Agency,4
+Denver Federal Center,4
+Eberline Instrument Corporation,4
+Environmental Monitoring and Support Laboratory,4
+Federal Medical Biological Agency,4
+Federal University of Rio de Janeiro,4
+Finnish Meteorological Institute,4
+Fisheries Radiobiological Laboratory,4
+Fox Chase Cancer Center,4
+Fukushima University,4
+German Research Center for Environmental Health,4
+Graduate Institute of Occupational Safety and Health,4
+Harvard University School of Public Health,4
+Health Institute of Uranium Industry,4
+Higher Institute of Health Sciences,4
+Institute for Community Medicine,4
+Institute for Radiological Protection and Nuclear Safety (IRSN),4
+Institute for Radiology,4
+Institute of Atomic Physics,4
+Institute of Hygiene,4
+Institute of Metal Physics,4
+Institute of Occupational Safety and Health,4
+Institute of Radiation Protection and Dosimetry,4
+Isotope Science Center,4
+Karolinska Institute,4
+Keck School of Medicine,4
+Kingston University,4
+Korea University,4
+Lab. Appl. Phys.,4
+Laboratory of Radiation Biology,4
+Laboratory of Radiation Research,4
+Langley Research Center,4
+Letterman Army Institute of Research,4
+Liaoning Provincial Center for Disease Control and Prevention,4
+Los Alamos National Laboratory (LANL),4
+Ludwig-Maximilians-University,4
+Luminescence Laboratory,4
+M. D. Anderson Hospital and Tumor Institute,4
+Malmö University Hospital,4
+McGill University,4
+Michigan State University,4
+Mound Laboratory,4
+Nanjing University of Aeronautics and Astronautics,4
+NASA Ames Research Center,4
+National Air and Radiation Environmental Laboratory,4
+National Institute for Public Health and the Environment (RIVM),4
+National Institute of Information and Communications Technology,4
+National Institute of Information and Communications Technology (NICT),4
+National Institute of Radiation Hygiene,4
+National Institutes for Quantum and Radiological Sciences and Technology,4
+National Laboratory,4
+National Nuclear Security Administration,4
+National Radiation Emergency Medical Center,4
+National Radiation Laboratory,4
+National Radiation Protection Institute,4
+Natl. Institute for Minamata Disease,4
+New England Center for Emergency Preparedness,4
+Northwest Institute of Nuclear Technology,4
+Nuclear Technology Laboratory,4
+Nuclear Technology Research Laboratory,4
+Oak Ridge Y-12 Plant,4
+Ottawa Research Centre,4
+Physics Research Laboratory,4
+Princeton University,4
+QIMR Berghofer Medical Research Institute,4
+Radiation Physics Laboratory,4
+Radiological Assessments Corporation,4
+Research Center for Radiation Medicine,4
+Research Laboratories,4
+Rhode Island Hospital,4
+Robert A. Taft Laboratories,4
+Rockefeller University,4
+Rocky Flats Plant,4
+Royal Military College of Canada,4
+Shahid Beheshti University of Medical Sciences,4
+Shanghai Institute of Applied Physics,4
+Shanghai Institute of Materia Medica,4
+Sichuan University,4
+SLAC National Accelerator Laboratory,4
+Sloan-Kettering Institute,4
+Sociedade Hospital Samaritano,4
+St. Luke's Medical Center,4
+St. Mary's Hospital,4
+Swedish University of Agricultural Sciences,4
+Technical Center of Radiation-Chemical Safety and Hygiene,4
+Technical Research Centre of Finland,4
+Technical Research Institute,4
+The University of Texas School of Public Health,4
+Tokushima University,4
+Ukrainian Scientific Center of Radiation Medicine,4
+Union Carbide Corporation for the U.S. Atomic Energy Commission,4
+Univ. of Utah,4
+University College Hospital Medical School,4
+University of Arkansas for Medical Sciences,4
+University of Ghana,4
+University of Kansas,4
+University of Michigan Medical Center,4
+University of New Mexico Medical Center,4
+University of New Mexico School of Medicine,4
+University of Oklahoma Health Sciences Center,4
+University of Oslo,4
+University of Oxford,4
+University of Tennessee Health Science Center,4
+University of Texas at Austin,4
+University of Texas School of Public Health,4
+University of Waterloo,4
+University of Wisconsin,4
+University of Wyoming,4
+University of Zagreb,4
+University of Zurich,4
+Urbino University Carlo Bo,4
+US Environmental Protection Agency,4
+USAF School of Aerospace Medicine,4
+Virginia Commonwealth University,4
+Winchester Engineering and Analytical Center,4
+Wisconsin State Laboratory of Hygiene,4
+Worcester Polytechnic Institute,4
+Yankee Atomic Electric Company,4
+3M Company,3
+Advanced Institutes of Convergence Technology,3
+Agricultural Research Laboratory,3
+Akita University School of Medicine,3
+Aligarh Muslim University,3
+Atomic Bomb Casualty Commission,3
+Atomic Disease Institute,3
+Atomic Energy Research Institute,3
+Auburn University,3
+Auburn University at Montgomery,3
+Australian Atomic Energy Commission,3
+Battelle Pac. Northwest Natl. Lab.,3
+Beijing Normal University,3
+Belgian Nuclear Research Centre,3
+Berghofer Medical Research Institute,3
+Biophysics and Health Laboratory,3
+Brigham and Women's Hospital,3
+Brown University,3
+Bureau of Commercial Fisheries,3
+Bureau of Radiation Control,3
+Byelorussian State University,3
+Cardiovascular Center,3
+Carlsbad Environmental Monitoring and Research Center,3
+Center for Applied Dosimetry,3
+Center for Energy Studies,3
+Center for Environmental Health,3
+Center for Radiation Science and Technology,3
+Centers for Disease Control and Prevention (CDC),3
+Centre for Ecology and Hydrology,3
+Centre for Medical and Health Physics,3
+China Institute for Radiation Protection,3
+Churchill Hospital,3
+City of Hope National Medical Center,3
+College of Physicians and Surgeons,3
+Complutense University,3
+Cornell University Medical College,3
+Dalhousie University,3
+Dartmouth-Hitchcock Medical Center,3
+DePaul University,3
+Donner Laboratory,3
+E. I. duPont de Nemours and Company,3
+Emory University School of Medicine,3
+Energy and Environment Laboratory,3
+Environmental Control Administration,3
+Environmental Research Centre,3
+Environmental Science Services Administration,3
+Environmental Survey Laboratory,3
+EPR Center for the Study of Viable Systems,3
+Ernst-Moritz-Arndt University Greifswald,3
+European Commission,3
+Experimental Biology Laboratory,3
+F. Edward Hébert School of Medicine,3
+Federal Emergency Management Agency,3
+Fermi Natl. Accelerator Laboratory,3
+Florida International University,3
+Fudan University,3
+George Washington University,3
+Georgetown University Medical Center,3
+Georgia State University,3
+Government Industrial Research Institute,3
+Hamilton Institute,3
+Hassan First University,3
+Hatay Mustafa Kemal University,3
+Health Protection Agency (HPA),3
+Helmholtz Zentrum München-German Research Center for Environmental Health (GmbH),3
+Higher Institute of Nursing Professions and Health Techniques,3
+Houston Health Science Center,3
+Huazhong University of Science and Technology,3
+Illinois Institute of Technology,3
+Indira Gandhi Centre for Atomic Research,3
+Institute for Medicine,3
+Institute for Nuclear Research,3
+Institute for Nuclear Study,3
+Institute for Radiological Protection and Nuclear Safety,3
+Institute for Regulatory Science,3
+Institute of Environmental Radioactivity,3
+Institute of General Chemistry,3
+Institute of Geological and Mining Research,3
+Institute of Hygiene and Public Health,3
+Institute of Industrial Hygiene in Uranium Industry,3
+Institute of Medicine,3
+Institute of Nuclear Physics,3
+Institute of Radiation Physics,3
+Institute of Radiation Protection and Nuclear Safety (IRSN),3
+International Commission on Radiological Protection,3
+Italian National Institute of Health,3
+Jahangirnagar University,3
+Johns Hopkins Univ. Appl. Phys. Lab.,3
+Joint Institute of Power and Nuclear Research-SOSNY,3
+Joint Laboratory of Institute of Radiology,3
+Kaohsiung Medical University,3
+Karolinska Hospital,3
+Kennesaw State University,3
+Key Laboratory of Beam Technology of Ministry of Education,3
+King Abdulaziz University,3
+Korea Atom. Ener. Research Institute,3
+Korea Research Institute of Standards and Science,3
+Kossuth University,3
+Kumamoto University,3
+Kure University,3
+Laboratory of Nuclear Medicine,3
+Laboratory of Radiobiology,3
+Lawrence Berkeley Natl. Laboratory,3
+Lovelace Biomedical Research Institute,3
+Low-Level Counting Laboratory,3
+Ludwig Maximilians University,3
+Lyndon B. Johnson Space Center,3
+MD Anderson Cancer Center,3
+Medical Centre,3
+Medical Radiological Research Centre,3
+Montefiore Medical Center,3
+Mucosal Biology Research Center,3
+National Center for Urban and Industrial Health,3
+National Institute of Arthritis and Metabolic Diseases,3
+National Naval Medical Center,3
+National Physical Laboratory,3
+National Radiation Emergency Center,3
+National Synchrotron Radiation Research Center,3
+National Urban Security Technology Laboratory,3
+Nav. Hlth. Res. Center Detachment,3
+Naval Aerospace Medical Research Laboratory,3
+Nebraska Wesleyan University,3
+Norwegian University of Science and Technology,3
+Nuclear Research Institute,3
+Nuclear Safety Institute,3
+Nuclear Science and Technology Research Institute,3
+Oak Ridge Gaseous Diffusion Plant,3
+Obafemi Awolowo University,3
+Oklahoma State University,3
+Operated by Battelle Memorial Institute,3
+Operated by Union Carbide Nuclear Company,3
+Pacific Northwest Natl. Laboratory,3
+Pakistan Institute of Nuclear Science and Technology (PINSTECH),3
+Paris-Saclay University,3
+Patrick Center for Environmental Research,3
+Penn State's College of Medicine,3
+Phillips Petroleum Company,3
+Power Reactor and Nuclear Fuel Development Corporation,3
+Princess Nourah Bint Abdulrahman University,3
+Public Health Laboratory,3
+Puerto Rico Nuclear Center,3
+Radiation Emergency Assistance Center/Training Site (REAC/TS),3
+Radiation Safety Research Center,3
+Radioisotope Laboratory,3
+Radiological Sciences Laboratory,3
+Railway Technical Research Institute,3
+Rochester Gas and Electric Corporation,3
+Rogers and Associates Engineering Corporation,3
+Royal Cancer Hospital,3
+Rutherford High Energy Laboratory,3
+Sandia Laboratories,3
+Sandia National Laboratory,3
+Sanitation and Radiation Laboratories Branch,3
+Second Military Medical University,3
+Shaanxi Normal University,3
+Shanghai Institutes for Biological Sciences,3
+Shiga University of Medical Science,3
+South Carolina State University,3
+St. Luke’s Medical Center,3
+St. Mary’s Hospital,3
+State Research Center-Burnasyan Federal Medical Biophysical Center,3
+State University of New Jersey,3
+Stellenbosch University,3
+Strossmayer University,3
+SUNY Upstate Medical University,3
+Teikyo University,3
+The Radiochemical Centre,3
+The Rockefeller University,3
+The University of North Carolina,3
+The University of Texas,3
+Third Military Medical University,3
+Tokyo Healthcare University,3
+U.S. Air Force Research Laboratory,3
+U.S. Atomic Energy Commission under contract with the Union Carbide Corporation,3
+U.S. Bureau of Mines,3
+U.S. National Cancer Institute,3
+Union Electric Company,3
+Univ. of Arkansas for Med. Sciences,3
+University at Albany,3
+University of Alaska,3
+University of Alberta,3
+University of Bologna,3
+"University of California, Irvine",3
+University of Cincinnati College of Medicine,3
+University of Crete,3
+University of Exeter,3
+University of Gothenburg,3
+University of Miami School of Medicine,3
+University of Michigan-Ann Arbor,3
+University of Milan,3
+University of Nebraska,3
+University of Oklahoma,3
+University of Ontario,3
+University of Ottawa,3
+University of Oviedo,3
+University of South Florida,3
+University of Stellenbosch,3
+University of Sydney,3
+University of Utah (Emeritus),3
+University of Veszprém,3
+University of Vienna,3
+University of Virginia,3
+University Science Instrumentation Centre,3
+Uppsala University,3
+US Department of Energy (Retired),3
+US Food and Drug Administration,3
+UT-AEC Agricultural Research Laboratory,3
+UT-AEG Agricultural Research Laboratory,3
+Utah State University,3
+Utrecht University,3
+Vanderbilt Ingram Cancer Center,3
+Virtual Reality Application Center,3
+Waseda University,3
+Washington University,3
+Waste Isolation Pilot Plant,3
+Westinghouse Hanford Company,3
+Wilmer Ophthalmological Institute,3
+X-Ray Science and Engineering Laboratory,3
+Xi'An Research Institute of Hi-Tech,3
+'Konstantopoulio-Agia Olga' Hospital,2
+A Division of General Dynamics Corporation,2
+A. Tsyb Medical Radiological Research Center,2
+A.T. Still University,2
+Adam Mickiewicz University,2
+Advanced Clinical Research Center,2
+Agricultural and Mechanical College of Texas,2
+Agricultural Research Council Radiobiological Laboratory,2
+Air Resources Laboratory,2
+Akita Prefectural Institute of Public Health,2
+Ames Research Center,2
+Applied Physics Laboratory,2
+Argonne Cancer Research Hospital,2
+Argonne National Laboratories,2
+Argonne National Laboratory-West,2
+Atlantic Estuarine Fisheries Center,2
+Australian Atomic Energy Commission Research Establishment,2
+Baltimore School of Medicine,2
+BatteIle Memorial Institute,2
+Battelle Seattle Research Center,2
+Baylor University Medical Center,2
+Belgian Nuclear Centre,2
+Ben-Gurion University of the Negev,2
+Beth Israel Deaconess Medical Center,2
+Bhabba Atomic Research Center,2
+Biophysical Institute,2
+Biostatistics Laboratory,2
+Bloomberg School of Public Health,2
+Bloomsburg University of Pennsylvania,2
+Boston University School of Medicine,2
+Boston University School of Public Health,2
+Bowman Gray School of Medicine,2
+Brookhaven National Laboratory (BNL),2
+Budapest University of Technology and Economics,2
+Bundeswehr Central Hospital,2
+Bundeswehr Institute of Radiobiology Affiliated,2
+Bundeswehr Institute of Radiobiology Affiliated to the University of Ulm,2
+Bundeswehr Institute of Radiobiology Affiliated to the University Ulm,2
+Bureau of Environmental Radiation Protection,2
+Burlington Engineering Laboratories,2
+Callaway Nuclear Power Plant,2
+Canada Centre for Inland Waters,2
+Canada Centre for Mineral and Energy Technology,2
+Cancer Center,2
+Cancer Control Agency of British Columbia,2
+Cancer Research Center,2
+Center for Advanced Radiation Emergency Medicine,2
+Center for Bioengineering,2
+Center for Cancer Research,2
+Center for Drug Evaluation and Research,2
+Center for Food Safety and Applied Nutrition,2
+Center for Health and the Environment,2
+Center for Nuclear Security Science and Policy Initiatives,2
+Center for Nuclear Waste Regulatory Analyses,2
+Center for Operations Research and Econometrics,2
+Centers for Dis. Contr./Prevention,2
+Central Military Hospital,2
+Centre de Cadarache,2
+Chang Gung University,2
+Chiba University Hospital,2
+Chicago State University,2
+China CDC Key Laboratory of Radiological Protection and Nuclear Emergency,2
+China Institute of Radiation Protection,2
+Chung Hwa College of Medical Technology,2
+Chung Hwa University of Medical Technology,2
+Chung Shan Medical University Hospital,2
+College of Basic Medicine,2
+College of Health and Medical Technology,2
+College of Pharmacy and Pharmaceutical Sciences,2
+College of Science and Engineering,2
+College of Tourism and Environment,2
+College of William and Mary,2
+Columbia University Health Sciences,2
+Columbia University Medical Center,2
+Comfort Science and Engineering Laboratory,2
+Competence Centre for Electromagnetic Fields,2
+Computing Technology Center,2
+Cookridge Hospital,2
+CRUK Manchester Institute,2
+CSU-PHS Collaborative Radiological Health Laboratory,2
+Curtin University of Technology,2
+Dairy Products Laboratory,2
+Dairy Research Institute of Ioannina,2
+Dartmouth Institute for Health Policy and Clinical Practice,2
+Defense Atomic Support Agency,2
+Dennis Osadebay University,2
+Digestive Diseases and Nutrition Center,2
+District Institute of National Health,2
+Donner Laboratory and Donner Pavilion,2
+Downstate Medical Center,2
+Drexel University,2
+Dryburn Hospital,2
+Duke Power Company,2
+Eastman Kodak Company,2
+Edward Mallinckrodt Institute of Radiology,2
+ENEA-Radiation Protection Institute,2
+Environmental Health Centre,2
+Environmental Health Science Bureau,2
+Environmental Measurement Laboratory,2
+Environmental Radiation Center,2
+Environmental Sciences Laboratory,2
+Environmental Sciences Research Laboratory,2
+EPR Center for Viable Systems,2
+Eshelman School of Pharmacy,2
+Euratom Joint Nuclear Research Centre,2
+Federal Aviation Administration,2
+Federal Institute for Occupational Safety and Health (BAuA),2
+Federal University of Kashere,2
+Federal University of Technology,2
+Florida Bureau of Radiation Control,2
+Florida Institute of Phosphate Research,2
+Florida State University,2
+Flower Hospital,2
+Fred Hutchinson Cancer Res. Center,2
+Fred Hutchinson Cancer Research Center,2
+Fujita Corporation,2
+Fukushima Environmental Safety Center,2
+Fukushima Medical University Hospital,2
+Fukushima Medical University School of Medicine,2
+Gakushuin University,2
+Gansu Provincial Center for Disease Control and Prevention,2
+Geisel School of Medicine,2
+Geisel School of Medicine at Dartmouth,2
+Geophysical Research Center,2
+George Mason University,2
+German Cancer Research Center,2
+Gershenson Radiation Oncology Center,2
+Gifu University of Medical Science,2
+Goshen Executive Center,2
+GSF-National Research Centre for Environment and Health,2
+GSI Helmholtz Center for Heavy-Ion Research,2
+Gulf Science and Technology Company,2
+Hammersmith Hospital,2
+Hanford Laboratories General Electric Company,2
+Health and Safety Laboratories,2
+Health Protection Agency Centre for Radiation,2
+Health Sciences Centre,2
+Health Services and Mental Health Administration,2
+Helsinki University of Technology,2
+Hendecagon Corporation,2
+Hengyang Normal University,2
+Hershey Medical Center,2
+High-Tech Institute of Baoji,2
+Hirosaki University Graduate School of Health Sciences,2
+Hiroshima University School of Medicine,2
+Hospital Clínico Universitario de Valladolid,2
+Hospital Das Clínicas,2
+Houston Methodist Hospital,2
+Howard University Hospital,2
+Hubei Provincial Center for Disease Control and Prevention,2
+I. Javakhishvili Tiblisi State University,2
+Ibaraki Christian University,2
+Ibaraki Pref. Univ. of Hlth. Sci.,2
+Ibaraki Prefectural University of Health Sciences,2
+Idaho Natl. Eng. and Environ. Lab.,2
+IIT Research Institute,2
+Illawarra Health & Medical Research Institute,2
+Illinois Emergency Management Agency,2
+Incident and Emergency Centre,2
+Indiana University at South Bend,2
+Inhalation Toxicol. Res. Institute,2
+Inholland University of Applied Sciences,2
+Institute for Applied Radiophysics,2
+Institute for Defense Analyses,2
+Institute for Energy Analysis,2
+Institute for Energy Technology,2
+Institute for Environmental Studies,2
+Institute for Medical Biostatistics,2
+Institute for Medical Research,2
+Institute for Onco-Physics,2
+Institute for Radiation Hygiene,2
+Institute for Radiobiology,2
+Institute of Applied Physics,2
+Institute of Arctic Biology,2
+Institute of Biology,2
+Institute of Clinical Medicine,2
+Institute of Clinical Sciences,2
+Institute of Combined Injury,2
+Institute of Earth Environment,2
+Institute of Environmental Physics,2
+Institute of Geological Sciences,2
+Institute of Geology,2
+Institute of Geology and Paleontology,2
+Institute of Hydrobiology,2
+Institute of Isotopes of the Hungarian Academy of Sciences,2
+Institute of Medical Science,2
+Institute of Minerology,2
+Institute of Nuclear Medicine and Allied Sciences (INMAS),2
+Institute of Nuclear Physics and Chemistry,2
+Institute of Nuclear Science and Technology,2
+Institute of Occupational Health,2
+Institute of Pathology,2
+Institute of Physics and Power Engineering,2
+Institute of Radiobiology,2
+Institute of Radiological Protection and Nuclear Safety,2
+Institute of Radiological Sciences,2
+Institute of Radiology and Pathophysiology,2
+Institute of Semiconductor Physics,2
+International Commission on Non-Ionizing Radiation Protection (ICNIRP),2
+International Institute for Applied Systems Analysis (IIASA),2
+International Laboratory of Marine Radioactivity,2
+International Radiation Information Center,2
+International Technology Corporation,2
+Iran University of Medical Sciences,2
+IRSN-Institute for Radiological Protection and Nuclear Safety,2
+Israel Institute of Technology,2
+IT Corporation,2
+Japan Atom. Energy Res. Institute,2
+Japan Atomic Energy Research Institute Tokai-mura,2
+Japan Defense Agency,2
+Jet Propulsion Laboratory,2
+Jiangsu Laboratory for Biomaterials and Devices,2
+Jikei University School of Medicine,2
+Jilin University,2
+Jinping Deep Underground Frontier Science and Dark Matter Key Laboratory of Sichuan Province,2
+Johns Hopkins Bloomberg School of Public Health,2
+Johns Hopkins Medical School,2
+Johns Hopkins University Applied Physics Laboratory,2
+Joint Center for Radiation Therapy,2
+Joint Laboratory of Jinping Ultra-low Radiation Background Measurement of Ministry of Ecology and Environment,2
+Joint Stock Company PRORYV,2
+Jordan University of Science and Technology,2
+K. Marcinkowski Medical University,2
+Kagoshima University,2
+Karlsruhe Nuclear Research Center,2
+Kashan University of Medical Sciences,2
+Kazakh Scientific Research Institute for Radiation Medicine and Ecology,2
+Kettering Medical Center,2
+Khalifa University,2
+Kindai University,2
+King Faisal Specialist Hospital and Research Centre,2
+King Saud Bin Abdulaziz University for Health Sciences,2
+Kings County Hospital Center,2
+Kitasato University,2
+Klincy City Children's Hospital,2
+Koriyama Women's University,2
+Kyung Hee University,2
+Labor Protection Institute,2
+Laboratory for Earthquake Chemistry,2
+Laboratory for Neutronics and Geometry Computation,2
+Laboratory of Applied Physics I,2
+Laboratory of Engineering Sciences,2
+Laboratory of Epidemiology,2
+Laboratory of External Exposure Dosimetry,2
+Laboratory of Health Sciences,2
+Laboratory of Physics,2
+Laboratory of RadioToxicology,2
+Lamont Geological Observatory (Columbia University),2
+Lawrence Livermore Natl. Lab.,2
+Lockheed Aircraft Corporation,2
+Loma Linda University,2
+Lomonosov Moscow State University,2
+London School of Hygiene and Tropical Medicine,2
+Los Alamos National Laboratory (Retired),2
+Louisiana State University Center for Energy Studies,2
+Louisiana State University Radiation Safety Office,2
+Lowell Technological Institute,2
+Loyola University Chicago,2
+Lucas Heights Research Laboratories,2
+M.S. University of Baroda,2
+Macaulay Land Use Research Institute,2
+Maharaja Ranjit Singh Punjab Technical University,2
+Maisonneuve-Rosemont Hospital,2
+Massachusetts Institute of Technology Cambridge,2
+McDonnell Douglas Astronautics Company,2
+MCP Hahnemann University,2
+Medical College of Georgia,2
+Medical College of Ohio,2
+Medical Imaging Research Center,2
+Medical Radiological Research Center of RAMS,2
+Medicine of Hiroshima University,2
+Memorial Hospital for Cancer and Allied Diseases,2
+Menoufia University,2
+Merck Research Laboratories,2
+Michigan Technological University,2
+Mineral Metabolism Laboratory,2
+Mogilev Reg. Med. Diagnostic Center,2
+Montefiore Hospital and Medical Center,2
+Mound Laboratories,2
+Mount Sinai Medical Center,2
+Mount Vernon Hospital,2
+Municipal Hospital of Ludwigshafen,2
+N.Y.U. Medical Center,2
+Nagasaki University Radioisotope Center,2
+National Bureau of Standard,2
+National Cancer Center Hospital,2
+National Cancer Institute (NCI),2
+National Cancer Institute of Canada,2
+National Center,2
+National Center for Atmospheric Research,2
+National Centre of Radiobiology and Radiation Protection,2
+National Defense Research Institute,2
+National Hospital Organization Disaster Medical Center,2
+National Institute for Fusion Science,2
+National Institute for Health and Medical Research,2
+National Institute of Allergy and Infectious Diseases,2
+National Institute of Public Health and Environmental Protection,2
+National Institute of Radiological Sciences 9-1,2
+National Institutes for Quantum Science and Technology,2
+National Institutes of Health (NIH),2
+National Institutes of Health and U.S. Department of Health and Human Services,2
+National Oceanic and Atmospheric Administration,2
+National Oceanic Atmospheric Administration,2
+National Research Centre for Radiation Medicine,2
+National Research Institute for Radiobiology and Radiohygiene,2
+Naval Ordnance Laboratory,2
+Naval Surface Weapons Center,2
+New England Medical Center,2
+New England Nuclear Corporation,2
+New York Presbyterian Hospital,2
+New York Univ. School of Medicine,2
+Newcastle General Hospital,2
+Newcastle University,2
+Nihon University,2
+Northern Ontario School of Medicine,2
+Northwest Medical Physics Center,2
+Northwestern University,2
+NSI Technology Services Corporation,2
+Nuclear Center,2
+Nuclear Company for the Atomic Energy Commission,2
+Nuclear Effects Laboratory,2
+Nuclear Energy Agency,2
+Nuclear Energy Laboratory,2
+Nuclear Medicine Center,2
+Nuclear Research Centre,2
+Nuclear Safety Technology Center,2
+Nuclear Science and Engineering Center,2
+Nuclear Science Research Institute,2
+Nuclear Security Science and Policy Institute,2
+Oak Ridge National Laboratory Oak Ridge,2
+Occupational Safety and Health Administration,2
+Ochanomizu University,2
+Office of Science and Engineering Laboratories,2
+Ohio State University Nuclear Reactor Laboratory,2
+Ohio University,2
+Ohu University,2
+Okayama University,2
+Optical Therapeutics and Medical Nanophotonics Laboratory,2
+Osaka Prefecture University,2
+Osaka University,2
+Oxford University,2
+Pakistan Institute of Engineering and Applied Sciences,2
+Paks Nuclear Power Plant,2
+Parke Mathematical Laboratories,2
+Pellegrino Center for Clinical Bioethics,2
+Penn. State Hershey Medical Center,2
+Pennsylvania Power and Light Company,2
+Periyar University PG Extension Centre,2
+Persian Gulf Nuclear Medicine Research Center,2
+Philippine Nucl. Research Institute,2
+Portland General Electric Company,2
+Portland General Electric Company and Reed College,2
+Presently at International Sakharov College of Radiology,2
+Providence Hospital,2
+Public Health England Centre for Radiation,2
+Public Health Service Food and Drug Administration,2
+Radiation Analysis Laboratories,2
+Radiation and Indoor Environments National Laboratory,2
+Radiation Dosimetry Laboratory,2
+Radiation Health Institute,2
+Radiation Management Corporation,2
+Radiation Research Center,2
+Radiation Safety Institute of Canada,2
+Radiation Science Center,2
+Radioactivity Testing Laboratory,2
+Radiocommunications Laboratory,2
+Radiological and Medical Sciences Research Institute,2
+Radiological Engineering Laboratory,2
+Radiological Protection Institute of Ireland,2
+Radiopathology Unit and Radiation Hygiene Laboratory and Endocrinology Unit,2
+Rapid Precision Testing Laboratories,2
+Regional Cancer Center,2
+Remote Sensing Laboratory at Andrews,2
+Remote Sensing Laboratory at Nellis,2
+Remote Sensing Laboratory-Nellis,2
+Republican Research Center for Radiation Medicine and Human Ecology,2
+Res. Institute for Nuclear Medicine,2
+Res. Institute of Radiation Medicine,2
+Research Center for Advanced Science and Technology,2
+Research Center for Charged Particle Therapy,2
+Research Center for Human and Environmental Sciences,2
+Research Center for Nuclear Science and Technology,2
+Research Centre for Nuclear Science and Technology,2
+Research Institute for Nuclear Medicine,2
+Research Institute of Swedish National Defence,2
+Research Reactor Institute of Kyoto University,2
+Robert Wood Johnson Medical School,2
+Rogers and Assoc. Eng. Corporation,2
+Roswell Park Memorial Institute,2
+Royal Air Force Institute of Aviation Medicine,2
+Royal Melbourne Institute of Technology,2
+Royal Victoria Hospital,2
+Russian Institute of Agricultural Radiology and Agroecology,2
+Rutherford Appleton Laboratory,2
+Ryugasaki Public Health Center,2
+Sahlgrenska University Hospital,2
+San Carlos Hospital,2
+San Francisco State University,2
+Science and Engineering Laboratory,2
+Science Applications International Corporation (SAIC Canada),2
+Science Applications International Corporation (SAIC),2
+Seibersdorf Laboratories,2
+Self-Defense Forces Central Hospital,2
+Sendai Kousei Hospital,2
+Shahid Sadoughi University of Medical Sciences,2
+Shanghai Medical University No. 2,2
+Shin-Beppu Hospital,2
+Shiraz University of Medical Sciences,2
+Soma Central Hospital,2
+Soroka Medical Center,2
+South Carolina Land Resources Conservation Commission,2
+Southeast University,2
+Southern Methodist University,2
+Southern Universities Nuclear Institute,2
+St. Bartholomew’s Hospital,2
+St. John’s University,2
+St. Jude Children's Research Hospital,2
+St. Kliment Ohridski University of Sofia,2
+St. Luke's Hospital,2
+St. Luke’s Hospital,2
+St. Vincent’s Hospital,2
+State Key Laboratory of Trauma,2
+State Research Center,2
+State Research Center-Institute of Biophysics of the Ministry of Health,2
+State Research Centre,2
+State University of New York at Stony Brook,2
+State University of Rio de Janeiro,2
+Suffield Research Centre,2
+Sunnybrook Health Sciences Centre,2
+Sunway University,2
+SUNY Upstate Medical Center,2
+Superconducting Super Collider Lab.,2
+Swiss Fed. Institute of Technology,2
+Tampere University Hospital,2
+Tarapaca University,2
+Tarbiat Modares University,2
+Taylor's University,2
+Tehran Univ. of Medical Sciences,2
+Tel Aviv University,2
+Telecom Australia Research Laboratories,2
+Terradex Corporation,2
+The Boeing Company,2
+The Kettering Laboratory,2
+The University of Cadi Ayyad,2
+The University of Texas at Houston,2
+The University of Texas Health Science Center,2
+The University of Texas System Cancer Center,2
+The Wharton School,2
+Tianjin Medical University,2
+Toho University,2
+Tokai University,2
+Tokusima University,2
+Tokyo Medical and Dental University School of Medicine,2
+Tokyo Metropolitan Isotope Research Center,2
+Toronto Metropolitan University,2
+Tsing Hua University,2
+Tulane University,2
+U. S. Environmental Protection Agency,2
+U.S. Army Institute of Surgical Research,2
+U.S. Army Medical Research Institute of Chemical Defense,2
+UCLA School of Medicine,2
+Ukrainian Institute of Agricultural Radiology,2
+Ukrainian Radiation Protection Institute,2
+Unaffiliated (Retired from Los Alamos National Laboratory),2
+Uniformed Services University of the Health Sciences (USUHS),2
+Union Carbide Corporation Nuclear Division Y-12 Plant,2
+United Institute of Informatics Problems,2
+United States Air Force School of Aerospace Medicine,2
+United States Nuclear Regulatory Commission,2
+Univ. de Franche-Comté,2
+Univ. of Colorado Hlth. Sci. Center,2
+Univ. of Pittsburgh Cancer Institute,2
+Univ. of Southern California (USC),2
+Univ. of Texas Hlth. Sci. Ctr.,2
+Univ. of Utah School of Medicine,2
+Univ. Pierre/Marie Curie (Paris VI),2
+University Avenue,2
+University Cadi Ayyad,2
+University Center for Dental Medicine Basel UZB,2
+University College Hospital,2
+University College Northampton,2
+University Gent,2
+University Institute of Wood Technology,2
+University Medical Center,2
+University Medicine Greifswald,2
+University of Alabama,2
+University of Alabama at Birmingham (UAB),2
+University of Alabama in Birmingham,2
+University of Antwerp,2
+University of Applied Sciences Inholland,2
+University of Azad Jammu and Kashmir,2
+University of Basel,2
+University of Bucharest,2
+University of California Medical Center,2
+University of Cape Town,2
+University of Colorado Hospital,2
+University of Dublin,2
+University of Essen,2
+University of Gent,2
+University of Ghent,2
+University of Houston,2
+University of Ibadan,2
+University of Illinois,2
+University of Illinois at Chicago,2
+University of Johannesburg,2
+University of Kansas School of Medicine,2
+University of Leeds,2
+University of Liege,2
+University of Ljubljana,2
+University of Louisville School of Medicine,2
+University of Maine at Orono,2
+University of Malta,2
+University of Massachusetts,2
+University of Munster,2
+University of Nevada System,2
+University of New South Wales,2
+University of North Dakota,2
+University of Palermo,2
+University of Petroleum and Minerals,2
+University of Pittsburgh School of Medicine,2
+University of Pretoria,2
+University of Queensland,2
+University of Rochester Atomic Energy Project,2
+University of Rochester Medical Center,2
+University of Rochester Medical School,2
+University of Rome La Sapienza,2
+University of Sofia,2
+University of Southern Queensland,2
+University of Surrey,2
+University of Technology,2
+University of Texas Dental Branch,2
+University of Texas Health Science Center at San Antonio,2
+University of Texas M.D. Anderson Cancer Center,2
+University of Texas Md Anderson Cancer Center,2
+University of Texas Medical School at Houston,2
+University of Texas School of Public Health at Houston,2
+University of the West Indies,2
+University of Thessaloniki,2
+University of Utah Animal Resources,2
+University of Valladolid,2
+University of Vermont,2
+University of Western Cape,2
+University of Yaoundé I,2
+Uppsala University Hospital,2
+Urbino University,2
+US. Food and Drug Administration,2
+V. A. Hospital,2
+Vallecitos Nuclear Center,2
+Vanderbilt University Medical School,2
+Vanderbilt University School of Medicine,2
+Vienna International Centre,2
+Vinca Institute of Nuclear Sciences,2
+Visible Information Center,2
+Wake Forest University,2
+Water Resources Center,2
+Wave Propagation Laboratory,2
+Weill Cornell Medical Center,2
+Westinghouse R and D Center,2
+Women and Children's Hospital,2
+Woodruff School of Mechanical Engineering,2
+Yale New Haven Hospital,2
+Yarmouk University,2
+Yildiz Technical University,2
+Yunnan Tin Corporation,2
+Z. H. College of Engineering and Technology,2
+Zablocki Veterans Affairs Medical Center,2
+Zurich University Hospital,2
+Çekmece Nuclear Research and Training Center,2
+“Rudjer Bošković” Institute,2
+'Areteion' Hospital,1
+2The Pennsylvania State University,1
+34th St. and Civic Center Blvd.,1
+970th Hospital of the Joint Logistics Support Force,1
+A. B. Chandler Medical Center,1
+A. J. Lanza Laboratory,1
+A. J. Lanza Research Laboratory,1
+A. Marxer Biomedical Research Laboratory,1
+A.J. Lanza Institute ofEnvironmental Medicine,1
+A.N. Severtsov Institute of Ecology and Evolution,1
+Aaborg University,1
+Aalto University,1
+Aarupadai Veedu Institute of Technology,1
+Aberdeen University,1
+Academic Center for Education,1
+Academy of Natural Sciences of Drexel University,1
+Acurex Environmental Corporation,1
+Addenbrooke's Hospital,1
+Addenbrooke’s Hospital,1
+Addis Ababa University,1
+Adekunle Ajasin University,1
+Advanced Institute of Convergence Technology,1
+Advanced Medical and Dental Institute,1
+Advanced Preclinical Imaging Center,1
+Advanced Technology Laboratories,1
+AECL Chalk River Laboratories,1
+AECL Whiteshell Laboratories,1
+Aerojet Nuclear Company,1
+Aerosol Research Laboratory,1
+affiliated to the Medical School of Nanjing University Nanjing 210000,1
+Ag. Sofia Hospital,1
+Aga Khan University,1
+Agency for Toxic Substances and Disease Registry,1
+Agency's Laboratories,1
+Agency's Laboratories Seibersdorf,1
+Agency-Region 1,1
+Agios Savvas Hospital,1
+Agostino Gemelli University Hospital,1
+Agricultural University,1
+Agricultural University Haarweg,1
+Agronomy Department University of Thessaloniki,1
+Aichi-Gakuin University,1
+Air Force Dosimetry Center,1
+Air Force Special Weapons Center,1
+Air Force Weapons Laboratory,1
+Air Force's Radioanalytical Lab.,1
+Air Forces University of Athens,1
+Air Poll. Health Effects Laboratory,1
+Air Pollution Health Effects Laboratory,1
+Air Pollution Laboratory,1
+Air Resources Laboratories,1
+Air Resources Laboratory-Las Vegas,1
+Airborne Instruments Laboratory,1
+AJA University of Medical Sciences,1
+Akita Prefecture Institute of Public Health,1
+Al al-Bayt University,1
+Al-Imam Muhammad Ibn Saud Islamic University,1
+Al-Mergib University,1
+AL-Zahraa University for Women,1
+Alabama Techna Center,1
+Albany Medical Center,1
+Albert Einstein College of Medicine Yeshiva University,1
+Albert Einstein College of Mediciner,1
+Alcoa Research Laboratory,1
+Alcon Laboratories,1
+Alexandria University,1
+Alfred I. DuPont Hospital,1
+All India Institute of Medical Sciences,1
+Allegheny General Hospital,1
+Alliance Technologies Corporation,1
+Amalia Fleming General Hospital,1
+Ambedkar National Institute of Technology,1
+Amer. National Standards Institute,1
+American Cyanamid Company,1
+American University Medical Center,1
+American University of Beirut,1
+Amity University,1
+Amrita Institute of Medical Sciences,1
+Analytical Services Laboratory,1
+and National Institute of Genetics,1
+and Research (CENTER),1
+and the University of Fribourg Switzerland,1
+Anderson Hospital and Tumor Institute,1
+Andrzej Sołtan Institute for Nuclear Studies,1
+Angelo State University,1
+Ankara Diskapi Yildirim Beyazit Training and Research Hospital,1
+Ankara Nuclear Research and Training Center,1
+Ankara University,1
+Anstotle University of Thessaloniki,1
+Anyang Institute of Technology,1
+AORN Cardarelli Hospital,1
+apan Chemical Analysis Center,1
+APIC Laboratory,1
+Applied NanoBioscience Center and Medicine,1
+Applied Nuclear Energy Laboratory (LENA),1
+Applied Radiation Sciences Laboratory,1
+Ar-Razi Hospital,1
+Arba Minch University,1
+Areteion Hospital,1
+Areva Corporation,1
+Argonnc National laboratory,1
+Argonne National Laboratory Argonne,1
+Aristotle University of Tessaloniki,1
+Arizona Atomic Energy Commission,1
+Arkansas Power and Light Company,1
+Armed Forces Biomedical Research Institute,1
+Armed Forces Radiolbiological Research Institute (Retired),1
+Armed Forces Special Weapons Center,1
+Armstrong Laboratory,1
+Army Military Medical University,1
+Arnold School of Public Health,1
+Asahi Technoglass Corporation,1
+Ascension St. Vincent Hospital,1
+Association Euratom-Institute for Atomic Sciences in Agriculture (ITAL),1
+Association of Schools of Public Health Environmental Fellow,1
+AT and T Bell Laboratories,1
+AT Battelle Pacific Northwest Laboratory,1
+AT&T Bell Laboratories,1
+Atlantic Richfield Hanford Company,1
+Atmospheric Physics and Chemistry Laboratory,1
+Atomic Energy Center,1
+Atomic Energy Commission and the General Electric Company,1
+Atomic Energy Commission or the Union Carbide Corporation,1
+Atomic Energy Corporation of South Africa,1
+Atomic Energy Minerals Center,1
+Atomic Energy of Canada Limited Research Company,1
+Atomic Fuel Corporation,1
+Atomic Research Centre,1
+Atominstitute of the Austrian Universities,1
+ATS Ukraine and Scientific Center for Radiation Medicine,1
+Auckland Hospital,1
+Audie L. Murphy Mem. Vet. Hospital,1
+Audie L. Murphy Memorial Veterans Hospital,1
+Augusta University,1
+Aultman Hospital,1
+Australian Atomic Energy Commission Research Establishmen,1
+Australian Radiation Protection and Nuclear Safety Agency (ARPANSA),1
+Australian Submarine Agency,1
+Austrian Agency for Health and Food Safety,1
+Austrian Reactor Centre,1
+Austrian Research Center,1
+Autonomous University of Zacatecas,1
+Ayder Comprehensive Specialized Hospital,1
+B1H409 University Hospital,1
+B551 Harwell Laboratory,1
+Baita Community Health Service Center of Suzhou,1
+Baldwin University College,1
+Baltimore VA Medical Center,1
+Baltimore Vet. Admin. Medical Center,1
+Baptist Memorial Hospital,1
+Barcelona Institute for Global Health,1
+Baskent University,1
+Basrah University,1
+Batelle Memorial Institute,1
+Batelle-Pacific Northwest Laboratories,1
+Battelle Columbus Laboratories,1
+Battelle Marine Sciences Laboratory,1
+Battelle Memorial Institute for the United States Atomic Energy Commission,1
+Battelle Memorial Institute Pacific Northwest Laboratory,1
+Battelle Northwest Laboratory,1
+Battelle Pac. Northwest Laboratories,1
+Battelle Pac. Northwest Laboratory,1
+Battelle Pacific Northwest Lab.,1
+Battelle Pacific Northwest National Laboratory,1
+Battelle-Memorial Institute,1
+Battelle-Pacific Northwest Laboratories,1
+Battelle. Pacific Northwest Laboratories,1
+Bauchi State University Gadau,1
+Bavarian Environ. Protection Agency,1
+Bayer Corporation,1
+Baylor University College of Medicine,1
+BBN Software Products Corporation,1
+BC Cancer Agency,1
+Bc Cancer-Vancouver Centre,1
+Beijing Center for Diseases Prevention and Control,1
+Beijing Institute of Opto-Electronic Technology,1
+Beijing Institute of Public Health,1
+Beijing Key Laboratory for Radiobiology,1
+Beijing Key Laboratory of Radioactive Waste Treatment,1
+Beijing Laser Parameter Testing Center,1
+Beijing Tongren Hospital,1
+Beirut Arab University,1
+Belarusian State Medical University,1
+Belarusian State University,1
+Belfer Center for Science and International Affairs,1
+Belg. Nucl. Res. Center,1
+Belgian Nuclear Center S.C.K./C.E.N,1
+Belgian Nuclear Research Centre (SCK-CEN),1
+Belgian Nuclear Research Centre-SCK-CEN,1
+Bell Telephone Laboratories Incorporated,1
+Belorussian Research Institute of Agricultural Radiology (BRIAR),1
+Ben Gurion University,1
+Ben Taub General Hospital,1
+Ben-Gurion University,1
+Berkeley Centre,1
+Berkeley Nuclear Laboratories Berkeley,1
+Bern University Hospital,1
+Berne University of Applied Sciences at Biel,1
+Bettis Plant,1
+Bhaba Atomic Research Centre,1
+Bhabha atomic energy center,1
+Bhabha Atomic Research Center Trombay,1
+Bhabha Atomic Research Centre Trombay,1
+Bhabha Atomic Research Centre(BARC),1
+Bioassay Laboratory,1
+Biochimie-Lab. des Isotopes,1
+Bioelectromagnetics Research Laboratory,1
+Biological and Radiation Laboratories,1
+Biological Research Institute,1
+Biological Science Center,1
+Biology and Chemistry Department Pacific Northwest Laboratory,1
+Biology Division Oak Ridge National Laboratory,1
+Biology Laboratory Hanford Laboratories General Electric Company,1
+Biomedical Engineering Laboratory,1
+Biomedical Engineering Laser Laboratory,1
+Biomedicine and Environment Laboratory,1
+Biophysics Institute,1
+Biophysics Institute Affiliate N1,1
+Biophysics Institute Branch N 1,1
+Biophysics Institute Branch N1,1
+Biophysics Institute of the University of the Saarland,1
+Bioprocessing R and D Center,1
+Biosample Center,1
+Biotechnology and Bioengineering Center,1
+Blessing Hospital,1
+Blood Borne Infections Research Center,1
+Blue Nile University,1
+Boeing Company,1
+BOKU University,1
+Boonshoft School of Medicine,1
+Boris Kidric Institute of Nuclear Sciences,1
+Boris-Rajewsky Institute,1
+Boston Children's Hospital,1
+Boston City Hospital,1
+Boston Medical Center,1
+Boston Univ. Med. Ctr. Radiat. P. O.,1
+Boston University,1
+Boston University School of Graduate Dentistry,1
+Boston VA Hospital,1
+Bradley Radiological Laboratory,1
+Branch Institute of Power Engineering Problems,1
+Branch No. 1 of the Biophysics Institute,1
+Branch of Radioisotope Center,1
+Breath Research Laboratory,1
+Brigham and Women’s Hospital,1
+British Columbia Cancer Agency,1
+British Columbia Centre for Disease Control,1
+British Steel Corporation,1
+Britton Chance Center for Biomedical Photonics,1
+Brody School of Medicine,1
+Bronx Community College of the City University of New York,1
+Brookhaven National Laboratories,1
+Brookhaven National Laboratory (retired),1
+Brookhaven National Laboratory Upton,1
+Brown Cancer Center,1
+BSSR Academy of Science/Institute of Physics,1
+Bucharest University,1
+Bundang Hospital,1
+Bundeswehr Central Hospital Koblenz,1
+Bundeswehr Institute for Preventive Medicine,1
+Bundeswehr Institute for Radiobiology,1
+Bundeswehr Institute for Radiobiology Affiliated to Ulm University,1
+Bundeswehr Institute of Radiobiology Affiliated to Ulm University,1
+Bundeswehr Institute of Radiobiology Munich,1
+Bureau Chief,1
+Bureau des Etudes Biomédicales Chez l'Animal,1
+Bureau of Abatement and Control,1
+Bureau of Chemical Hazards,1
+Bureau of Disease Prevention and Environmental Control,1
+Bureau of Diseases Prevention and Enviromental Control,1
+Bureau of Enviromental Control Administration,1
+Bureau of Environmental Radiation,1
+Bureau of Foods,1
+Bureau of Nuclear Engineering,1
+Bureau of Radiological Health Division of Biological Effects,1
+Bureau of Radiological Health Division of Environmental Radiation Nuclear Engineering Laboratory,1
+Bureau of Radiological Health Environmental Control Administration,1
+Bureau of Radiological Health Services,1
+Bureau of Radiological of Health,1
+Bureau of State Services grant ES 00014 and the National Cancer Institute grant,1
+Bureau of Water Supply Protection,1
+Burlington Laboratories,1
+Burnasyan Federal Medical and Biophysical Centre,1
+Burnasyan Federal Medical Biophysical Center (formerly Institute of Biophysics),1
+Burnasyan Federal Medical Biophysical Center of Federal Medical Biological Agency,1
+Burnasyan Federal Medical Biophysical Center of the Federal Medical Biological Agency (FMBC-FMBA),1
+Burnasyan Federal Medical Biophysical Centre,1
+Burnazyan Federal Medical Biological Center,1
+Bushehr University of Medical Sciences,1
+Bushehr Universityof Medical Sciences,1
+C.R.C. Gray Laboratory,1
+C.S. Atomic Energy Commission,1
+c/o Tata Memorial Centre Annexe,1
+c/o Tata Memorial Hospital Annexe,1
+Cabrini Medical Center,1
+Cadi Ayyad University,1
+Calibration Laboratory,1
+Calvert Cliffs Nuclear Power Plant,1
+Cambridge University,1
+Cambridge University Hospitals NHSF,1
+Camegie-Mellon University,1
+Canada’s Drug Agency,1
+Canadian Meteorological Centre,1
+Canadian Space Agency,1
+Cancer Center and the Department of Medicine,1
+Cancer Center of the Affiliated Union Hospital,1
+Cancer Centre of Southeastern Ontario,1
+Cancer Therapy and Research Center and Department of Radiology,1
+Cancer Treatment Center,1
+Cantonal Cancer Registry Institute of Pathology,1
+Capital Medical University,1
+Cardiff and Vale University Health Board,1
+Carl E. Ravin Advanced Imaging Laboratories,1
+Carl von Ossietzky University,1
+Carl von Ossietzky University Oldenburg,1
+Carol Davila University for Medicine and Pharmacy,1
+Carolina Power Light Company,1
+Carver College of Medicine,1
+Case Western Reserve University,1
+Case Western Reserve University School of Medicine,1
+Catholic Medical Center of Brooklyn and Queens,1
+Catholic Medical Center of Brooklyn Queens,1
+Catholic University of Sacred Heart,1
+CCS-Institute of Occupational Medicine and Radiological Protection Dr. Dragomir Karajović,1
+CEE Student at Old Dominion University,1
+Cel-Lular and Molecular Research Center,1
+Center at Houston Environmental Health & Safety,1
+Center for Accelerator Mass Spectrometry,1
+Center for Advanced Medical Technologies,1
+Center for Advanced Microstructures and Devices (CAMD),1
+Center for Aerosol Technology,1
+Center for Applied Environmental Public Health,1
+Center for Applied Isotope Studies,1
+Center for Biosecurity and Public Health Preparedness,1
+Center for Biosecurity of University of Pittsburgh Medical Center,1
+Center for Comprehensive Disease Control and Prevention of Inner Mongolia Autonomous Region,1
+Center for Computational Science and E-Systems,1
+Center for Demographic and Population Genetics,1
+Center for Devices and Radiological Health (Retired),1
+Center for Energy and Environmental Studies,1
+Center for Energy Studies.,1
+Center for Environmental Health and Injury Control,1
+Center for Environmental Radiation and Radioactivity Assessment,1
+Center for Environmental Solutions and Emergency Response,1
+Center for Environmental Toxicology,1
+Center for Excellence in Nuclear Technology,1
+Center for Health Security,1
+Center for Indoor Environments,1
+Center for Industrial Ecology,1
+Center for International Cooperation,1
+Center for Laboratories and Research,1
+Center for Marine Research,1
+Center for Medical Physics and Biomedical Engineering,1
+Center for Nonproliferation Studies,1
+Center for Nuclear Safety of the State Environmental Protection Administration of China,1
+Center for Nuclear Studies-Nuclear Energy,1
+Center for Ophthalmic Research and Development,1
+Center for Pharmacy,1
+Center for Radiation Information and Outreach,1
+Center for Radiation Research,1
+Center for Reproductive Medicine,1
+Center for Research in Epidemiology and Population Health (CESP),1
+Center for Risk Communication,1
+Center for Risk Research,1
+Center for Structural Biology,1
+Center for Surgery,1
+Center for the Health Sciences,1
+Center for Veterinary Medicine,1
+Center for Wetland Resources,1
+Center IRD on Tahiti,1
+Center of Clinical and Translational Sciences,1
+Center of Demographic Studies,1
+Center of Excellence in Nuclear Technology,1
+Center of Medical Education,1
+Center of Nuclear Medicine,1
+Center of Pharmacy,1
+Center of Radiation Hygiene,1
+CENTER/NEP,1
+Centers for Disease Control and Prevention (MS E-39),1
+Centers forDisease Control and Prevention,1
+Centerville,1
+Central Laboratory,1
+Central Laboratory for Environmental Radiation Measurements,1
+Central Mining Institute,1
+Central Queensland University,1
+Central Research Institute,1
+Central research institute for physics(CRIP),1
+Central Research Institute of Electric Power Industry (CRIEPI),1
+Central Research Laboratories,1
+Central Scientific Research Institute of Roentgenology and Radiology (CSRIRR),1
+Centre Antoine Lacassagne (CAL),1
+Centre d ’étude sur l’Evaluation de la Protection dans le domaine Nucléaire,1
+Centre d'Etude de 1'Energie Nucleaire,1
+Centre d'Etude de l'Energie Nucleaire,1
+Centre d'Etudes de Saclay,1
+Centre d'Etudes et de Recherches en Thermique Environnement et Système (CERTES),1
+Centre d'Etudes Nucléaires de Saclay,1
+Centre d'Etudes Nucéaires de Cadarache,1
+Centre d'Expertise en Analyse Environnementale du Québec,1
+Centre d'kude sur I'Evaluation de la Protection dans le domaine Nuclkaire,1
+Centre d'Étude Sur l'Evaluation de la Protection Dans Le Domaine Nucléaire (CEPN),1
+Centre de Bruyères le Chatel,1
+Centre de Fontenay aux Roses,1
+Centre de Médecine Nucléaire,1
+Centre de Physique Atomique,1
+Centre de Physique Atomique et NuclCaire,1
+Centre de Physique Nucléaire,1
+Centre de Physique Nucléaire de la Faculté des Science de Toulouse,1
+Centre de Pierrelatte,1
+Centre de Protonthérapie d'Orsay Institut Curie (ICPO),1
+Centre de Recherches du Service de Santé des Armées,1
+Centre des Faibles Radioactivités,1
+Centre d’Etude de 1’Energie NuclCaire CEN-SCK,1
+Centre d’Etude de 1’Energie Nuclkaire CEN/SCK,1
+Centre d’Etude de 1’Energie Nucltaire,1
+Centre d’Etude de l’Energie Nucléaire,1
+Centre d’etude sur 1’EvaIuation de la Protection dans le domaine NucKaire (CEPN),1
+Centre d’Etude sur l’Evaluation de la Protection dans le Domaine Nucléaire,1
+Centre d’Etudes,1
+Centre d’Etudes NuclCaires de Fontenay aux Roses,1
+Centre d’tudes Nucléaires de Fontenay-am-Roses,1
+Centre d’étude sur l’Evaluation de la Protection dans le domaine Nucléaire (CEPN),1
+Centre d’études sur l’Evaluation de la Protection dans le domaine Nucléaire,1
+Centre Epidémiologique Sur Les Causes Médicales de Décès,1
+Centre for Advanced Research in Environmental Radioactivity (CARER),1
+Centre for Biomedical Physics,1
+Centre for Chronic Disease Prevention and Control,1
+Centre for Community Health Studies (ReaCH),1
+Centre for Energy Research,1
+Centre for Environment,1
+Centre for Environmental Chemistry,1
+Centre for Health and Life Sciences,1
+Centre for Marine Research,1
+Centre for Medical Radiation Physics,1
+Centre for Nuclear Studies,1
+Centre for Research in Environmental Epidemiology (CREAL),1
+Centre for Security Science,1
+Centre for Training and Certification in Radiological Safety,1
+Centre Hospitalier de l'Université de Montréal (CHUM),1
+Centre Hospitalier Universitaire Vaudois (CHUV),1
+Centre National de Radioprotection,1
+Centre of Oncology,1
+Centre of Radiation Hygiene,1
+Centre of Radiation Hygiene of IHE,1
+Centre of Radio Ecology and Department of Physics,1
+Centre Saint Charles 13,1
+Centre Universitaire,1
+Cerrahpasa Medical School,1
+Cerrahpasa Medicine School,1
+Chaim Sheba Medical Center,1
+Chairman International Commission on Radiological Protection,1
+Chalk River Nuclear Laboratory,1
+Chalmers University of Technology,1
+Changhai Hospital,1
+Channing Laboratory,1
+Charing Cross Hospital,1
+Charles University,1
+Charles University Medical Faculty,1
+Chattanooga State Technical Institute,1
+Cheeloo College of Medicine,1
+Chelyabinsk Region Administration,1
+Chelyabinsk Regional Center for Sanitary Inspection (CRCSI),1
+Chelyabinsk State University (ChelSU),1
+Chemical Engineering and Materials Science University of Minnesota Minneapolis,1
+Chemical Laboratory,1
+Chemical Technology Division Oak Ridge National Laboratory,1
+Chesapeake Bay Institute,1
+Chi Mei Medical Center,1
+Chiang Mai University,1
+Chiba Cancer Center Hospital,1
+Chiba University,1
+Children's Hospital of Philadelphia,1
+Childrens Hospital Los Angeles,1
+Chilean Public Health Institute,1
+China CDC and National Institute for Radiological Protection,1
+China Center for Disease Control and Prevention,1
+China Medical University,1
+China Medical University Hospital,1
+China National Nonferrous Metals Industry Corporation,1
+China National Nuclear Corporation,1
+China Nuclear Power Technology Research Institute,1
+China University of Geosciences,1
+Chinese Centre for Disease Control and Prevention,1
+Chonnam National University,1
+Chonqing University,1
+Christie Hospital,1
+Christopher Newport University Newport News,1
+Chubu Electric Power Company,1
+Chubu University,1
+Chulalongkorn University,1
+Chung-Hwa University of Medical Technology,1
+Churchill Hospital Research Institute and Department of Radiation Physics,1
+Cincinnati Children's Hospital Medical Center,1
+City of Faith Medical and Research Center,1
+City University of New York (CUNY),1
+Civil Aeromedical Institute,1
+Civil engineering laboratory,1
+Clarkson College of Technology,1
+Clement J. Zablocki VA Medical Center,1
+Clementino Fraga Filho Hospital,1
+Clemson Technical Center,1
+Cleveland State University,1
+Clincal Laboratory,1
+Clinical Innovation and Research Institute,1
+Clinical Laboratories Administration,1
+Clinical Radiation Protection Bureau,1
+Clinical Research Center,1
+Clinical Research Center in Hiroshima,1
+CNR-Institute for Electromagnetic Sensing of Environment,1
+Collaborative Innovation Center for Advanced Nuclear Energy Technology,1
+Collaborative Innovation Center of Radiation Medicine of Jiangsu Higher Education Institutions,1
+Collaborative Innovation Center of Radiological Medicine,1
+Collaborative Laboratories for Advanced Decommissioning Science,1
+Collaborative Radiological Health Laboratory,1
+College of Agriculture,1
+College of Art,1
+College of Bioresource Sciences,1
+College of Education,1
+College of Education for Pure Science,1
+College of Environmental and Resource Sciences of Zhejiang University,1
+College of Forestry,1
+College of Health Professions,1
+College of Human Development and Center for Air Environment Studies,1
+College of Human Medicine,1
+College of Human Sciences,1
+College of Life Science,1
+College of Life Sciences,1
+College of Medical,1
+College of Medical Technology,1
+College of Medicine and Health,1
+College of Medicine Oakdale Campus University of Iowa,1
+College of Medicine University of Utah,1
+College of Nuclear Science and Technology,1
+College of Ocean and Fisheries Sciences,1
+College of Optical Sciences,1
+College of Optometry,1
+College of Pharmaceutical and Biological Science,1
+College of Pharmacy and Biological Sciences,1
+College of Physicians and Columbia University,1
+College of Physicians and Surgeons of Columbia University,1
+College of Physics,1
+College of Physics and Electronic Engineering,1
+College of Science and Health Professions,1
+College of Science and Technology,1
+College of Sciences,1
+College of Veterinary Medicine and Biomedical Sciences,1
+College of William and Mary Williamsburg,1
+Colorado State University College of Veterinary Medicine and Biomedical Sciences,1
+Colorado State University Fort Collins,1
+Columbia Environmental Research Center,1
+Columbia University P and S,1
+Combined Arms School,1
+Comenius University,1
+Commissariat à l’Energie Atomique Centre de La Hague,1
+Commission des Communautés Européennes,1
+Commission of the European Communities Environment Institute,1
+Commission of the European Communities Joint Research Centre,1
+Commission on Accreditation of Medical Physics Educational Programs,1
+Commonwealth Edison Company,1
+Communicable Disease Center,1
+Communication Science Institute,1
+Company for Agricultural Development,1
+Complutense University and IdIS,1
+Computer Sciences Corporation,1
+Computing Center,1
+COMSATS Institute of Information Technology,1
+Connecticut Department of Energy and Environmental Protection.,1
+Consolidated National Life Insurance Company,1
+Construction Research Centre,1
+Consumer Protection and Environmental Health Services Environmental Control Administration,1
+Contrast Media Laboratory,1
+Cook Children's Medical Center,1
+Cook Nuclear Plant,1
+Cooley Laboratory,1
+Cooley Laboratory and North Campus,1
+Cornell University Graduate School of Medical Sciences,1
+Cornell University Ithaca,1
+Costar Corporation,1
+Crocker Nuclear Laboratory,1
+Crocker Radiation Laboratory,1
+CRPR Stockholm University Sweden,1
+CT Clinical Innovation Center and X-ray Imaging Core,1
+CTBT Beijing National Data Centre and Radionuclide Laboratory,1
+Ctrl. Lab. for Radiological Protect.,1
+Cukurova University,1
+Cumberland College of Health Sciences,1
+Currently at the International Atomic Energy Agency (IAEA),1
+Curtin University,1
+Cyclotron Institute,1
+Cytogenetic Biodosimetry Laboratory,1
+Czech Technical University,1
+Czech Technical University in Prague,1
+Czech University of Life Sciences,1
+dagger U.S. Nuclear Regulatory Commission,1
+Daido University,1
+Dana Farber Cancer Institute,1
+Dana-Farber Cancer Institute,1
+Daniel den Hoed Cancer Center,1
+Danish National Institute of Occupational Health,1
+Data Processing Center,1
+Davis Med. Center,1
+DEBR/Rad Unit/Biomedical Research Institute of the Armed Forces,1
+Debusk College of Osteopathic Medicine,1
+Defence Laboratory,1
+Defence Metallurgical Research Laboratory,1
+Defence Research Chemical Laboratories,1
+Defense Special Weapons Agency,1
+Delft University of Technology,1
+Democritos Nuclear Research Center,1
+Democritus Nuclear Research Centre,1
+Denison University,1
+Dental Science Research Institute,1
+Denver Mining Research Center,1
+Denver Research Center and Denver Federal Center,1
+Denver VA Medical Center,1
+Department of Energy (Retired),1
+Department of Energy Engineering,1
+Departments of Clinical Laboratories,1
+Departments of Medicine and Family and Community Medicine and the New Mexico Tumor Registry Cancer Center,1
+Dept. Ener. Lab. Accreditation Prog.,1
+Dept. of Biol. and Radioisot. Lab.,1
+Dept. of Lab. Environmental Research,1
+Dept. of Nuclear Engineering University of Michigan,1
+Dept. of Physics and Geophysical Research Center,1
+Dept. of Radiol. Univ. of California,1
+Dept. of Vet. Affairs Medical Center,1
+Desert Research Institute (DRI),1
+Detroit Medical Center,1
+Development and Engineering Center (RDECOM-ARDEC),1
+Diabetes and Clinical Nutrition Oregon Health Sciences University,1
+Diagnostic Imaging Center,1
+Diego Portales University,1
+DIN German Standards Institute,1
+Direction du Génie clinique et hospitalier (DGCH),1
+Diskapi Yildirim Beyazit Training and Research Hospital,1
+Division Bhaba Atomic Research Centre,1
+DOE Environmental Measurements Laboratory,1
+Dokkyo Medical University,1
+Dolby Laboratories Inc.,1
+Donald W.Douglas Laboratories,1
+Dongguk University School of Medicine,1
+Donner Laboratory and Division of Biology and Medicine,1
+Donner Laboratory and Lawrence Berkeley Laboratory,1
+Donner Laboratory and Lawrence Radiation Laboratory,1
+Dorset Winfrith Technology Centre,1
+Dosimeter Corporation,1
+Dosimetry and Radiation Detectors Laboratory,1
+Dow Chemical Company,1
+Dow Corning Company,1
+DPS/SPE Centre d’Éudes de Fontenay aux Roses,1
+Dr. B. R. Ambedkar National Institute of Technology,1
+Draguate School of Engineering,1
+Du Pont Radiation Physics Laboratory,1
+Dublin Institute for Advanced Studies,1
+Duke Medical Center,1
+Duke Radiation Dosimetry Laboratory,1
+Durham University,1
+E. I. du Pont de Kemours and Company,1
+E. O. Lawrence Berkeley Natl. Lab.,1
+E. O. Lawrence Radiation Laboratory,1
+East Carolina University School of Medicine,1
+East China Normal University,1
+Eastern Environmental Radiation Laboratory,1
+Eastern Virginia Medical School,1
+Eberline Instrument Corporation Santa Fe,1
+Education and Clinical Center,1
+Education and Management Center,1
+Ege University,1
+EGG Rocky Flats Plant,1
+El Paso Natural Gas Company,1
+Electrical Trauma Research Laboratory,1
+Electro-Optical Systems Laboratory,1
+Elliott School of International Affairs,1
+Endocrinology Unit and Radiopathology Unit and Radiation Hygiene Laboratory,1
+Energy and Environmental Policy Center,1
+Energy Engineering Institute,1
+Energy Research Centre of The Netherlands,1
+Energy Research Laboratory,1
+Entomology Department and Institute of Ecology,1
+Environment Engineering Center,1
+Environmental and Occupational Health Sciences Institute (EOHSI),1
+Environmental and Water Resources Engineering Department Vanderbilt University,1
+Environmental Epidemiology Branch National Cancer Institute,1
+Environmental Health Center,1
+Environmental Health Science and Research Bureau,1
+Environmental Health Sciences Center Department of Biophysics,1
+Environmental Measurements Lab.,1
+Environmental Measures Laboratory,1
+Environmental Radiation and Toxicology Laboratory,1
+Environmental Radioactivity Laboratory,1
+Environmental Research Institute,1
+Environmental Research Laboratories,1
+Environmental Resources Center,1
+Envtl. Measurements Laboratory,1
+Epidemiological Research Center,1
+EpidStat Institute,1
+EPR Center at Dartmouth,1
+Ernst Moritz Arndt University,1
+Ernst-Moritz-Arndt-University Greifswald,1
+ESH-4 Los Alamos National Laboratory,1
+et Centre d’Etude de l’Energie Nucléaire,1
+Eulji University Hospital,1
+EURATOM Joint Research Center,1
+European Institute for Transuranium Elements,1
+Experimental Biology Division (MD-72) Environmental Research Center,1
+Eye Clinic of the University of Munich,1
+F. W. Olin Center,1
+F5 Culham Science Centre,1
+Faculty of Medical Sciences Graduate School of Medical Sciences,1
+Faculty of Medicine and Health Sciences Stellenbosch University,1
+Faculty of Medicine Yarmouk University,1
+FDA Center for Devices and Radiological Health,1
+Fed. Institute for Radiation Hygiene,1
+Fed. Res. Ctr. Biophysics Institute,1
+Fed. Research Center of Biophysics,1
+Federal Agency for Food Control,1
+Federal Agency for Nuclear Control (FANC),1
+Federal Armed Forces Central Hospital,1
+Federal Center,1
+Federal Institute of Technology,1
+Federal Medical Biological Agency of the Russian Federation,1
+Federal Medical-Biological Agency,1
+Federal Republic of Germany and Division of Radiobiology University of Utah,1
+Federal State Institution Medical Radiological Research Center,1
+Federal State Unitary Enterprise Research and Technical Center,1
+Federal State Unitary Enterprise Research and Technical Center of Radiation,1
+Federal State Unitary Enterprise Research and Technical Center of Radiation-Chemical Safety and Hygiene,1
+Feinberg School of Medicine,1
+Ferenc Csolnoky County Hospital,1
+Fermi 2 Power Plant,1
+Ferozpur College of Engineering and Technology,1
+Filatov Institute,1
+FIN-33014 University of Tampere,1
+Finnish Institute of Occupational Health,1
+Finsen Laboratory,1
+Firat University,1
+First Affiliated Hospital,1
+First Affiliated Hospital of Bengbu Medical College,1
+First Clinical Department of Medical Emergency Response Center for Nuclear Accident,1
+First Institute of Biophysics,1
+Fisheries Laboratory,1
+Flinders Medical Centre,1
+Flinders University School of Medicine,1
+Florence State University,1
+Florida A and M University,1
+Florida Institute of Phosphite Research,1
+Florida Power and Light Company,1
+Florida Power Corporation,1
+Food and Drug Administration (FDA),1
+Food and Drug Laboratory,1
+for U.S. Atomic Energy Commission,1
+Forest Research Institute,1
+Former Consultant to Atomic Bomb Casualty Commission,1
+Former Director of the Institute of Radiation Protection and Dosimetry,1
+formerly Agency for New Technologies,1
+Formerly la Sapienza University of Rome,1
+Fort Hays State University,1
+Fourth Military Medical University,1
+France Transplant,1
+Frank C. Love Cancer Institute,1
+Fraser Valley Cancer Centre,1
+Frederick National Laboratory for Cancer Research Sponsored,1
+Free Univ. Hosp. Brussels (AZ-VUB),1
+French Institute for Radiological Protection and Nuclear Safety (IRSN),1
+Froedtert Hospital & Medical College of Wisconsin,1
+Fujita Health University,1
+Fujita Health University Hospital,1
+Fukui Institute of Technology,1
+Fukui Prefectural Hospital,1
+Fukui Prefectural Institute of Public Health,1
+Fukui Prefecture Environmental Radiation Monitoring Center,1
+Fukuoka Institute of Technology,1
+Fukushima Global Medical Science Center,1
+Fukushima Global Medical Science Center\,1
+Fukushima Med. Univ. Sch. of Nursing,1
+Fukuyama University,1
+G. W. Woodruff School of Mechanical Engineering,1
+Gabriel Institute,1
+Gansu Province Center For Disease Control and Prevention,1
+Gansu Province Center for Disease Control and Prevention (Joint Laboratory of Institute of Radiology,1
+Gartnavel Royal Hospital,1
+Gates Chili School System,1
+Geisel School of Medicine at Dartmouth College,1
+Geisinger Medical Health Center,1
+Gemini Consulting Company,1
+General Atomic Division of General Dynamics Corporation,1
+General Chemistry Institute,1
+General Electric Company Richland,1
+General Electric Research and Development Center Schenectady,1
+General Electric Research Development Center,1
+General Engineering Laboratories,1
+General Hospital,1
+General Physics Corporation,1
+General University Hospital Attikon,1
+Genetics Institute,1
+Genevolution Laboratory,1
+Gent State University,1
+Gent University,1
+Geophysical Fluid Dynamics Institute,1
+George Cotzias Laboratory of Neuro-Oncology,1
+George W. Woodruff School of Mechanical Eng.,1
+George Washington University Medical Center,1
+Georgetown School of Medicine,1
+Georgetown University School of Medicine,1
+Georgia Regents University,1
+Georgia Tech Research Institute,1
+Georgia Tech. Research Institute,1
+Geothermal Institute,1
+Geriatric Research Education and Clinical Center (GRECC),1
+German Armed Forces Radiation Measuring Laboratory,1
+German Cancer Research Center (DKFZ),1
+German Center for Environmental Health,1
+German Federal Armed Forces Central Hospital Koblenz,1
+Gerqhenson Kddiation Oncology Center,1
+Ghent University/IMEC,1
+Ghent University/iMinds,1
+Ghent University/iMinds Gaston,1
+GI Radiobiology Research Laboratory,1
+Glaxo Laboratories Ltd,1
+Global Exchange Center,1
+Goldschleger Eye Research Institute,1
+Golestan Research Center of Gastroenterology and Hepatology (GRCGH),1
+Golestan University of Medical Sciences,1
+GPU Nuclear Corporation,1
+Grad. School of Biomedical Science,1
+Graduate Institute of Electro-Optical Engineering,1
+Graduate Institute of Natural Healing Sciences,1
+Graduate School Medicine,1
+Graduate Studies School of Medicine and Dentistry,1
+Graz University for Technology,1
+Greek Atomic Energy Commission (EEAE),1
+Grigoriev Institute for Medical Radiology,1
+Groote Schuur Hospital,1
+Groupe Hospitalier de la Région de Mulhouse Sud-Alsace,1
+Groupe Hospitalier Pitié-Salpêtrière,1
+Grumman Aircraft Engineering Corporation,1
+GSF Federal Center for Environment and Health,1
+GSF Institute,1
+GSF National Research Center for Environment and Health,1
+GSF-Institute fur Strahlenschutz,1
+GSF-Institute of Epidemiology,1
+Gsf-Research Center for Environment and Health,1
+GSI Helmholtz Center for Heavy Ion Research and Darmstadt,1
+Guangdong Institute of Prevention and Treatment of Occupational Diseases,1
+Guangdong Pharmaceutical University,1
+Guangdong Province Hospital for Occupational Diseases Prevention and Treatment-Guangdong Provincial,1
+Guilin Institute of Technology,1
+Gunma University,1
+Gunma University School of Medicine,1
+Guru Jambheshwar University,1
+Guru Jambheshwar University of Science and Technology,1
+Guru Nanak Dev University,1
+Gusu District Health Supervision Institute,1
+GW Woodruff School of Mechanical Engineering,1
+Gyeongsang National University,1
+Göteborg University,1
+Gümüşhane University,1
+H. Wacker Laboratory for Medical Laser Applications,1
+Hackley Hospital,1
+Hadassah Medical Center,1
+Hadassah Medical School,1
+Hadassah University Hospital,1
+Haematology Research Centre,1
+Hallym University College of Medicine,1
+Hallym University Sacred Heart Hospital,1
+Hamadan University of Medical Sciences,1
+Hamilton Regional Cancer Centre,1
+Hananoki Medical Welfare Center,1
+Hanfor Laboratories,1
+Hanford Engineering Development Laboratory,1
+Hangzhou International Urbanology Research Center and Zhejiang Urban Governance Studies Center,1
+Hannover School of Veterinary Medicine,1
+Hannover Veterinary School,1
+Hanvell Laboratory,1
+Hanvell Laboratory AEA Technology,1
+Hariri Canadian University,1
+Harper Hospital,1
+Harper Hospital Wdyne State Univervty,1
+Harris County Hospital District,1
+Harry Diamond Laboratories,1
+Harry Reid Center for Environmental Studies,1
+Harshaw Chemical Company,1
+Hartline Science Center,1
+Harvard Cyclotron Laboratory,1
+Harvard Kennedy School,1
+Harvard Medical School ACC 240,1
+Harvard T.H. Chan School of Public Health,1
+Harvard T.H. Chan School of Public Health Boston,1
+Harvard Univ. Environ. Hlth./Safety,1
+Harvard Univ. Radiat. Protect. Off.,1
+Harvard University and Consultant,1
+Harvard University Extension School,1
+Harvard University Medical School,1
+Harwell International Business Centre,1
+Hassan 1 University,1
+Hassan First University of Settat,1
+Hassan II University of Casablanca,1
+Hatay Mustafa Kemal University Hospital,1
+Hatay Mustafa Kemal University Vocational School of Health Services,1
+Hawaii Institute of Geophysics,1
+Hazelton Nuclear Science Corporation,1
+Head Secondary Standard Dosimetry Laboratory,1
+Health and Safcty Laboratory U.S. Atomic Energy Commission,1
+Health and Safety Laboratory U.S. Atomic Energy Commission,1
+Health Center at Houston,1
+Health Division Los Alamos Scientific Laboratory,1
+Health Institute Carlos III,1
+Health Management Promotion Center,1
+Health Physics Department of the Regional Hospital of Varese,1
+Health Physics Division Oak Ridge National Laboratory,1
+Health Proton Therapy Center,1
+Health Science Center at Brooklyn,1
+Health Sciences Center Virginia Commonwealth University,1
+Health Sciences North Research Institute,1
+Health Sciences University,1
+Health Services Research Centre University of Birmingham,1
+Health South Doctors Hospital,1
+HealthInstitute Carlos III,1
+Heart Center,1
+Heavy Ion Laboratory,1
+Heilongjiang Provincial Center for Disease Control and Prevention,1
+Heinrich-Heine University,1
+Heinrich-Heine-University Duesseldorf,1
+Helmholtz Zentrum München-German Research Center for Environmental Health,1
+Helmut Schmidt University,1
+Henan Key Laboratory of Medicine on Radiobiology and Epidemiology,1
+Henan Third People’s Hospital (Henan Institute of Occupational Medicine),1
+Hennepin County Medical Center,1
+HI-TECH Institute,1
+Hi-Tech Institute of Xi'an,1
+High Institute of Health Sciences,1
+High-field MR Centre,1
+Hirata Central Hospital,1
+Hirata Radioactivity Inspection Center,1
+Hiroshima High-Precision Radiotherapy Cancer Center,1
+Hiroshima University 1-4-1 Kagamiyama,1
+Hiroshima University Hospital,1
+Hohhot Center for Disease Control and Prevention,1
+Hokkaido Institute of Technology,1
+Hokkaido Social Insurance Hospital,1
+Hokuriku University,1
+Holden Comprehensive Cancer Center,1
+Holifield National Laboratory,1
+Holy Name Hospital,1
+Homi Bhabha National Institute,1
+Honeywell Technology Center,1
+Hong Kong Polytechnic University,1
+Hong Kong University of Science and Technology,1
+Horia Hulubei National Institute of R and D for Physics and Nuclear Engineering,1
+Hosp. of the Univ. of Pennsylvania,1
+Hosp. Univ. Rio Hortega Valladolid,1
+Hospital Clínico San Carlos,1
+Hospital Das Clinicas Da Faculdade de Medicina,1
+Hospital Das Clínicas Da Faculdade de Medicina,1
+Hospital del Cancer-Instituto Maes-Heller,1
+Hospital General de México S.A,1
+Hospital Nuremberg,1
+Hospital Regional Dr. Juan Noé Crevani,1
+Hospital Road,1
+Hospital Universitario de Canarias,1
+Hospital Universitario de Canarias Ofra,1
+Hospital Universitario del Río Hortega,1
+Hospital Universitario Ramón Y Cajal,1
+Hospital Universitario Río Hortega Valladolid. Dpto. Radiología,1
+Hospital Universitario Virgen Macarena,1
+Hospital Universitário Júlio Müller,1
+Hot Laboratories Center,1
+Hotel Dieu de France Hospital,1
+House Health Science Center,1
+Houston Aggregate Company of Canada Limited,1
+Houston School of Public Health,1
+Howard Hughes Medical Institute,1
+Howard University,1
+HPA Centre for Radiation,1
+Hsealth Services Laboratory,1
+Huangdao District Hospital of Traditional Chinese Medicine,1
+Huazhong University of Science and Technology.,1
+Hughes Research Laboratories,1
+Human Genetic Centre,1
+Human Monitoring Laboratory (HML),1
+Human Resources Development Center,1
+Humboldt State University Marine Laboratory,1
+Hunan Institute of Technology,1
+Hunan Normal University,1
+Hunan Prov. Eng. Research Center of Radioactive Control Technology in Uranium Mining and Metallurgy,1
+Hunan Province Engineering Technology Research Center of Uranium Tailings Treatment Technology,1
+Hunan Provincial Key Laboratory of Radon,1
+Hunter College of the City University of New York,1
+Huntsman Cancer Institute,1
+Huston-Tillotson University,1
+Hydrograph Laboratory,1
+I-Shou University,1
+I. Javakhishvili Tbilisi State University,1
+Ibn Sina University Hospital Center,1
+Ibn Zohr University,1
+Icahn School of Medicine,1
+Icahn School of Medicine at Mount Sinai,1
+"ICNIRP and ""La Sapienza""University of Rome",1
+ICNIRP and Australian Centre for Electromagnetic Bioeffects Research,1
+ICNIRP and Formerly Agency for New Technologies,1
+ICNIRP and Institute for Risk Assessment Sciences (IRAS) at Utrecht University,1
+ICNIRP and Nagoya Institute of Technology,1
+ICNIRP and National Institute of Information and Communications Technology (NICT),1
+ICNIRP and Norwegian University of Science and Technology (NTNU),1
+ICNIRP and Swiss Tropical and Public Health Institute,1
+ICNIRP SEG and Centre for Chronobiology at the University of Basel,1
+ICNIRP SEG and QIMR Berghofer Medical Research Institute,1
+ICNIRP SEG and Thomas Jefferson University,1
+ID Natl. Eng. and Environ. Lab.,1
+Idaho Accelerator Center,1
+Idaho Health Services Laboratory,1
+Idaho National Laboratory Oversight Program,1
+Idaho Natl. Engg. and Envtl. Lab.,1
+Idaho Nuclear Corporation,1
+Illawarra Health Medical Research Institute,1
+Ilsan Hospital,1
+Ilsan Paik Hospital,1
+Imaging Center,1
+Imam Hossein Hospital,1
+Imam Mohammad Ibn Saud Islamic University,1
+Immunology and Transplantation,1
+Imperial College of Science,1
+Imperial College of Science and Technology,1
+IMS Laboratory,1
+Indian Point Three Nuclear Power Plant,1
+Indiana University Cyclotron Operations,1
+Indiana University Richard M. Fairbanks School of Public Health,1
+Indiana University South Bend,1
+Indoor Environ. National Laboratory,1
+Indust. High Institute of Brussels,1
+Inhalation Toxicology Laboratory,1
+Inicia Corporation Uruma City,1
+Institute and Outpatient Clinic for Occupational,1
+Institute at FederalMedical Biological Agency,1
+Institute de Física,1
+Institute de GeoFísica,1
+Institute de Radioprotepao e Dosimetria/CNEN,1
+Institute de Radioproteção e Dosimetria/CNEN,1
+Institute du Radium,1
+Institute Federal of Paraná,1
+Institute for Advanced Materials,1
+Institute for Application of Nuclear Energy in Agriculture,1
+Institute for Atmospheric Sciences,1
+Institute for Atomic Energy,1
+Institute for Biological Research Siniša Stanković,1
+Institute for Biometry,1
+Institute for Building Sciences,1
+Institute for Environment,1
+Institute for Environmental Studies and Nuclear Engineering Program,1
+Institute for Experimental Physics,1
+Institute for Exploratory Research,1
+Institute for Genetics and Toxicology,1
+Institute for Health Policy,1
+Institute for Hospital Management,1
+Institute for Hygiene and Epidemiology,1
+Institute for Industrial Hygiene of the Uranium Industry,1
+Institute for Integrated Radiation and Nuclear Science,1
+Institute for Marine Environmental Research,1
+Institute for Medical Informatics,1
+Institute for Medical Physics,1
+Institute for Medical Radiobiology,1
+Institute for Medical Research of the Yugoslav Academy of Sciences and Arts,1
+Institute for Nuclear Physics Research,1
+Institute for Nuclear Problems,1
+Institute for Nuclear Protection and Safety,1
+Institute for Nuclear Sciences,1
+Institute for Nuclear Waste Disposal,1
+Institute for Occupational Hygiene in Uranium Industry,1
+Institute for Occupational Safety and Health of the German Social Accident Insurance (IFA),1
+Institute for Physics and Nuclear Engineering,1
+Institute for Radiation,1
+Institute for Radiation Biology,1
+Institute for Radiation Emergency Preparedness,1
+Institute for Radiation Protection and Nuclear Safety (IRSN),1
+Institute for Radiation Research,1
+Institute for Radiochemistry,1
+Institute for Radiological Protection,1
+Institute for Radiology and Academy of Radiation Protection,1
+Institute for Radioprotection and Nuclear Safety (IRSN),1
+Institute for Reference Materials and Measurements,1
+Institute for Research in Medical Statistics,1
+Institute for Risk Assessment Sciences (IRAS),1
+Institute for Safety Problems of Nuclear Power Plants,1
+Institute for Safety Technology,1
+Institute for Social and Preventive Medicine of the University,1
+Institute for Theoretical and Experimental Physics,1
+Institute for Thermal Energy Technology and Safety (ITES),1
+Institute fur Strahlenschutz,1
+Institute Gustave Roussy,1
+Institute Gustave-Roussy,1
+Institute Lovelace Foundation for Medical Education and Research,1
+Institute Nacional de Inves-tigaciones Nucleares,1
+Institute o f Environmental Medicine,1
+Institute of Agricultural Medicine and Occupational Health,1
+Institute of Agricultural Medicine and Occupational Health College of Medicine,1
+Institute of Agricultural Research of Biochemical Products,1
+Institute of Anatomy,1
+Institute of Applied Isotope Research,1
+Institute of Applied Physics and Computational Mathematics,1
+Institute of Atomic Energy,1
+Institute of Automatic Control,1
+Institute of Basic Medical Sciences,1
+Institute of Biochemical Sciences,1
+Institute of Bioinformatics,1
+Institute of Biomedical Engineering (IBT),1
+Institute of Biomedical Problems,1
+Institute of Biophysics Ministry of Public Health,1
+Institute of Biophysics of the Ministry of Health,1
+Institute of Biophysics of the U.S.S.R,1
+Institute of Cancer Research (Surrey Branch),1
+Institute of Cancer Research Royal Marsden Hospital,1
+Institute of Cell Biology,1
+Institute of Cell Biology and Genetic Engineering,1
+Institute of Chemical and Energy Engineering,1
+Institute of Chemical Biology,1
+Institute of Chemistry,1
+Institute of Convergence Science,1
+Institute of Cytology and Genetics,1
+Institute of Diagnostic and Interventional Radiology,1
+Institute of Disease Control and Prevention,1
+Institute of Ecological Chemistry,1
+Institute of Ecology,1
+Institute of Electrochemistry and Radiochemistry,1
+Institute of Electronmicroscopy,1
+Institute of Energy,1
+Institute of Environmental and Industrial Medicine,1
+Institute of Environmental Health Sciences,1
+Institute of Environmental Research and Engineering,1
+Institute of Environmental Sanitation,1
+Institute of Environmental Sciences,1
+Institute of Environmental Studies,1
+Institute of Experimental Medicine and Cancer Research,1
+Institute of Experimental Physics,1
+Institute of Freshwater Ecology,1
+Institute of General Genetics,1
+Institute of General Practice and Community Medicine,1
+Institute of Global Climate and Ecology,1
+Institute of Health and Society,1
+Institute of High Energy Physics,1
+Institute of Human Factors and Safety Engineering,1
+Institute of Hygiene and Environmental Medicine,1
+Institute of Hygiene and Medical Ecology,1
+Institute of Hygiene and Public Health Bucharest,1
+Institute of Industrial Ecology,1
+Institute of Integrated Traditional Chinese and Western Medicine,1
+Institute of Isotope Research and Nuclear Physics,1
+Institute of Isotopes,1
+Institute of Labor Protection,1
+Institute of Life Science Research and Technologies,1
+Institute of Marine Science,1
+Institute of Mathematics,1
+Institute of Medical Biometry,1
+Institute of Medical Informatics,1
+Institute of Medical Physics and Biophysics,1
+Institute of Medical Physics University of Innsbruck,1
+Institute of Medicobiological Problems of USSR,1
+Institute of Mining and Technology,1
+Institute of Modern Physics,1
+Institute of Molecular Genetics and Genetic Engineering,1
+Institute of Molecular Radiation Biology,1
+Institute of Mother and Child,1
+Institute of Nature and Environmental Technology,1
+Institute of Neurobiology,1
+Institute of Northern Engineering,1
+Institute of Nuclear Energy Technology,1
+Institute of Nuclear Medicine and Special Biophysics,1
+Institute of Nuclear Medicine and Special Biophysics (Prof. Dr. H. Hundeshagen),1
+Institute of Nuclear Power Operations,1
+Institute of Nuclear Research and Nuclear Energy,1
+Institute of Nuclear Research of the Hungarian Academy of Sciences,1
+Institute of Nuclear Science and Nuclear Science Technology and Development Center,1
+Institute of Nuclear Science Vinca,1
+Institute of Nuclear Sciences Vinca,1
+Institute of Nuclear Sciences “Vinca”,1
+Institute of Nuclear Technology and Radiation Protection,1
+Institute of Nutrition and Food Safety,1
+Institute of Occupational Disease Prevention of Henan,1
+Institute of Ophthalmology,1
+Institute of Pharmacology,1
+Institute of Physical and Chemical Research,1
+Institute of Physics and Engineering,1
+Institute of Physics and Nuclear Research Center,1
+Institute of Physics and Nuclear Techniques,1
+Institute of Physics and Nuclear Techniques AGH,1
+Institute of Physics of the University of Zagreb,1
+Institute of Plant and Animal Ecology,1
+Institute of Plasma Physics,1
+Institute of Post-LED Photonics,1
+Institute of Power Engineering,1
+Institute of Preventive & Clinical Medicine,1
+Institute of Radiation Dosimetry,1
+Institute of Radiation Ecology,1
+Institute of Radiation Ecology and Department of Zoology,1
+Institute of Radiation Hygiene (IRH),1
+Institute of Radiation Medicine (IRM),1
+Institute of Radioecology UAAS,1
+Institute of Radioelectronics,1
+Institute of Radiology und Neuroradiology,1
+Institute of Radiomedicine,1
+Institute of Radioprotection and Nuclear Safety,1
+Institute of Rural Health,1
+Institute of Social and Preventive Medicine,1
+Institute of Statistical Science,1
+Institute of the Hungarian Academy of Sciences,1
+Institute of Tokyo Environmental Allergy,1
+Institute of Toxicology,1
+Instituteo de Radioproteijao e Dosimetria/CNEN,1
+Institutes of Marine Science,1
+Institutes of Medicine and Biology,1
+Integrated Molecular Imaging Centre,1
+Inter-American Tropical Tuna Commission,1
+Interfaculty Institute for Genetics and Functional Genomics,1
+Internal Dose Assessment Laboratory,1
+Internal Dosimetry Laboratory,1
+International Agency for Research on Cancer (IARC),1
+International Atomic Energy Agency (IAEA),1
+International Center for Regulatory Science,1
+International Centre for Environmental and Nuclear Sciences,1
+International Commission on Non-Ionizing Radiation Protection,1
+International Commission on Radiological Protection (ICRP),1
+International Hospital of Settat,1
+International Radioecology Laboratory 07100,1
+International Science Center,1
+International Space Radiation Laboratory,1
+International Student Center,1
+International University,1
+International University of Business,1
+International University of Health and Welfare Clinic,1
+Interuniv. Ctr. Intrac. E./B.,1
+Interuniversity Center on Interaction between Electromagnetic Fields and Biosystems at CNR-IREA,1
+Intl. Agency for Research on Cancer,1
+Intl. Space Radiation Laboratory,1
+Ionizing Radiation Calibration Laboratory,1
+Ira C. Darling Center for Oceanography,1
+Iraq Atomic Energy Commission,1
+IRCCS San Raffaele Scientific Institute,1
+Irving Avenue and University Place,1
+ISCOM-Italian Institute of Communications and Information Technology,1
+Isfahan University of Medical Sciences,1
+Islamic University in Madinah,1
+Isotope and Electron Microscopy Laboratories (ISEM),1
+Isotope Laboratory for Biological,1
+Israel Atomic Energy Commission,1
+Israel Atomic Energy Commission Soreq Nuclear Research Center,1
+ISS-Italian National Institute of Health,1
+Istanbul Training and Research Hospital,1
+Istanbul University-Cerrahpasa,1
+Istinye University,1
+Italian Institute of Health,1
+Italian National Institute of Health (ISS),1
+İstanbul Technical University (ITU),1
+J. Bennett Johnston Sr. Center for Advanced Microstructures and Devices,1
+J. Bennett Johnston Sr. Center for Advanced Microstructures and Devices (CAMD),1
+J. Hillis Miller Health Center,1
+J. Hillis Miller Health Science Center University of Florida,1
+J.C. Bose University of Science and Technology,1
+J.W Goethe-University Hospital,1
+J.W. Goethe-University,1
+Jack Case Center,1
+James Cancer Hospital,1
+James P.Wilmot Cancer Center,1
+Jan Kochanowski University,1
+Japan Atomic Energy Agency (JAEA),1
+Japan Atomic Energy Res. Institute,1
+Japan Atomic Power Company,1
+Jefferson Physical Laboratory,1
+Jerusalem College of Technology,1
+Jiangsu Province Hospital of Traditional Chinese Medicine,1
+Jiaotong University,1
+JiaXing University College of Medicine,1
+Jikei University,1
+Jilin City Radiation Chemistry Research Institute,1
+Jinling Hospital,1
+Joe Arrington Cancer Center,1
+Johannes Gutenberg-University,1
+Johannes Gutenberg-University Mainz,1
+John Jay Hopkins Laboratory for Pure and Applied Science,1
+John L. McClellan Memorial Veterans Hospital,1
+John Theurer Cancer Center,1
+Johns Hopkins Center for Health Security,1
+Johns Hopkins Hospital,1
+Johns Hopkins School of Public Health,1
+Johns Hopkins University Bloomberg,1
+Johns Hopkins University Medical Center,1
+Johnson-Shoyama Graduate School of Public Policy,1
+Johnston Laboratories,1
+Joint Center for Radiation Therapy and Department of Radiation Therapy,1
+Joint Institute of Tsinghua University,1
+Joint Laboratory of Jinping Ultra-low Radiation Background Measurement,1
+Joint Nuclear Research Center,1
+Joint Nuclear Research Centre,1
+Joint Pathology Center,1
+Joint Research Center,1
+Joint Research Centre,1
+Joint Warfare Analysis Center,1
+Jr. and Company,1
+Jubileum Institute,1
+Jundishapur University of Medical Sciences,1
+Juntendo University,1
+Juntendo University School of Medicine,1
+Kadlec Hospital,1
+Kaduna State University,1
+Kagawa Medical School,1
+Kagawa National College of Technology,1
+Kagawa University,1
+Kaiser Foundation Hospitals,1
+Kanagawa Prefectural College of Nursing and Medical Technology,1
+Kangdong Sacred Heart Hospital,1
+Kansai University,1
+Kantoh Gakuin University,1
+Kanzawa University,1
+Kaohsiung Armed Forces General Hospital,1
+Kaohsiung Medical University Hospital,1
+Karadeniz Technical University,1
+Karakoram International University,1
+Karamay Center for Disease Control and Prevention Karamay 834000,1
+Karl Bremer Hospital,1
+Karlsruhe Institute of Technology (KIT),1
+Karlstad University,1
+Karoliniska University Hospital,1
+Karolinska Inst. Huddinge Univ. H.,1
+Karolinska Institutet and the Department of General Hygiene,1
+Karolinska University Hospital,1
+Kasetsart University,1
+KAT General Hospital,1
+Kawaga Medical School,1
+Kawasaki Municipal Tama Hospital,1
+Kazakh Science Research Institute for Radiation,1
+KCVA Medical Center,1
+Keck School of Medicine of University of Southern California,1
+Keio University,1
+Kenyatta National Hospital,1
+Kenyatta University Teaching Referral and Research Hospital,1
+Kermanshah University of Medical Sciences,1
+Kettering Laboratory,1
+Key Discipline Lab. for National Defense for Biotechnology in Uranium Mining and Hydrometallurgy,1
+Key Discipline Lab. of National Defense for Biotechnology in Uranium Mining and Hydrometallurgy,1
+Key Lab. for Radiat. Phys./Technol.,1
+Key Laboratory for Experimental Teratology,1
+Key Laboratory for Radiation Physics and Technology of the Ministry of Education,1
+Key Laboratory of Ecological Environment and Critical Human Diseases Prevention of Hunan Province,1
+Key Laboratory of High Energy Radiation Imaging Fundamental Science for National Defense,1
+Key Laboratory of Occupational Disease Prevention and Treatment,1
+Key Laboratory of Particle and Radiation Imaging,1
+Key Laboratory of Particle and Radiation Imaging (Tsinghua University),1
+Key Laboratory of Particle and Radiation Imaging and Department of Engineering Physics,1
+Key Laboratory of Radiation Physics and Technology of Ministry of Education,1
+KFKI Atom. Energy Research Institute,1
+Kidney Institute and Obstetrics and Gynecology,1
+King Ab Dulaziz University King Abdulaziz,1
+King Fahd Medical Research Centre,1
+King Faisal Specialist Hospital,1
+Kingston General Hospital,1
+Kirikan Vocational School,1
+Kirikhan Vocational School,1
+Kobe Industries Corporation,1
+Kobe Pharmaceutical University,1
+Kocaeli University Faculty of Medicine,1
+Kokugakuin University,1
+Komae Research Laboratory,1
+Kongju National University,1
+Koo Foundation Sun Yat-Sen Cancer Center,1
+Korea Advanced Institute of Science and Technology,1
+Korea Basic Science Institute,1
+Korea Institute of Nuclear Safety (KINS),1
+Korea Institute of Radiological & Medical Sciences,1
+Korosten Diagnostic Center,1
+Koya University,1
+Kuala Lumpur Hospital,1
+Kunshan Hospital of Traditional Chinese Medicine,1
+Kuopio University Hospital,1
+Kurchatov Institute,1
+Kurukshetra University,1
+Kurume University School of Medicine,1
+Kutztown University,1
+Kuwait Institute for Scientific Research,1
+KVI-University of Groningen,1
+Kyoto Institute of Economic Research,1
+Kyoto University of Education,1
+Kyung Hee University Hospital,1
+Kyung Hee University Hospital at Gangdong,1
+Kyung Hee University Hospital at Kangdong,1
+Kyungpook National University,1
+Kyungpook National University School of Medicine,1
+Kyushu University 16,1
+Kırıkhan Vocational School,1
+L. B. Johnson Spacecraft Center,1
+L.G. Rich Environ. Res. Laboratory,1
+Lab. de Dosimétrie Interne,1
+Lab. de Med. Nucléaire,1
+Lab. de Physique Corpusculaire,1
+Lab. de Radiobiologie Appliquee,1
+Lab. de Reson. Magnet. Nucl.,1
+Lab. EMF and Microwave Electronics,1
+Lab. Etud. Radioecol. Facade A.,1
+Lab. for Radiation Research (LSO),1
+Lab. Phys. Aerosols/Radioactivite A.,1
+Lab. Radiobiologie/d'E.G.-DSV-DRR,1
+Labor Hygiene Institute of Hunan Province,1
+Laboratory Animal Physiolopy,1
+Laboratory Animal Sciences (Life Sciences),1
+Laboratory for Analytical Chemistry,1
+Laboratory for Atmospheric and Space Physics,1
+Laboratory for Dosimetry and Protection,1
+Laboratory for Energy-Related Health Reach,1
+Laboratory for Histology,1
+Laboratory for Physical Sciences,1
+Laboratory for Radiological Studies,1
+Laboratory for Wetland Soils and Sediments,1
+Laboratory Nuclear Medicine Section,1
+Laboratory Nuclear Medicine Section (Isotope Group,1
+Laboratory o f Toxicology and Biochemistry,1
+Laboratory of Analytical Chemistry,1
+Laboratory of Applied Nuclear Physics,1
+Laboratory of Behavioral and Neurological Toxicology,1
+Laboratory of Biomedical and Environmental Sciences,1
+Laboratory of Brookhaven National Laboratory,1
+Laboratory of Desert Biology,1
+Laboratory of Dosimetly and Radiation Protection,1
+Laboratory of Dosimetry and Radiation Protection,1
+Laboratory of Environmental Biophysics,1
+Laboratory of Experimental Cancer Immunotherapy,1
+Laboratory of Experimental Radiotherapy,1
+Laboratory of International Epidemiology,1
+Laboratory of Medical Physics and Expert Systems,1
+Laboratory of Molecular Pharmacokinetics,1
+Laboratory of Nuclear Medicine and Radiation Biology and Department of Agricultural Sciences,1
+Laboratory of Nuclear Medicine and Radiation Biology and School of Medicine,1
+Laboratory of Nuclear Technology,1
+Laboratory of Pathology Harvard Cancer Commission,1
+Laboratory of Radiation Dosimetry,1
+Laboratory of Radiation Genetics,1
+Laboratory of Radiation Protection and Environmental Protection,1
+Laboratory of Radiation Safety,1
+Laboratory of Radio Toxicology,1
+Laboratory of Radiobiology and Environmental Health,1
+Laboratory of Radiochemistry,1
+Laboratory of Sciences and Engineering of Biomedicals,1
+Laboratory of Sciences and Health Technologies,1
+Laboratory of Toxicology,1
+Laboratory Safety,1
+Laiko University Hospital of Athens,1
+Lancaster Environment Centre,1
+Lancaster University,1
+Laser Technology Center of the U.S.S.R,1
+Lausanne University Hospital,1
+Laval University,1
+Lawrence Berkeley Laboratory and Department of Chemistry,1
+Lawrence Berkeley Laboratory and School of Public Health,1
+Lawrence Berkeley Laboratory University of California,1
+Lawrence Livermore Laboratories,1
+Lawrence Livermore National Laboratory and San Francisco State University,1
+leave from Pacific Northwest Laboratory,1
+Lebanese Atomic Energy Commission,1
+Legacy Research Institute,1
+Leibniz Institute for Plasma Science and Technology (INP Greifswald),1
+Leiden University,1
+LEIDOS Corporation,1
+Leningrad Institute of Radiation Hygiene,1
+Leningrad Research Institute of Radiation Hygiene,1
+Lerner Research Institute,1
+Lewis Research Center,1
+Life Science Research Center,1
+Lillhagen Hospital,1
+Lilly Corporate Center,1
+Lilly Research Laboratories,1
+Ling-Temco-Vought Research Center,1
+Litron Laboratories,1
+Livermore Veterinary Hospital,1
+llinois State University,1
+Lombardi Comprehensive Cancer Center,1
+London Health Sciences Centre,1
+London Regional Cancer Centre,1
+Long Island Jewish Hillside Medical Center,1
+Long Island Jewish Medical Center,1
+Long Island Jewish-Hillside Medical Center,1
+Long Island Lighting Company,1
+Los Alamos Laboratory,1
+Los Alamos National Lab.,1
+Los Alamos Scientific Laboratory of the University of California,1
+Los Alarnos National Laboratory,1
+Los Mamos Scientific Laboratory,1
+Loughborough University,1
+Louis Stokes Cleveland VA Medical Center,1
+Louisiana State Univ. Physics Dept.,1
+Louisiana State University Department of Physics and Astronomy,1
+Louisiana State University Medical Center,1
+Louisiana Tech University,1
+Lovelace Resp Iratory Research Institute,1
+Low Activity Measurement Laboratory,1
+Low Level Counting Laboratory,1
+Low Level Radioactive Laboratory,1
+Low-Level Radioactivity Laboratory,1
+Loyola University Chicago Stritch School of Medicine and Edward Hines Jr. VA Medical Center,1
+Lucas Laboratory,1
+Ludwig-Maximilians University,1
+Ludwig-Maximilians-University Munich,1
+Luis Calvo Mackenna Hospital,1
+Luis Calvo Mackenna's Hospital,1
+Lund University Hospital,1
+Lund University Teaching Hospital,1
+Lyndon B Johnson Space Center,1
+M. D. Anderson Hospital,1
+M.D. Anderson Hospital,1
+M.D. Anderson Hospital and Tumor Institute,1
+Mackay Memorial Hospital,1
+Maharaja Sayajirao University of Baroda,1
+Mai Nafhi College of Science,1
+Main Hospital,1
+Maine Institute for Human Genetics and Health,1
+Maine Yankee Atomic Power Company,1
+Majmaah University,1
+Mallinckrodt Institute of Radiology,1
+Mallory Institute of Pathology,1
+Manchester University NHS Foundation Trust,1
+Manitoba Sugar Company,1
+Manned Spacecraft Center,1
+Marcilio Dias Navy Hospital,1
+Maria Curie-Sklodowska University,1
+Marine Environment Laboratory,1
+Marine Science Center,1
+Marine Sciences Research Center,1
+Marquette University School of Medicine,1
+Marshall University School of Medicine,1
+Mary Bird Perkins Can. Centers,1
+Mary Bird Perkins Cancer Center,1
+Massachusetts General Hospital and Harvard Medical School,1
+Massachusetts General Hospital and Harvard Medical School (LTN),1
+Materials Research Corporation,1
+Materials Research Laboratory Moriguchi,1
+Mathematical Department of St. Petersburg University,1
+Mathematical Institute,1
+Mathematics Dept. Southern Methodist University,1
+Matsuda Research Laboratories,1
+Max C. Fleischmann College of Agricultur,1
+Max Rowe Educational Center,1
+Max-Planck Institute for Biophysics,1
+Mayak Central Laboratory,1
+Mc-Neese State University,1
+McClellan Nuclear Radiation Center,1
+McGovern Medical School,1
+McMaster University Medical Center,1
+McMaster University Medical Centre,1
+McMaster University.,1
+McMasters University,1
+Med VI University Hospital Center,1
+Med. Radiological Research Center,1
+Med. Res. Georg-August-University,1
+Medical Center Boulevard,1
+Medical Center Drive,1
+Medical Center Haaglanden,1
+Medical Center of Louisiana,1
+Medical Centre Alkmaar,1
+Medical College and Hospitals,1
+Medical College of St. Bar-tholomew's Hospital,1
+Medical Component National Accelerator Centre,1
+Medical Computing Center,1
+Medical Follow-up Agency,1
+Medical Follow-up Agency Division of Medical Sciences,1
+Medical Laboratory,1
+Medical Physics Laboratories,1
+Medical Physics Laboratory,1
+Medical Physics Programs Georgia Institute of Technology,1
+Medical Radiological Research Center (MRRC),1
+Medical Radiological Research Centre of Russian Academy of Medical Sciences,1
+Medical Research Council Laboratories,1
+Medical Research Laboratory (AAMRL/TH),1
+Medical School of Hannover,1
+Medical University of Vienna,1
+Medical University of Vienna/AKH,1
+Medicine Experimental Center,1
+Medicine Faculty of Van Yüzüncü Yil University,1
+Medicine Faculty of Van Yüzüncü Yıl University,1
+Medicine School Complutense University,1
+Meiji University Tama,1
+Mekelle University,1
+Memorial Hermann Hospital-Texas Medical Center,1
+Memorial Hospital,1
+Memorial Hospital and Division of Biophysics,1
+Memorial sloan-Kettenng Cancer Center,1
+Memorial University,1
+Menzies Research Institute,1
+Meridian Health Sciences Center,1
+Meteorological Research Institute,1
+Methodist Medical Center of Illinois,1
+MGH Institute of Health Professions,1
+Miami Cancer Institute (BHSF),1
+Michael Reese Hospital and Medical Center,1
+Michigan Occupational Safety and Health Administration (MIOSHA),1
+Middlesex University,1
+Mideast Center for Radiological Physics,1
+Midwest Center for Radiological Physics,1
+Mie University,1
+Military Institute of Science & Technology,1
+Military Medical Research Center,1
+Military Medical School,1
+Milstein Hospital Building,1
+Milton S. Eisenhower Research Center,1
+Minamisoma Municipal General Hospital,1
+Mine Safety and Health Administration,1
+Mission Hospital Inc,1
+Miyan Research Institute,1
+MJW Corporation University Park,1
+Mogilev Medical Diagnostic Center,1
+Mogilev Regional Medical Diagnostic Center,1
+Mohammed V University,1
+Mohammed V University in Rabat,1
+Mohammed VI University Hospital Center-Agadir,1
+Mohammed VI University Hospital Centre,1
+Molecular and Biophysics Laboratory,1
+Molecular Cancer Institute,1
+Moleculon Research Corporation,1
+Molinette Hospital,1
+Monash University,1
+Monitoring Systems Research and Development Laboratory,1
+Monroeville Nuclear Center,1
+Montana State University,1
+Montecuccolino Nuclear Engeneering Laboratory,1
+Montefiore Hospital,1
+Monterrey Institute of International Studies,1
+Montreal Heart Institute,1
+Morpho sciences research laboratory,1
+Moscow Phys. Engineering Institute,1
+Moscow State University,1
+Mount Sinai Medical Center of Greater Miami,1
+MPS Murdoch University,1
+MRC Epidemiology Resource Centre,1
+Munich Center of Health Sciences,1
+Munich University Hospitals-Grosshadern,1
+Municipal Institute of Medical Research (IMIM-Hospital del Mar),1
+Murray State University,1
+N. Ctr. Hospital Lane,1
+N.A. Dollezhal Sci. Res. and Design Institute of Energy Technologies of Rosatom State Corporation,1
+Nagahama Institute of Bio-science and Technology,1
+Nagasaki University Graduate School of Biomedical Sciences,1
+Nagasaki University Hospital,1
+Nagoya National Railway Hospital,1
+Nagoya Univ. Sch. of Health Sciences,1
+Nagoya University Furo-cho,1
+Nagoya University Sch. of Hlth. Sci.,1
+Nanhua University,1
+Nanjing First Hospital,1
+Nanjing Medical University,1
+Nanjing University of Aeronautics and Astronautics Nanjing 210016,1
+Nara GakugeiUniversity,1
+Naresuan University,1
+NASA Goddard Space Flight Center,1
+NASA Langley Research Center Hampton,1
+NASA Lewis Research Center,1
+NASA Lyndon B. Johnson Space Center,1
+NASA Space Radiation Laboratory,1
+NASA-Johnson Space Center,1
+NASA-Johnson Spacecraft Center,1
+NASA-Langley Research Center,1
+NASA-Marshall Space Flight Center,1
+Nassau County Medical Center,1
+National Accelerator Centre,1
+National Accelerator Laboratory,1
+National Aeronautics and Space Administration-Manned Spacecraft Center,1
+National Agency of Ukraine for the Chernobyl Exclusion Zone Management,1
+National Air and Radiation Environmental Laboratory (NAREL),1
+National Autonomous University of Mexico (UNAM),1
+National Building Research Institute,1
+National Calibration and Reference Centre,1
+National Cancer Center Hospital East,1
+National Cancer Center/National Clinical Research Center for Cancer/Cancer Hospital,1
+National Cancer Institute (Retired),1
+National Cancer Institute National Institutes of Health,1
+National Cancer Institute of Canada Epidemiology Unit,1
+National Center for Electron Beam Research,1
+National Center for Nuclear Safety and Radiation Control,1
+National Center for Radiological Health Radiation Bio-Effects Program,1
+National Centre for Nuclear Safety and Radiation Control,1
+National Cheng Kung University,1
+National Commission for Nuclear Activities Control,1
+National Commission of Nuclear Energy,1
+National Commission on Air Quality,1
+National Defense Medical Center,1
+National Emergency Operations Center,1
+National Emergency Operations Centre (NEOC),1
+National Environmental Research Center-LV,1
+National Environmental Research Institute,1
+National Geophysical Research Institute (Council of Scientific and Industrial Research),1
+National Grid Company,1
+National Health and Environmental Effects Research Laboratory U.S. Environmental Protection Agency,1
+National Hospital Organization Chiba East Hospital,1
+National Hospital Organization Yokohama Medical Center,1
+National Institute for Fusion Science/The Graduate University for Advanced Studies (SOKENDAI),1
+National Institute for Laser Plasma and Radiation Physics,1
+National Institute for Longevity Sciences,1
+National Institute for Minamata Disease,1
+National Institute for NBC Protection (SUJCHBO V.v.i.),1
+National Institute for Occupational Health and Safety,1
+National Institute for Occupational Safety & Health,1
+National Institute for Occupational Safety and Health Division of Physical Sciences and Engineering,1
+National Institute for Occupational Safety Health,1
+National Institute for Public Health and the Environment,1
+National Institute for Quantum and Radiological Science and Technology,1
+National Institute for Quantum Science and Technology,1
+National Institute for Radiological Protection and Nuclear Safety,1
+National Institute for Radiological Protection NIRP,1
+National Institute of Advanced Industrial Science and Technology (AIST),1
+National Institute of Agro-Environmental Sciences,1
+National Institute of Biomedical Imaging and Biomedical Engineering,1
+National Institute of Child Health and Human Development,1
+National Institute of Communication Technology (NICT),1
+National Institute of Environmental Health Science,1
+National Institute of Environmental Medicine,1
+National Institute of Genetics,1
+National Institute of Health pre-doctoral trainee in Radiological Sciences,1
+National Institute of Hygiene,1
+National Institute of Information and Communication Technology (NICT),1
+National Institute of Mental Health,1
+National Institute of Meteorology and Hydrology,1
+National Institute of Metrology,1
+National Institute of Nuclear Physics (INFN),1
+National Institute of Occupational Health,1
+National Institute of Occupational Safety and Health,1
+National Institute of Public Health and Environmental Protection (RIVM),1
+National Institute of R and D for Physics and Nuclear Engineering,1
+National Institute of Radiation Protection and Research,1
+National Institute of Radiogical Sciences,1
+National Institute of Standard and Technology,1
+National Institute of Standards and Technology (NIST),1
+National Institute of the Republic of Serbia,1
+National Institute ofHealth,1
+National Institutes of Health (Ret.),1
+National Institutes of Health Public Health Service,1
+National Institutes of Quantum and Radiological Science and Technology,1
+National Jewish Hospital and Research Center,1
+National Laboratories,1
+National Laboratory for Engineering and Industrial Technology,1
+National Laboratory for High Energy Physics Oho,1
+National Lead Company of Ohio,1
+National Measurement Laboratory,1
+National Meteorological Institute,1
+National Nuclear Data Center (NNDC),1
+National Nuclear Laboratory,1
+National Nuclear Research Centre,1
+National Nuclear Research Institute,1
+National Nuclear Security Administration Nevada Field Office,1
+National Oncological Institute of Hungary,1
+National Poison Control Centre,1
+National Radiation Protection Agency (NRPA),1
+National Research Center,1
+National Research Center for Environment and Health,1
+National Research Center for Environmental Health,1
+National Research Center for Radiation Medicine,1
+National Research Institute,1
+National Research Institute for Radiobiology and Radiohygiene (NRIRR),1
+National Sun Yat-Sen University,1
+National Superconducting Cyclotron Laboratory,1
+National Synchrotron Radiation Research Center (NSRRC),1
+National Taiwan University of Sciences and Technology,1
+National University of Life and Environmental Sciences of Ukraine (NUBiP of Ukraine),1
+National University of Life and Environmental Sciences of Ukraine (UIAR NUBiP of Ukraine),1
+National University of Rosario,1
+National Water Research Institute,1
+National Yang Ming Chiao Tung University,1
+Natl. Aero. and Space Administration,1
+Natl. Exposure Research Laboratory,1
+Natl. Institute for Fusion Science,1
+Natl. Radiat. Protection Laboratory,1
+Natural Resources Ecology Laboratory,1
+Natural Resources Institute,1
+Naval Aerospace Medical Institute,1
+Naval Health Research Center Detachment,1
+Naval Medical Research Center,1
+Naval Medical University,1
+Naval Nuclear Laboratory,1
+Naval Surface Warfare Center,1
+NC State University,1
+Neely Nuclear Research Center,1
+Neely Research Center,1
+Negev University,1
+Nelson Institute of Environmental Medicine,1
+NERC Isotope Geosciences Laboratory,1
+Neural Science Center,1
+Nevada Bureau of Mines and Geology,1
+New Brunswick Electric Power Commission,1
+New Brunswick Laboratory,1
+New Jersey Medical School Rutgers,1
+New Mex. Reg. Federal Medical Center,1
+New Mexico Environmental Improvement Agency,1
+New Mexico Federal Regional Medical Center,1
+New Mexico Highlands University,1
+New York Hosp.-Cornell Med. Center,1
+New York State College of Veterinary Medicine,1
+New York University College of Dentistry,1
+New York University Medicai Center,1
+New York University Medical Cente,1
+New York University Medical Center Environmental Radiation Laboratory,1
+New York Water Science Center,1
+Newcastle Mater Miseri-cordiae Hospital,1
+Nicosia General Hospital,1
+Nigerian Army University,1
+NIH Clinical Center,1
+Nihon University Itabashi Hospital,1
+Niigata University,1
+Nikiforov Russian Center of Emergency and Radiation Medicine,1
+NIOSH: National Institute of Occupational Safety and Health,1
+Nippon Bunri University,1
+Niversity Hospital,1
+NJ Commissioner Radiation Protection and SC and A,1
+Norman Bethune University of Medical Sciences,1
+North American Rockwell Corporation,1
+North Carolina Agricultural and Technical State University,1
+North Carolina Cancer Hospital,1
+North Carolina State University at Raleigh,1
+North Dakota State University,1
+North Shore University Hospital,1
+North Staffordshire Hospital,1
+North Texas State University,1
+Northampton General Hospital,1
+Northampton University College,1
+Northeast Center for Radiological Physics,1
+Northern Arizona University,1
+Northern Institute for Cancer Research,1
+Northern Military District Administration,1
+Northrop Space Laboratories,1
+NorthShore University HealthSystem,1
+Northwest Center for Radiological Physics,1
+Norwegian University of Life Science,1
+Nosm University,1
+Nottingham University,1
+Nova Corporation of Alberta,1
+Now at Bell Laboratories,1
+NPO-10Jack Case Center,1
+NRCN-Nuclear Research Center,1
+NRL Dosimetry Branch by the U.S. Atomic Energy Commission,1
+NTT Medical Center Tokyo,1
+Nucl. Eng. Teaching Laboratory,1
+Nucl. Sci./Technol. Devmt. Center,1
+Nuclear and Radiation Safety Center,1
+Nuclear and Radiological Safety Research Center,1
+Nuclear Center of Mexico,1
+Nuclear Energy Agency (OECD/NEA),1
+Nuclear Energy Agency/Committee on Radiological Protection and Public Health (NEA/CRPPH),1
+Nuclear Energy Institute,1
+Nuclear Engineering Department The Pennsylvania State University,1
+Nuclear Engineering Institute,1
+Nuclear Engineering Program and Particulate Systems Research Center,1
+Nuclear Engineering School,1
+Nuclear Engineering Teaching Lab.,1
+Nuclear Engineering Teaching Laboratory,1
+Nuclear Fuel Cycle Development Laboratories,1
+Nuclear Fuel Cycle Engineering Laboratories,1
+Nuclear Fuel Cycle Engineering Research Institute,1
+Nuclear Material Control Center,1
+Nuclear Physics Lab.,1
+Nuclear Power Plant Doel,1
+Nuclear Power Plant Operations,1
+Nuclear Protection Evaluation Centre (CEPN),1
+Nuclear Reactor Lab.,1
+Nuclear Reactor Laboratory,1
+Nuclear Regulatory Commission,1
+Nuclear Research and Training Center,1
+Nuclear Research Center Jülich,1
+Nuclear Research Center Negev,1
+Nuclear Research Center Negev (NRCV),1
+Nuclear Research Center S.C.K.-C.E.N,1
+Nuclear Research Center-Negev,1
+Nuclear Research Institute of the Czechoslovak Academy of Sciences,1
+Nuclear Research Reactor Laboratory,1
+Nuclear Safety Analysis Center,1
+Nuclear Science and Technology Research Institute (NSTRI),1
+Nuclear Science Research Institute (NSRI),1
+Nuclear Technique Research Centre,1
+Nuclear Technology Laboratory Department of Electrical Engineering University of Thessaloniki,1
+Nuctech Company Limited,1
+Number Three Hospital Affiliated to Shanghai Jiao Tong University School of Medicine,1
+NUS Corporation,1
+NYMC's School of Public Health,1
+Oak Rdige National Laboratory,1
+Oak Ridge Institute for Science Education,1
+Oak Ridge Institute of Science and Education,1
+Oak Ridge Nacional Laboratory,1
+Oak Ridge University,1
+Oak Ridse National Laboratory,1
+Oakdale Campus University of Iowa,1
+Oakland University,1
+OakRidge National Laboratoryss,1
+Occupational and Environmental Health Laboratory,1
+Occupational Health Center,1
+Occupational Safety Engineering Laboratory,1
+Ocean Road Cancer Institute (ORCI),1
+Ochsner Medical Center,1
+OECD Nuclear Energy Agency,1
+Off. of R. and D.s National Homeland Security Research Center,1
+Office of Laboratory Safety,1
+Ohio State University Nuclear Reactor Lab,1
+Ohio Wesleyan University,1
+Ohu University School of Dentistry,1
+Oia Prefectural Hospital,1
+Oiso Hospital,1
+Oita Prefectural Mie Hospital,1
+Okayama University Advanced Science Research Center (RIC),1
+Okayama University Graduate School,1
+Okayama University of Science,1
+Oklahoma Children’s Memorial Hospital,1
+On leave of absence from Oak Ridge National Laboratories,1
+One Alewife Center,1
+One Medical Center Dr,1
+Ontario 400 University Avenue,1
+Ontario Cancer Institute and Sunnybrook Health Science Center,1
+Open University of Israel,1
+Operated by Union Carbide Corporation,1
+Operated by Union Carbide Corporation for the Atomic Energy Commission,1
+Optical Radiation Laboratory,1
+Optical Therapeut. and Med. Nanophotonics Laboratory Office of Science and Engineering Laboratories,1
+Oregan State University,1
+Oregon Health and Science University,1
+Oregon Health and Sciences University,1
+Oregon Technical Institute,1
+Osaka Medical School,1
+Oslo University Hospital,1
+Ottawa Hospital,1
+Our Lady's University Children's Hospital,1
+Outerspace Institute,1
+Overlake Medical Center,1
+Ozersk Technological Institute,1
+Ozyorsk Technological Institute,1
+O’Neal Comprehensive Cancer center,1
+PA 16802 and Pacific Northwest National Laboratory,1
+PA Department of Environmental Protection Bureau of Radiation Protection,1
+Pacific Institute for Research and Evaluation,1
+Pacific Northwest Laboratories Richland,1
+Pacific Northwest Laboratory Richland,1
+Pacific Northwest National Laboratory Richland,1
+Pacific ru'orthwest Laboratory,1
+Pacific-Sierra Research Corporation,1
+Packaging Corporation of America,1
+PADrexel University,1
+Paidon-Agia Sofia Hospital,1
+Pakistan Institute of Nuclear Science and Technology,1
+Pakistan Space and Upper Atmosphere Research Commission (SUPARCO),1
+Pantex Plant,1
+Paracelsus Medical University,1
+Paris-Sud University Hospitals,1
+Parkview Comprehensive Cancer Center,1
+Pathfinder Mines Corporation,1
+Paul Schemer Institute,1
+Peking University,1
+Peking University School of Public Health,1
+Penn. State's College of Medicine,1
+Pennsylvania Bureau of Radiation Protection,1
+Penteli Hospital,1
+Peoples Friendship University of Russia,1
+Peoria School of Medicine,1
+Persian Gulf University,1
+Peshawar University,1
+Peter MacCallum Cancer Institute,1
+Philadelphia VA Medical Center,1
+Philippine Nuclear Research Institute,1
+Philipps University Marburg,1
+Philips Research Laboratories,1
+Phillip Morris Research Center,1
+Phoenix Memorial Laboratory,1
+Physics and Instruments Laboratory,1
+Physics Department and Radiation Biology Laboratory,1
+Physics Department University of Pittsburgh,1
+Physics Division-Mössbauer Laboratory,1
+Physics Institute,1
+Physics Lab.,1
+Physics Laboratory,1
+Physics Laboratory National Institute of Standards and Technology,1
+Picker Research Center,1
+Piedmont Hospital,1
+Pittsburg research center,1
+Pittsburgh Mining and Safety Research Center,1
+Pittsburgh Research Center,1
+Pius-Hospital,1
+Plant Industry Station,1
+Plant Road,1
+Plasma and Nuclear Fusion Research School,1
+Plasma Oncology Laboratory,1
+Polaroid Corporation,1
+Polytechnic School,1
+Polytechnic University of Hong Kong,1
+Portland State University,1
+Portuguese Oncology Institute of Porto (IPO Porto),1
+Potomac Institute for Policy Studies,1
+Power Reactor & Nuclear Fuel Development Corporation,1
+Preclinical Radiobiology Laboratory,1
+Prefectural University of Hiroshima,1
+Preparatory Commission CTBTO,1
+Presbyterian Hospital,1
+Presbyterian-University Hospital,1
+Present address: Illinois Cancer Center,1
+Prince Charles Hospital,1
+Princess Alexandra Hospital,1
+Princeton Plasma Physics Laboratory,1
+Private Company Confidential,1
+Private Hospital of Hay Mouhamadi,1
+Producers Creamery Company,1
+Producers Creamery Company of Springfield,1
+Professor emeritus Kanazawa University,1
+Proton Medical Research Center,1
+Public Company Nuclear Facilities of Serbia,1
+Public Health Agency of Canada,1
+Public Health England-Centre for Radiation,1
+Public Hospital of Mediouna,1
+Public Power Corporation,1
+Punjab Technical University,1
+Purdue University College of Health and Human Sciences,1
+Purdue University West Lafayette,1
+Qazvin University of Medical Sciences,1
+Qilu Hospital of Shandong University Dezhou Hospital,1
+Quad-i-Azam University,1
+Quaid-i-Azam University,1
+Quebec Centre for public Health,1
+Queen's University,1
+Queensland Institute of Medical Research,1
+Queen’s University,1
+Québec Public Health Centre,1
+R. B. Holmes Radiologic Research Laboratories,1
+R. S. Landauer Jr. and Company,1
+R.I. Hospital,1
+Rabiobiology Laboratory,1
+Radboud University (RU),1
+Radiat. Emergency Assistance Center,1
+Radiat. Indoor Environ. Natl. Lab.,1
+Radiat./Indoor Environ. Natl. Lab.,1
+Radiation Application Research School,1
+Radiation Biology and Biophysics School of Medicine and Dentistry,1
+Radiation Biology Research Center,1
+Radiation Biology University of California,1
+Radiation Center 500 S. Floyd Street,1
+Radiation Center C116,1
+Radiation Dose Registration Center,1
+Radiation Emergency Assistance Center,1
+Radiation Emergency Assistance Center and Training Site (REAC/TS),1
+Radiation Emergency Assistance Center Training Site,1
+Radiation Environmental Effects Research Center,1
+Radiation Hygiene Research Institute,1
+Radiation Internal Dose Information Center,1
+Radiation Management Center,1
+Radiation Medical Science Center,1
+Radiation Medicine Centre,1
+Radiation Protection and Training Centre,1
+Radiation Protection Bureau of Health Canada,1
+Radiation Protection Laboratory,1
+Radiation Protection Laboratory Vienna Administration,1
+Radiation Research Center of Osaka Prefecture,1
+Radiation Research Laboratory,1
+Radiation Safety Committee for the University and Hospital,1
+Radiation Safety Office Vanderbilt University,1
+Radiation Science and Engineering Center,1
+Radioactivity Center,1
+Radiobiological Inst. Univ. Munich,1
+Radiobiological Institute of the Organization for Health Research TNO,1
+Radiobiological Institute TNO,1
+Radiobiology and Physics Laboratories,1
+Radiobiology Laboratories,1
+Radiobiology Laboratory and Department of Physiological Sciences,1
+Radiobiology Laboratory Bldg. 586,1
+Radiobiology Laboratory Building 586,1
+Radiobiology Laboratory School of Medicine,1
+Radiochemical Processing Laboratory,1
+Radiochemistry and Nuclear Engineering Research Laboratory,1
+Radiochemistry Support Laboratory,1
+Radioisotope Reseach Center,1
+Radioisotope Unit University of Hong Kong,1
+Radiological and environment science laboratory,1
+Radiological Laboratory S.E.S,1
+Radiological Research Laboratories,1
+Radiological Science Institute,1
+Radiological Standards Laboratory,1
+Radiological Technician’s School,1
+Radiology Department and Radiation Physics Laboratory,1
+Radiopharmaceutical Internal Dose Information Center,1
+Radiotherapy Clinic and Roentgendiagnostic Department of Meilahti Hospital,1
+Radiotherapy Department Churchill Hospital,1
+Radioökologie Univ. Hannover,1
+Radon Research Laboratory,1
+Rafsanjan University of Medical Sciences,1
+Rajamangala University of Technology Isan,1
+Ramsey Wright Zoological Laboratories,1
+Re-search Centre for Nuclear Science and Technology,1
+Re-search Institute for Nuclear Medicine and Biology,1
+Reactor and Nuclear Safety School,1
+Reactor Branch Ames Laboratory,1
+Reactor Safety Research Centre,1
+Recep Tayyip Erdoğan University,1
+Reed Army Medical Center,1
+Regina Elena Cancer Institute,1
+Regina Elena National Cancer Institute,1
+Regional Hospital,1
+Rensselaer Polytechnic Institute Troy,1
+Republican Center of the Radiation Control and Monitoring of Natural Environment,1
+Republican Research and Practical Centre of Radiation Medicine and Human Ecology,1
+Republican Scientific and Practical Center of Radiation Medicine and Human Ecology,1
+Res. and Technical Center Protection,1
+Res. Center of Radiation Medicine,1
+Res. Institute of Chemical Defense,1
+Res. Institute of Radiation Hygiene,1
+Research and Clinical Institute of Radiation Medicine and Endocrinology,1
+Research and Development Center,1
+Research and Practical Centre of Medical Radiology,1
+Research Center for Environmental Health,1
+Research Center for Environmental Health (GmbH),1
+Research Center for Experimental Nuclear Medicine,1
+Research Center for Nuclear Physics,1
+Research Center for Radiation Medicine AMS Ukraine,1
+Research Center for Radiation Safety,1
+Research Center for Science and Technology Radiation,1
+Research Center for Support to Advanced Sciences,1
+Research Center KFA Jiilich,1
+Research Center Neurosensory Science,1
+Research Center on Environmental Health and Work Health,1
+Research Centre,1
+Research Centre for Energy,1
+Research Company,1
+Research Institute,1
+Research Institute for Convergence Science,1
+Research Institute for Development,1
+Research Institute for Nuclear Medicine Biology,1
+Research Institute for Nuclear Problems,1
+Research Institute for Prevention of Non-Communicable Diseases,1
+Research Institute for Protective Construction,1
+Research Institute for the Quality of Life,1
+Research Institute Gastein of the Austria Academy of Sciences,1
+Research Institute Gastein of the Austrian Academy of Sciences,1
+Research Institute Gastein of the Austrian Academy of Sciences and Institute of Physics,1
+Research Institute of Clinical Medicine,1
+Research Institute of Fundación Jiménez Díaz,1
+Research Institute of Industrial Hygiene and Occupational Diseases,1
+Research Institute of National Defense,1
+Research Institute of Preventive Medicine,1
+Research Institute of Radiation Hygiene,1
+Research Institute of Radiological and Medical Science,1
+Research Institute of Uranium Mining,1
+Research Laboratory for Archaeology and the History of Art,1
+Research Planning Institute,1
+Research Planning Institute Inc.,1
+Research Reactor Institute Kyoto University,1
+Retired from Argonne National Laboratory,1
+Reynolds Electrical and Engineering Corporation,1
+RFK Science Research Institute,1
+RGM Watch Company,1
+Richard M. Fairbanks School of Public Health,1
+Rider University,1
+Ridgecrest School,1
+Rikkyo University,1
+Riphah International University,1
+Ris National Laboratory,1
+Risa National Laboratory,1
+Risk Sciences Center,1
+RisNational Laboratory,1
+Risø National Laboratory for Sustainable Energy,1
+RIVM Laboratory of Radiation Research,1
+Rizal Medical Center,1
+Rizhao Hospital of TCM,1
+Robert A. Taft Laboratory,1
+Robert Koch Institute,1
+Robinson Stream Plant,1
+Rochester Univ. Radiat. Safety Off.,1
+Rockwell International Corporation,1
+Rocky Mountain Center for Occupational And Environmental Health,1
+Rocky Mountain Oncology Center,1
+Roger Maris Cancer Center,1
+Rosatom State Corporation,1
+Royal Brisbane Hospital,1
+Royal College of Surgeons,1
+Royal Free Hospital,1
+Royal Free Hospital School of Medicine,1
+Royal Holloway University of London,1
+Royal Hospital for Sick Children,1
+Royal Liverpool and Broadgreen University Hospital,1
+Royal National Orthopaedic Hospital,1
+Royal Postgraduate Medical School,1
+Royal Surrey County Hospital,1
+Royal Sussex County Hospital,1
+Rugby College of Engineering Technology,1
+Russian Institute of Agricultural Radiology and Agroecology (RIARA),1
+Russian Research Centre,1
+Rutherford Laboratory,1
+Ryukoku University,1
+S. M. Stoller Corporation,1
+S. Urals Biophysics Institute at the Federal Medical Biological Agency of the Russian Federation,1
+S.C.K./C.E.N. Belgian Nuclear Centre,1
+Sabzevar University of Medical Sciences,1
+Saccomanno Research Institute,1
+Sackler School of Medicine Sheba Medical Center,1
+Sacre-Coeur Hospital,1
+Safety and Health US. Department of Energy,1
+Safety/Environmental Research Center,1
+Sagamore Adams Laboratories,1
+Sahlgren Hospital,1
+Sahlgrenska Cancer Center,1
+Sai Wan Ho Health Centre,1
+Saint Barnabas Medical Center,1
+Saint Cloud State University,1
+Saint Francis Medical Center,1
+Saint John's University,1
+Saint Joseph University,1
+Saint Mary's Hospital,1
+Salk Institute,1
+San Carlos University Hospital,1
+San DiegoState University,1
+San Jose State University,1
+San José State University,1
+San Raffaele Hospital,1
+San Raffaele Scientific Institute,1
+Sandia Laboratory,1
+Sanitary Engineering Center,1
+Sanitary Engineering Research Laboratory,1
+Santa Maria Nuova Hospital,1
+Sapienza University of Rome,1
+Saskatchewan Institute of Pedology,1
+Savannah Kiver Laboratory,1
+Savannah River Ecology Laboratory Drawer E,1
+Savannah River Laboratory E. I. du Pont de Nemors and Company,1
+Savannah River Laboratory E.I. du Pont de Nemours and Co.,1
+Savannah River Plant Aiken,1
+Schering Corporation Research Center,1
+School for Medical Technical Radiology Assistants,1
+School Medicine,1
+School o f Medicine,1
+Sci. Applic. Intl. Corporation,1
+Science and Engineering Research Laboratory,1
+Science and System Laboratory,1
+Science and Technology Agency,1
+Science and Technology on Nuclear Data Laboratory,1
+Science Institute,1
+Scientific Center for Radiation Medicine,1
+Scientific Center for Radiation Medicine AMS Ukraine,1
+Scientific Institute of Public Health,1
+Scientific Research Center for Radiation Medicine,1
+Scottish Universities Research and Reactor Centre,1
+Scottsdale Clinical Research Center,1
+Seoul Center,1
+Service de Pathologie Expérimentale Centre d’Etudes Nucléaires,1
+Seventh U.S. Army Training Center,1
+Shaanxi University of Chinese,1
+Shahid Beheshti Medical University,1
+Shahid Beheshti University,1
+Shandong Center for Disease Control and Prevention,1
+Shandong First Medical University,1
+Shandong First Medical University-Shandong Academy of Medical Sciences,1
+Shandong Medical Imaging Research Institute,1
+Shandong University,1
+Shandong University of China,1
+Shanghai Applied Radiation Institute,1
+Shanghai Bluecross Medical Science Institute,1
+Shanghai Institute of Laser Technology,1
+Shanghai Pulmonary Hospital,1
+Shanghai Tech University,1
+Shanghai University,1
+ShanghaiTech University,1
+Shell Research Laboratories,1
+Shenzhen Major Occupation Disease Diagnosis and Treatment Technology Key Laboratory,1
+Shenzhen Prevention and Treatment Center for Occupational Diseases,1
+Shiga University of medical Science Hospital,1
+Shikata Laboratory,1
+Shin Beppu Hospital,1
+Ship Research Institute,1
+Shiraz University,1
+Shizuoka University,1
+Shonan Kamakura General Hospital Affiliated Clinical Research Center,1
+Showa University,1
+Showa University Fujigaoka Hospital,1
+Showa University Hospital,1
+Shu-Zen Junior College of Medicine and Management,1
+Sichuan Cancer Hospital,1
+Sichuan Institute of Labor Hygiene,1
+Silesian University of Technology,1
+Silicosis Research Institute,1
+Sinai Hospital,1
+Singidunum University,1
+Sir Charles Gairdner Hospital,1
+SITA Centre,1
+Skaraborg Hospital,1
+Skokie Hospital,1
+Skåne University Hospital,1
+Skåne University Hospital Malmö,1
+Sloan-Kettering Institute for Cancer Research,1
+Slovenian Agency for Radwaste Management,1
+Smith Kline and French Laboratories,1
+Sofia University,1
+"Sofia University ""St. Kliment Ohridski",1
+Soledad Marine Radioactivity Laboratory,1
+Solomon A. Berson Memorial Laboratory,1
+Soochow University,1
+South Portland Surgical Center,1
+South Ural State Medical University,1
+South-west Radiation Calibration Center,1
+Southampton General Hospital,1
+Southern Center for Radiological Physics,1
+Southern Urals Federal Research and Clinical Center for Medical Biophysics of the Federal Medical Biological Agency,1
+Southern Urals State University,1
+Southern Urals State University (SUSU),1
+Southwest Hospital of Third Military Medical University,1
+Spain Wallace Cancer Center,1
+Spencer Fox Eccles School of Medicine,1
+Spokane Research Center,1
+Spring-8 Center/RIKEN,1
+SSN College of Engineering,1
+St Bartholomew’s Hospital,1
+St Bartholomew’s Hospital Medical College,1
+St Luke's Roosevelt Hospital Center,1
+St Mary's Hospital,1
+St. Anthony Hospital,1
+St. Barnabas Medical Center,1
+St. Bartholomew’s Hospital Medical College,1
+St. Boniface General Hospital,1
+St. Erik Eye Hospital,1
+St. Francis Hospital,1
+St. George Hospital,1
+St. Joseph’s College of Engineering,1
+St. Kliment Ohridski Univ. of Sofia,1
+St. Luke's Episcopal Hospital,1
+St. Luke's Roosevelt Hospital Center,1
+St. Lukes Hospital of Kansas City,1
+St. Lukes Medical Center,1
+ST. Marianna University,1
+St. Mary's Medical Center,1
+St. Marys Hospital,1
+St. Mary’s and Veterans Administration Hospitals,1
+St. Mary’s Hospital and Medical Center,1
+St. Michael’s Hospital,1
+St. Peter's Hospital,1
+St. Vincent Hospital and Fallon Clinic,1
+St. Williams Hospital,1
+Staite University of Ghent,1
+Standford University,1
+Stanford Cancer Institute,1
+Stanford Lin. Accelerator Center,1
+Stanford Linear Accelerator Center (SLAC),1
+Stanford University Medical Center,1
+Stanford University School of Medicine,1
+State Department-Exclusion Zone Administration,1
+State Institute for Personal Dosimetry and Radiation Protection Training,1
+State Institute for Radiation Hygiene,1
+State Institute of Radiation Hygine,1
+State Institution National Research Centre for Radiation Medicine,1
+State Key Laboratory of NBC Protection for Civilian,1
+State Key Laboratory of Nuclear Power Safety Monitoring Technology and Equipment,1
+State Key Laboratory of Precision Spectroscopy,1
+State Res. Center-Inst. of Biophys.,1
+State Research Centre of Russia,1
+State Research Centre-Institute of Biophysics,1
+State Scientific and Technical Enterprise Chernobyl Radioecological Center,1
+State Scientific Research Institution 'Chernobyl Center for Nuclear Safety,1
+State Scientific Research Institution Chernobyl Center for Nuclear Safety,1
+State Specialized Scientific and Industrial Enterprise Chernobyl Radioecological Center,1
+State Univ. of New York at Buffalo,1
+State University,1
+State University of Leiden,1
+State University of Londrina,1
+State University of New York (SUNY),1
+State University of New York at Buffalo,1
+State University of New York Downstate Medical Center,1
+State University of Novi Pazar,1
+State University of Santa Cruz,1
+State X-Ray Laboratory,1
+Staten Island University Hospital,1
+Stellenbosch University Saldanha,1
+Sterling Forest Research Center,1
+Stockholm School of Economics,1
+Stockholm University,1
+Stony Brook Renaissance School of Medicine,1
+Stt. Univ. New York Hlth. Sci. C.S.,1
+Stt. Univ. of Agriculture/Ecology,1
+Stt. Univ. of New Jersey,1
+Sun Nuclear Corporation,1
+Sunnybrook Research Institute,1
+SUNY College of Environmental Science and Forestry,1
+Supervisory Center for Radiation Protection,1
+Sussex University,1
+Suzhou Industrial Park Center for Disease Control and Prevention,1
+Suzhou Medical College of Soochow University,1
+Suzhou Nucl. Pwr. Research Institute,1
+Suzhou Nuclear Power Research Institute,1
+Suzhou Nuclear Power Research Institute CGNPG,1
+Suzuka University of Medical Science,1
+Swed. Univ. of Agricultural Sciences,1
+Swedish Defence Research Agency,1
+Swedish Defence Research Agency (FOI),1
+Swedish National Institute for Radiation Protection,1
+Swedish National Institute of Radiation Protection,1
+Swedish Water and Air Pollution Research Laboratory,1
+Swinburne University of Technology,1
+Swiss Federal Institute for Reactor Research,1
+Swiss Federal Institute of Technology (ETH) Zurich,1
+Swiss Institute for Nuclear Research,1
+Synchrotron Radiat. Research Center,1
+Synchrt. Radiat. Res. Center (SRRC),1
+Syncor International Corporation,1
+Syrian Atomic Energy Commission,1
+Systems Research Center,1
+Sør-Trøndelag University College (HiST),1
+Taft Sanitary Engineering Center,1
+Taichung Armed Forces General Hospital,1
+Taif University,1
+Taipei Beitou Health Management Hospital,1
+Taipei Jan-Ai Municipal Hospital,1
+Taiwan Power Company,1
+Taiwan Radiation Monitoring Center,1
+Taleghani Hospital,1
+Tampere School of Public Health,1
+Tanzania Atomic Energy Commission,1
+Taras Schevchenko National University,1
+Tata Memorial Hospital Annexe,1
+Tech. RD Inst. Japan Defense Agency,1
+Technical Research and Development Institute,1
+Technical Research Institute of Hazama-Gumi Ltd.,1
+Technical University,1
+Technical University of Crete,1
+Technical University of Munich,1
+Technical University of Munich (TUM),1
+Technology Administration,1
+Technology Administration Department of Commerce,1
+Ted B. Wahby Cancer Center,1
+Tel Aviv University Medical School,1
+Tel-Aviv University,1
+Tema Environmental Change. Linköping University,1
+Temple University Health Sciences Center,1
+Temporary employee of Oak Ridge National Laboratory,1
+Tennessee Eastman Corporation,1
+Texas A and M Institute for Preclinical Studies,1
+Texas A and M Univ. Hlth. Sci. Ctr.,1
+Texas A and M University College Station,1
+Texas A M University,1
+Texas A&M University (retired).,1
+Texas A&M University 423 Spence St,1
+Texas A&m University and Past President of the American Nuclear Society,1
+Texas A&M University College Station,1
+Texas And M University,1
+Texas Christian University,1
+Texas Heart Institute,1
+Texas Tech University,1
+texas Women's University,1
+Thamar University,1
+Thayer School of Engineering at Dartmouth,1
+The 1st Res. Center,1
+The Affiliated Hospital of Qingdao University,1
+The Analytic Sciences Corporation (TASC),1
+The Atomic Energy Commission,1
+The Cancer Institute,1
+The Cardiovascular Research Institute,1
+The Catholic University of Korea,1
+The Center for Disease Control,1
+The Chicago Medical School,1
+The Children's Hospital,1
+The College of William and Mary in Virginia,1
+The Edward Mallinckrodt Institute of Radiology,1
+The Enrico Fermi Institute for Nuclear Studies,1
+The Fifth People’s Hospital of Suzhou,1
+The Finsen Institute,1
+The Finsen Laboratory,1
+The General Hospital of Western Theater Command of PLA,1
+The Geoffrey Schofield Laboratories,1
+The George W. Woodruff School Of Mechanical Engineering,1
+The Graduate School,1
+The Harshaw Chemical Company,1
+The Hashemite University,1
+The Hebrew University,1
+The Iaea Commission of Safety Standards,1
+The Institute of Biomedical Problems,1
+The Japan Atomic Power Company,1
+The Joint Pathology Center,1
+The Laboratory of Biomedical and Environmental Sciences,1
+The Landon Hospital,1
+The Los Angeles County Harbor General Hospital,1
+The Marine Biomedical Institute,1
+The Marquardt Corporation,1
+The Methodist Hospital and Nuclear Medicine Section,1
+The Middlesex Hospital Medical School,1
+The Midland Hospital Center,1
+The Milton S Hershey Medical Center,1
+The Milton S. Hershey Medical Center,1
+The Milton S.Hershey Medical Center,1
+The Miriam Hospital,1
+The National Eye Institute,1
+The National Institute for Occupational Safety and Health,1
+The National Institute of Radiological Sciences,1
+The Netherlands Cancer Institute (Antoni van Leeuwenhockhuis),1
+The Old Schools,1
+The Open University,1
+The Ottawa Hospital,1
+The Radiochemical Center,1
+The Rand Corporation,1
+The Research Institute of Radiation Hygiene,1
+The Royal College of Surgeons of England,1
+The Swedish University of Agricultural Sciences,1
+The University,1
+The University of Aston in Birmingham,1
+The University of Auckland,1
+The University of Calgary,1
+The university of georgia,1
+The University of Ioannina,1
+The University of Namibia,1
+The University of Oklahoma Health Sciences Center,1
+The University of Tennessee Knoxville Tickle College of Engineering,1
+The University of Tennessee Medical College,1
+The University of Texas at Austin,1
+The University of Texas Health Science,1
+The University of Texas Health Science Center at San Antonio,1
+The University of Texas M. D. Anderson Hospital and Tumor Institute at Houston,1
+The University of Texas Medical School at San Antonio,1
+The University of the West Indies,1
+The University of Tsukuba,1
+the University Ulm,1
+Theranostics Center,1
+Thomas Jefferson University,1
+Thünen Institute of Fisheries Ecology,1
+Tianjin Environmental Protection Bureau,1
+Tianjin Key Laboratory of Radiation Medicine and Molecular Nuclear Medicine,1
+Tianjin University of Traditional Chinese Medicine,1
+Tjøtta Rural Devmt. Centre,1
+TL Laboratory,1
+Tobata Hospital,1
+TOBB University of Economics and Technology Hospital,1
+Tohoku Bunka Gakuen University,1
+Tohoku University School of Medicine,1
+Tohto College of Health Sciences,1
+Tokai Research Establishment Japan Atomic Energy Research Institute,1
+Tokai University Hospital,1
+Tokai University Oiso Hospital,1
+Tokyo Gakugei University,1
+Tokyo Kyoiku University,1
+Tokyo Metropolitan Institute of Medical Science,1
+Tokyo Shibaura Electric Company,1
+Tokyo University,1
+Tokyo University of Agriculture,1
+Tokyo University of Agriculture and Technology,1
+Tongji Hospital,1
+Tongji University,1
+TOOB Economy University,1
+Toronto General Hospital,1
+Toronto-Sunnybrook Regional Cancer Centre,1
+Townsville Hospital,1
+Toxicology and Therapeutics University of Kansas Medical Center,1
+Toxicology Branch Health Effects Research Laboratory,1
+Toyama Medical and Pharmaceutical University,1
+Translational Genomics Research Institute (Tgen),1
+Tri-Cities and Pacific Northwest Laboratories,1
+Tri-Cities University Center,1
+Tri-Service General Hospital,1
+Tri-Service Research Laboratory,1
+Tri-State Regional Cancer Center,1
+Triangle Universities Nuclear Laboratory,1
+Trinity University,1
+Tripler Army Medical Center,1
+Tsetse Research Program International Centre of Insect Physiology and Ecology,1
+Tsukuba University,1
+TuCheng Hospital,1
+Tufts Medical Center,1
+Tufts University,1
+Tufts University Medical School,1
+Tufts University School of Medicine,1
+Tumor Registry Cancer Center,1
+Turkish Atomic Energy Commission,1
+Two University Place,1
+Tzu Chi College of Technology,1
+Tzu ChiCollege of Technology,1
+U S. Environmental Protection Agency,1
+U. S. Atomic Energy Commission and Colorado State University,1
+U. S. Naval Civil Engineering Laboratory,1
+U. S. Soils Laboratory,1
+U. States Environ. Protection Agency,1
+U. States National Cancer Institute,1
+U.S. Air Force Occupational and Environmental Health Laboratory,1
+U.S. Air Force Rocket Propulsion Laboratory (AFRPL),1
+U.S. Air Force School of Aerospace Medicine,1
+U.S. Amy Environmental Hygiene Agency,1
+U.S. Army Center for Promotion and Preventive Medicine,1
+U.S. Army Chemical School,1
+U.S. Army Engineer Research and Development Laboratories,1
+U.S. Army Institute of Dental Research Walter,1
+U.S. Army Medical Department Center,1
+U.S. Army Medical Research Laboratory,1
+U.S. Army Medical Service Veterinary School,1
+U.S. Army Mobility Equipment Research and Development Center,1
+U.S. Army Natick Laboratories,1
+U.S. Army Nuclear and Countering WMD Agency,1
+U.S. Army Nuclear Defense Laboratory,1
+U.S. Army Walter Reed Army Medical Center,1
+U.S. Atomic Energy Commission and Battelle Memorial Institute,1
+U.S. Atomic Energy Commission and Colorado State University,1
+U.S. Atomic Energy Commission under contract with Union Carbide Corporation,1
+U.S. Atomic Energy Corn-Commission,1
+U.S. Department of Energy Grand Junction Projects Office UNC Geotech,1
+U.S. Department of Energy NNSA Production Office (NPO),1
+U.S. Department of Energy under,1
+U.S. DOE Environ. Measurements Lab.,1
+U.S. Environmental Protection Agency (MC 6608J),1
+U.S. Environmental Protection Agency Washington DC,1
+U.S. EPA Office of Research and Development's National Homeland Security Research Center,1
+U.S. Evironmental Protection Agency,1
+U.S. Federal Aviation Administration,1
+U.S. Food and Drug Administration (FDA),1
+U.S. Food and DrugAdministration (FDA),1
+U.S. Naval Aerospace Medical Institute,1
+U.S. Naval Radiological Defence Laboratory,1
+U.S. Sedimentation Laboratory,1
+U.S. Weather Bureau,1
+U.S.A.E.C. Iowa State University,1
+UCCS Center for the Biofrontiers Institute,1
+UCLA Center for Health Sciences,1
+UCLA Hematology Research Laboratory (T-42-A),1
+UCLA Hospital,1
+UF Brain Institute,1
+UFZ-Centre for Environmental Research Leipzig-Halle GmbH,1
+Ukraine Institute of Radioecology,1
+Ukrainian Institute of Agricultural Radiology (UIAR,1
+Ukrainian Institute of Hydrometeorology,1
+Ukrainian Radiat. Protect. Institute,1
+Ukrainian Research Hydrometeorological Institute,1
+Ukrainian Scientific Center for Radiation Medicine,1
+Ulm University,1
+Ulsan National Institute of Science and Technology,1
+Umeå University,1
+Under contract with the United States Atomic Energy Commission,1
+UNICEN Commissione uni Energia Nucleare,1
+Unicharm Corporation,1
+Uniformed Serv. Univ. Hlth. Sci.,1
+Uniformed Services University of Health Sciences,1
+Union Carbide Corporation for the U.S. 4tomic Energy Commission,1
+Union Carbide Corporation for U.S. Atomic Energy Commission,1
+Union Carbide Corporation National Aeronautics and Space Administration,1
+Union Carbide Corporation Y-12 Plant,1
+Union Carbide Corporation-Nuclear Division Y-12 Plant,1
+Union Carbide Nuclear Co. Y-12 Plant,1
+Union Carbide Nuclear Company for the U.S. Atomic Energy Commission,1
+United States Army Research Institute of Environmental Medicine,1
+United States Environmental Protection Agency,1
+United States Naval Radiological Defense Laboratory,1
+Univ. Cattol. del Sacro Cuore,1
+Univ. Comm. Coll. Syst. of Nevada,1
+Univ. de Franche-Comte,1
+Univ. de Technol. de Compiegne,1
+Univ. do Brasil,1
+Univ. do Estado do Rio de Janeiro,1
+Univ. Electron. Sci./Technol. China,1
+Univ. Federico II,1
+Univ. Hosp. Marques de Valdecilla,1
+Univ. Hospital Marques de Valdecilla,1
+Univ. Nac. Auton. de México,1
+Univ. of Arkansas at Little Rock,1
+Univ. of California Medical Center,1
+Univ. of Maryland Medical System,1
+Univ. of Maryland School of Medicine,1
+Univ. of Michigan Medical Center,1
+Univ. of N. Carolina at Chapel Hill,1
+Univ. of Nebraska Medical Center,1
+Univ. of Ontario Inst. of Technol.,1
+Univ. of Rochester Medical Center,1
+Univ. of S. California Sch. of Med.,1
+Univ. of Tex.-Hous. Hlth. Sci. Ctr.,1
+Univ. of Washington Medical Center,1
+Univ. Pierre et Marie Curie Paris VI,1
+Univ. Politecnica de Catalunya,1
+Univ. Science Instrumentation Center,1
+Univ. Science Instrumentation Centre,1
+Univ. Texas Southwestern Med. Ctr.,1
+Univ. Texas-Houston Hlth. Sci.,1
+Univ. Texas-Houston Hlth. Sci. Ctr.,1
+Univ. Valladolid,1
+Univ.̀ Degli Studi di Pavia,1
+University Association for Science,1
+University at Albany (SUNY),1
+University at Buffalo,1
+University Central Hospital,1
+University College,1
+University College Cork,1
+University College Dublin,1
+University College of Central Queensland,1
+University College of North Atlantic,1
+University Emergency Medical Services,1
+University Eye Clinic Erlangen,1
+University Eye Clinic Munich,1
+University Federico II,1
+University Ghent,1
+University Health Network,1
+University Health Services,1
+University Hospital Basel,1
+University Hospital Dresden,1
+University Hospital Gasthuisberg,1
+University Hospital Ghent,1
+University Hospital Magdeburg,1
+University Hospital Marburg,1
+University Hospital of Munich (LMU),1
+University Hospital of Salamanca,1
+University Hospital Ulm,1
+University Hospital Utrecht,1
+University Hospitals Cleveland Medical Center,1
+University Hospitals of Leicester,1
+University Hygienic Laboratory,1
+University Institute for Radiation Physics,1
+University Institute of Applied Radiation Physics,1
+University Institute of Social and Preventive Medicine,1
+University Kebangsaan Malaysia,1
+University La Sapienza,1
+University Medical Center Groningen,1
+University Medical Center Mainz,1
+University Medicine Greifswald Ferdinand-Sauerbruch-Straße,1
+University Mohamed 1St,1
+University of Aarhus,1
+University of Aberdeen,1
+University of Abuja,1
+University of Adelaide,1
+University of Alabama at Birmingham School of Health Professions,1
+University of Alabama at Birmingham School of Public Health,1
+University of Alaska at Fairbanks,1
+University of Alaska College,1
+University of Alaska Fairbanks,1
+University of Alexandria,1
+University of Alkafeel,1
+University of Amsterdam,1
+University of Antwerp (UFSIA),1
+University of Applied Sciences and Arts,1
+University of Arkansas at Little Rock,1
+University of Arkansas for Medical Sciences Campus,1
+University of Arkansas Medical Sciences Campus,1
+University of Auckland,1
+University of Barcelona,1
+University of Bari,1
+University of Basilicata,1
+University of Basrah,1
+University of Bern,1
+University of Białystok,1
+University of Bielefeld,1
+University of Birjand,1
+University of Bordeaux I,1
+University of Burdwan,1
+University of CA,1
+University of Ca1fornia,1
+University of Calabar,1
+University of Calgary and Dept.of Ophthalmology University of Alberta,1
+University of Califorina,1
+University of California Davis Health,1
+University of California Lawrence Radiation Laboratory,1
+University of California Medical School,1
+University of California School,1
+"University of California, Riverside",1
+"University of California, Santa Barbara",1
+"University of California, Santa Cruz",1
+University of Canberra,1
+University of Chicago.,1
+University of Chinese Academy of Sciences,1
+University of Chittaeon,1
+University of Chittagong,1
+University of Cincinnati College of Medicine and the Research Branch,1
+University of Cincinnati Medical Center,1
+University of Cincinnati Nuclear and Radiological Engineering Program,1
+University of Colorado Denver,1
+University of Colorado-Colorado Springs,1
+University of Connecticut,1
+University of Costa Rica,1
+University of Dar es Salaam,1
+University of Debrecen,1
+University of Dhaka,1
+University of District of Columbia/Community College,1
+University of Duisburg-Essen,1
+University of Eastern Finland,1
+University of Electronic Science and Technology of China,1
+University of Extremadura,1
+University of Freiburg,1
+University of Georgia Institute of Radiation Ecology,1
+University of Georgia Laboratory of Radiation Ecology,1
+University of Georgia's,1
+University of Georgia’s Institute of Ecology,1
+University of Graz,1
+University of Grenoble Alpes,1
+University of Groningen,1
+University of Göteborg,1
+University of Göttingen,1
+University of Hawaii,1
+University of Health Sciences,1
+University of Hiroshima,1
+University of Houston-Clear Lake,1
+University of Houston-Downtown,1
+University of Huddersfield,1
+University of Human Arts and Sciences,1
+University of Hyogo,1
+University of Illinois at Medical Center,1
+University of Iowa Hospitals and Clinics,1
+University of Kansas Medical Center,1
+University of Karachi,1
+University of Kentucky Chandler Medical Center,1
+University of Kentucky College of Med-icine,1
+University of Kentucky HealthCare,1
+University of Kerbala,1
+University of Kufa,1
+University of Lagos,1
+University of Latvia,1
+University of Lausanne,1
+University of Leicester,1
+University of Limburg,1
+University of Lisbon,1
+University of Liverpool,1
+University of loannina,1
+University of Lodz,1
+University of London,1
+University of Lorraine,1
+University of Louisville Radiation Center,1
+University of Louvain Medical School,1
+University of Lund Lasarettet,1
+University of Mainz,1
+University of Malaya Research Imaging Centre,1
+University of Manchester Medical School,1
+University of Marburg,1
+University of Maryland Medical Center,1
+University of Maryland Medical System,1
+University of Maryland School of Pharmacy,1
+University of Maryland-Baltimore County,1
+University of Massachusetts Lowell Lowell,1
+University of Massachusetts/Amherst,1
+University of Medicine,1
+University of Medicine and Dentistry of New Jersey,1
+University of Medicine and Dentistry of New Jersey (UMDNJ),1
+University of Melbourne,1
+University of Miami,1
+University of Michigan Hospitals (MVM and HPC),1
+"University of Mining and Geology ""St. Ivan Rilski",1
+University of Minnasota,1
+University of Minnesota Health Center,1
+University of Minnesota Hospital and Clinics,1
+University of Minnesota Minneapolis,1
+University of Minnesota MMC 807,1
+University of Mississippi,1
+University of Missouri,1
+University of Missouri Research Reactor,1
+University of Missouri-Kansas City,1
+University of Missouri-Rolla 65401.,1
+University of Modena,1
+University of Montpellier,1
+University of N.C,1
+University of Nairobi,1
+University of Namibia,1
+University of Naples Federico II,1
+University of Natal,1
+University of Nebraska Medical Center,1
+University of Nebraska-Lincoln,1
+University of New Brunswick,1
+University of New Hampshire,1
+University of New Mexico Medical Cente,1
+University of Nijmegen Toernooiveld Nijmegen,1
+University of North Carolina at Charlotte,1
+University of North Carolina Memorial Hospital,1
+University of North Carolina School of Dentistry,1
+University of North Carolina School of Medicine,1
+University of North-West,1
+University of Northern British Columbia,1
+University of Nottingham,1
+University of Novi Sad,1
+University of Oldenburg,1
+University of Ontario Institute of Technology (UOIT),1
+University of Osijek,1
+University of Osteopathic Medicine and Health Science,1
+University of Otago,1
+University of Oxford Gibson Building Radcliffe Infirmary,1
+University of Parma,1
+University of Patras,1
+University of Pavia,1
+University of Pennsylvania School of Medicine,1
+University of Pittsburg,1
+University of Pittsburgh at Johnstown,1
+University of Porto,1
+University of Puerto Rico,1
+University of Puerto Rico College Station,1
+University of Rajshahi,1
+University of Raparin,1
+University of Regensburg,1
+University of Regina,1
+University of Richmond,1
+University of Rijeka,1
+University of Rochester Atomic Energy,1
+University of Rome Tor Vergata,1
+University of Salamanca,1
+University of Santo Tomas,1
+University of Sao Paulo,1
+University of Science and Technology of China,1
+University of Seville,1
+University of Sharjah,1
+University of Sheffield,1
+University of Sherbrooke,1
+University of South Alabama,1
+University of South Australia,1
+University of South Carolina School of Medicine,1
+University of South Carolina School of Medicine Greenville,1
+University of Southampton,1
+University of Southwestern Louisiana,1
+University of St. Petersburg,1
+University of Stockholm,1
+University of Sussex,1
+University of Swaziland,1
+University of São Paulo,1
+University of Tampere,1
+University of Tasmania,1
+University of Tennessee Agricultural Experiment Station,1
+University of Tennessee Knoxville College of Engineering,1
+University of Texa-Houston Health Science Center,1
+University of Texas at San Antonio,1
+University of Texas Health Science Center at Houston (UTHealth),1
+University of Texas Southwestern Medical Center,1
+University of Texas-Houston,1
+University of the Free State,1
+University of the Health Sciences,1
+University of the Republic,1
+University of the Witwatersrand,1
+University of Thrace,1
+University of Tokyo Kashiwanoha Campus Satellite,1
+University of Toyama,1
+University of Trondheim,1
+University of Tsukuba Hospital,1
+University of UT,1
+University of Utah Hospitals and Clinics,1
+University of Vermont College of Medicine,1
+University of Veterinary Medicine,1
+University of Victoria,1
+University of Vienna Medical School and L. Boltzmann Institute of Nuclear Medicine,1
+University of Virginia Department of Electrical and Computer Engineering,1
+University of Washington Hospital,1
+University of West Indies,1
+University of Western Australia,1
+University of Winsconsin,1
+University of Wisconsin-Green Bay,1
+University of Wisconsin-Milwaukee,1
+University of Yaounde I,1
+University of Zululand,1
+University OfMaryland School of Medicine,1
+University Paris XI,1
+University Paris-Saclay,1
+University Plaza,1
+University Police,1
+University Radiation Protection Service,1
+University Radiation Safety Office,1
+University Sains Malaysia,1
+University School of Medicine,1
+University Science Malaysia,1
+University Space Research Association Washington,1
+University Station,1
+University Station Box 3944,1
+University Street,1
+University Texas Houston,1
+UNLV School of Dental Medicine,1
+Uppsala Clinical Research Center,1
+Urals Research Center for Radiation Medicine (URCRM),1
+Urals Research Centre for Radiation Medicine,1
+Urals Research Centre for Radiation Medicine (URCRM),1
+Urban Wildlife Research Center,1
+US Army Ballistic Research Laboratories,1
+US Army Nuclear Defense Laboratory,1
+Us Doe Environmental Measurements Laboratory,1
+US DOE Pantex Plant,1
+US. Army Medical Research Laboratory,1
+US. Army Natick Laboratories,1
+US. Naval Radiological Defense Laboratory,1
+USAF Dosimetry Laboratory,1
+USAF Hospital Kirtland,1
+USAF Radiological Health Laboratory,1
+USAF Radiological Health Laboratory (SGHW) Wright-Patterson AFB,1
+USD A sedimentation Laboratory,1
+UT Southwestern Medical Center,1
+Utah University School of Medicine,1
+Utsunomiya University,1
+V. A. Medical Center,1
+VA Medical Center,1
+VA Medical Center and Department of Radiology,1
+Vallacitos Atomic Laboratory,1
+Vallecitos Atomic Laboratory,1
+Vancouver Cancer Centre,1
+Vancouver General Hospital,1
+Vanderbilt School of Medicine,1
+Vardhman Mahavir Medical College and Safdarjung Hospital,1
+Varian Corporation,1
+Vascular Centre,1
+Venezuela and NASA Ames Research Center,1
+Verb. Mit der Univ. Ulm,1
+Vet. Administration Medical Center,1
+Veterans Administration Center,1
+Victoria Hospital,1
+Victoria University,1
+Victorian Heart Hospital,1
+Vilnius University,1
+Vincent T. Lombardi Cancer Research Center,1
+Vinča Institute of Nuclear Sciences,1
+Virgen Macarena University Hospital,1
+Virginia Polytechnic Institute and State University,1
+Visiting scientist from the National Institute of Radiological Sciences,1
+VU Medical Centre,1
+W. Douglas Laboratories,1
+Wachemo University,1
+Wadsworth Center for Laboratories and Research,1
+Wake Forest School of Medicine,1
+Wallaceville Animal Research Centre,1
+Warsaw Technical University,1
+Warsaw University,1
+Washington Savannah Company,1
+Washington Savannah River Company,1
+Washington State Univ.,1
+Washington State Univ. at Tri-Cities,1
+Washington State Univ.-Tricities,1
+Washington State University (WSU),1
+Washington State University and Versant Medical Physics and Radiation Safety,1
+Washington State University at Tri-Cities and Pacific North-west Laboratories,1
+Washington State University Tri-Cities,1
+Washington veterans admistration medical center,1
+Waste Disposal International Atomic Energy Agency,1
+Wastechem Corporation,1
+Water and Disaster Management Bureau,1
+Weill Medical College of Cornell University,1
+Welfare National Air Pollution Control Administration,1
+Wellspring Cancer Center,1
+Western Area Radiological Laboratory,1
+Western Center for Radiological Physics,1
+Western Kentucky University,1
+Western Skin Hospital,1
+Westing house-Bettis Atomic Power Laboratory,1
+Westinghouse Electric Company,1
+Westinghouse Electric Corporation,1
+Westinghouse Environmental Management Company of Ohio,1
+Westinghouse-Bettis Atomic Power Laboratory,1
+Westmead Hospital,1
+Weston Education Centre,1
+Wherrett Laboratory of Nuclear Chemistry,1
+Whitaker College of Health Sciences and Technology,1
+White Oak Laboratory,1
+Whiteshell Nuclear Research Establishment Atomic Energy of Canada Limited Research Company,1
+WHO Collaborating Centre for Research and Training in Veterinary Public Health,1
+Wichita State University,1
+Wilford Hall USAF Medical Center,1
+Wilmer Opthamological Institute,1
+Wilmington Medical Center,1
+Winchester Eng. and Analyt. Center,1
+Winchester Eng./Analytical Center,1
+Winfrith Technology Centre,1
+Winship Cancer Institute,1
+Wisconsin Clinical Cancer Center,1
+Wisconsin Institute of Nuclear Systems,1
+Wisconsin Public Service Corporation,1
+Witwatersrand University,1
+Women's Health Institute,1
+Wonju College of Medicine,1
+Woodrow Wilson International Center for Scholars,1
+Worcester Medical Center,1
+Wright State University,1
+Writing Center,1
+Wuhan National High Magnetic Field Center and the College of Electrical and Electronics Engineering,1
+Wuhan National Laboratory for Optoelectronics,1
+Wuhan University,1
+Wyle Laboratories,1
+X ORAU Laboratory Graduate Participation Grant,1
+X-ray Exposure Control Laboratory,1
+X-Rays and Nuclear Radiations Laboratory,1
+Xenoprene Company,1
+Xerox Corporation,1
+Xi'an AMS Centre and SKLLQG,1
+Xi'an Research Institute of Hi-Tec,1
+XiaMen University,1
+Yale School of Medicine,1
+Yamagata University Hospital,1
+Yamagata University School of Medicine,1
+Yamanashi University,1
+Yeditepe University,1
+Yokohama Rosai Hospital,1
+Yokohama Rousai Hospital,1
+Yokohama University School of Medicine,1
+Yokote Public Health Center,1
+Yonsei University Wonju College of Medicine,1
+Yonsie University,1
+Yosu National University,1
+Yuanpei University,1
+Yueyang Municipal Hospital,1
+Yuzuncu Yil University,1
+Zablocki VA Medical Center,1
+Zabolotny Institute of Microbiology and Virology,1
+Zanjan University of Medical Sciences,1
+Zhongshan University,1
+Ágia Sofia Children's Hospital,1
+Álvarez-Buylla Hospital,1
+Çekmece Nuclear Research and Training Center (ÇNAEM),1
+ÇEkmece Nuclear Research and Training Center P.K.l,1
+“Rovira i Virgili” University,1
