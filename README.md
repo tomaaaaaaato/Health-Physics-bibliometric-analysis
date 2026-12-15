@@ -1,1 +1,0 @@
-# Health-Physics-bibliometric-analysis1
